@@ -782,7 +782,7 @@ Throughout their evolution from Medici banking networks to today's global financ
 
 Looking forward, several factors will likely shape future capital markets development:
 
-1. **Climate Finance Challenge**: The massive capital mobilization required for climate change mitigation and adaptation will test capital markets' capacity to direct resources toward transformative long-term investments with complex risk profiles.
+1. **Long-Horizon Capital Challenge**: The massive capital mobilization required for long-lived physical assets — land, water, productive infrastructure — will test capital markets' capacity to direct resources toward transformative long-term investments with complex risk profiles.
 
 2. **Digital Transformation**: Distributed ledger technologies, artificial intelligence, and other digital innovations will continue reshaping market structures, potentially challenging existing intermediaries while creating new forms of market infrastructure.
 

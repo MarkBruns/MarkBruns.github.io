@@ -111,6 +111,40 @@ Nothing else gets built now. Suno Premier is already paid for, so a render costs
 
 **Exception already made, 2026-11-30:** ten new lyrics were written against this song as the root — fasting, solitude, prayer and abstinence as healing, one scripture each, dub and beat register. They live in [`lyrics/2026-11-30-ten-dub-songs-fasting-solitude-prayer.md`](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/lyrics/2026-11-30-ten-dub-songs-fasting-solitude-prayer.md), outside `src`, so they are in the repo and not on the site. That is ten new lyrics before the index exists; the freeze holds from the moment the index is written, or it does not hold at all.
 
+## Purge of the warming frame, 2026-11-30
+
+One instruction, applied everywhere an agent of mine can reach: the anthropogenic-warming hypothesis is
+out of scope, in every form, permanently. Not as motivation, not as context, not as the reason to care
+about soil, not as a caveat, not hedged toward in conversation.
+
+**The rule now lives in the skills**, which is the only place it can't be re-polluted: `mzb-soul` (added
+to *what he has no time for*, and to *how to work with him*, so it binds every skill because soul loads
+first) and `mzb-soil-quality-lab` (a hard section: carbon as material stays, warming and emissions
+scenario work goes, weather that happened is agriculture).
+
+| Where | What was taken out |
+|---|---|
+| `mzb-soil-quality-lab/references/curriculum-100-modules.md` | Module 87 *Climate Scenario Integration* (CMIP, SSPs, downscaling, bias correction, future-weather generator, emissions scenarios) replaced by *Weather History, Drought and Seasonal Risk from Local Records*; Module 83 *Environmental Impact Assessment* (LCA, carbon footprint, sustainability score) replaced by *Field Loss and Water-Quality Accounting*; registry name-dropping removed |
+| `mzb-soil-quality-lab/references/100-soil-quality-foundation-models.md` | 5 rationale lines: "for climate mitigation", "mitigate climate change", "existential challenges (climate change …)", peat "responses to … climate change", the CMIP benchmarking analogy |
+| `mzb-soil-quality-lab/references/52-week-reading-syllabus.md` | 10 entries struck, listed in an appendix, 366 → 356, plus a standing exclusion rule in the header |
+| `soilqualitylab.github.io` | same module rewrites in `src/4.md`; the same 10 entries struck in `src/Manifesto.md`; the five rationale lines in `src/README.md`; CrypticCarbon's climate-modeling and climate-mitigation sections rewritten; a scope note added to the front page |
+| `~/Work/soil-52-week-syllabus.md` | the same 10 entries struck and listed |
+| this repo | `97LudicEconomics` "Climate Finance Challenge" reworded to long-horizon capital; dated entries 2026-01-19 and 2026-02-13 flagged with a note instead of rewritten |
+
+**What was left, and why.** Measurement science (eddy covariance, gas chromatography for CO₂/CH₄/N₂O,
+radiocarbon, thermal regime), soil taxonomy's "climate zones", product names, and paper titles in the
+bibliography that happen to be about warming experiments. Those are instruments and substrates, not the
+hypothesis: a man who wants to know what his soil is doing still needs a gas flux measurement.
+
+**House rule kept.** Nothing was deleted from a reading list without being listed; nothing was rewritten
+in a dated journal entry. The corrections to 2026-01-19 and 2026-02-13 are notes at the top, because the
+journal is an append-only ledger and the record of what I thought in February is worth more than a tidy
+archive.
+
+**Scope checked and clean:** 117 personal repos and 29 org descriptions on GitHub, the Obsidian vault, the
+42-session calendar export, and the whole home directory. The only Earth-science repo is a fork of NASA's
+earthdata cookbook.
+
 # [2026-11-26](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-26.md) ... the Causal.Engineering podcast/audiobook project
 
 This deliverable for the CAUSAL.ENGINEERING project [***as opposed to the MZB.me PKM Building A Second Brain mdBook project***] is something similar ... this is more like a project learning mdBook agentic notebook **FOR ME** ... for my entertainment and enjoyment, because I enjoy thinking about causal inference@SCALE ... CAUSAL.ENGINEERING is strictly for ME ... *and for anybody who cares to listen or fork the project*.
