@@ -1,3 +1,84 @@
+# [2026-11-30](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-30.md) ... Persecution comes with the territory: a lyric, ingested
+
+**What this is.** A song lyric, handed to the agent in full on 2026-11-30 and captured here verbatim, not improved. Written to be sung, not read, so the line breaks are the music's, not the page's.
+
+**Attribution open item.** I am assuming these are my own words (or words I prompted a model to write). If they are somebody else's song, this page changes to a short quoted excerpt plus artist attribution before it goes public: full lyrics of a copyrighted song do not get republished, even in a lab notebook.
+
+---
+
+## The lyric
+
+persecution comes with the territory
+when you're living righteous
+in an unrighteous world
+but the kingdom of heaven
+belongs to cats like us
+who ain't afraid
+to tell the truth
+
+yielding myself now
+like a musician yields
+to the song
+letting God use
+these hands
+this voice
+this story
+to bring good news
+to the broken-hearted
+the strung-out
+the lost
+
+example speaks louder
+than the sweetest sermon
+and words without lifestyle
+are just noise
+just empty jive
+
+but when they see
+how the divine
+changed this wreck
+into something beautiful
+when they hear
+the music of recovery
+in my voice
+my walk
+my way of being
+
+that's when the good news
+becomes gospel
+becomes hope
+becomes the bridge
+over troubled water
+
+persecution for righteousness
+just means
+you're doing something right
+living something real
+being something authentic
+in a world full
+of beautiful counterfeits
+
+the kingdom of heaven
+is right here, right now
+in the midst
+of broken people
+making each other whole
+
+---
+
+## Read against Scripture, before anybody sings it
+
+Four things, in order of how much they cost the song.
+
+1. **The opening credits the kingdom to the wrong people.** Matthew 5:3 gives it to "the poor in spirit"; Matthew 5:10 gives it to "those who are persecuted for righteousness' sake". "Cats like us who ain't afraid to tell the truth" is boldness, and boldness is a different virtue with a different verse. As written, the first stanza earns the kingdom with courage, which is the one thing the Beatitudes never do. Fix: open on being broke and hungry for it, and let the persecution claim arrive later where it is actually being made.
+2. **"The bridge over troubled water" is Simon & Garfunkel's title.** Borrowing a famous hook as the emotional payoff of a testimony song makes the payoff karaoke. The rest of the stanza already lands — "the music of recovery in my voice / my walk / my way of being" — so the borrowed image is not carrying anything the original image was not.
+3. **"Words without lifestyle are just noise" is James 2:17 and 1 Corinthians 13:1, and it is right.** "Empty jive" is where it slips: it dates the song to a decade that is not mine and undercuts the plainness of the claim ("example speaks louder than the sweetest sermon" is already the proverb; it needs no garnish).
+4. **The song never gets to joy.** Matthew 5:12 ends the persecution beatitude with "rejoice and be glad," and the lyric ends in earnestness — "broken people making each other whole," which is Luke 17:21 and 1 Corinthians 12:26-27 and is true, but it is a sigh, not a shout. If this is going to be sung at people who are actually being persecuted, the last stanza owes them the joy, not just the diagnosis.
+
+## Where this goes
+
+There is no home for songs in the book yet — `3.Resources` holds only a template, and a one-song project page would be a new loop opened for one artifact. So: journal now; if a second and third lyric show up, they get one `3.Resources` page (a catalog with a date per song, audio link when rendered), not three project pages. Suno Premier is already paid for, so a render costs credits, not money — but per the Causal.Engineering tape rules, iteration is what credits are for, and three takes of one stanza beat one take of three songs.
+
 # [2026-11-26](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-26.md) ... the Causal.Engineering podcast/audiobook project
 
 This deliverable for the CAUSAL.ENGINEERING project [***as opposed to the MZB.me PKM Building A Second Brain mdBook project***] is something similar ... this is more like a project learning mdBook agentic notebook **FOR ME** ... for my entertainment and enjoyment, because I enjoy thinking about causal inference@SCALE ... CAUSAL.ENGINEERING is strictly for ME ... *and for anybody who cares to listen or fork the project*.
