@@ -858,3 +858,15 @@ Every citation is KJV. Check each one against your own text before a render; the
 ## Album order, if the ten become a record
 
 Fasting (1–3) → solitude (4–5) → prayer (6–7) → abstinence (8–9) → quiet (10). It runs from the noisiest claim to the quietest, and the last song is where a person actually gets well, which is not where they expected. If you press a single, press 7: it is the only one with a hook that survives being heard once.
+
+## Style prompt, paste-ready
+
+One string for all ten; Suno weights the front of the field, so the two genre words stay first and "no sung chorus" is what keeps it spoken instead of sliding into pop-reggae.
+
+```
+sparse Afro-Cuban dub poetry, 68 BPM one-drop, deep dry close-miked spoken male lead, round upright bass, congas, guiro, cowbell, muted trumpet and trombone stabs, pedal steel in the distance, tape echo throws, long gaps, no sung chorus
+```
+
+Heavier, for 3, 7 and 9: add `driving one-drop, brass call-and-response, walking bass, piano montuno`.
+
+Sparser, for 5 and 10: swap the front for `60 BPM, no drums in the first half, single low drone, one conga cue per stanza, whispered dry vocal`.
