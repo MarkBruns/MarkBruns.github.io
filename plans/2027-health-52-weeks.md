@@ -1,0 +1,1338 @@
+# All Aspects of Health, 2027 — A 52-Week Project Learning Plan, Brain First
+
+*Free. Self-led. No tool required. No app to install. No system to buy.*
+
+**To God be the glory.**
+
+---
+
+## Why this is written the way it is
+
+A plan is a starting roadmap, never the deliverable. This one is built wrong on purpose: it does not
+add a track to the year, it fits inside the year you already have. SQL.ag is the first-ranked
+priority of 2027, the jail is on Wednesdays, the Saturday group runs outdoors in all weather, and the
+Rule of Bruno already owns the hours. A health plan that requires new hours will be abandoned by
+March, and you know it, because you have abandoned one before.
+
+So the whole thing rides in the cracks: the four minutes between focus blocks, the digging block,
+walking as transport, the cooking, the sleep window, and **exactly one new 75-minute block a week**.
+That block is Thursday, which is already your mobility day, so it displaces nothing.
+
+The order of the year is inverted, too. Everything new gets built in the frozen months when the
+ground is dead and the calendar is empty, and the plan deliberately *tapers* into September and
+October, which are the leaf window and the heavy soil weeks. Most people start in January and are
+gone by March. This one is at its heaviest in February and at its lightest in the best weeks of the
+soil year.
+
+**No instruments. Not one.** This year is measured with the body itself: pulse counted at the wrist,
+breaths counted in a minute, seconds stood on one leg, repetitions before the form goes, and a word for
+how the morning felt. No cuff, no oximeter, no scale, no tape measure, no watch that logs, no ring, no
+app, no lab draw. That is not a limitation the plan works around, it is the plan: a number you can count
+on your fingers is a number you will still be taking in February, and an instrument you do not own
+cannot break, run out of batteries, get lost, or quietly become the thing you are depending on instead
+of your own attention.
+
+**Gratitude discipline.** At the start the numbers will be worse than you hoped and better than you
+fear. You are not chasing a body that never existed, you are buying back the next twenty years of
+being useful — a man who can dig, carry, think, teach Wednesday night, and still take the stairs at
+eighty. Whatever the numbers say in week one, the plan starts there and not somewhere else.
+
+---
+
+## What this document is, and what it is not
+
+**Is:** a year of measuring, then changing one or two things at a time, then re-measuring. A program
+of work that a solo reader with a notebook can run without an app, a subscription, a gym or a doctor
+visit. There is one optional exception at the end of the year — a dental cleaning if the money is free
+and the gums are bleeding — and it is optional.
+
+**Is not:** a medical program, a training plan for competition, or a supplement stack. It is not a
+search for a pill that protects the brain. There isn't one.
+
+**Is not** a claim that any of this is proven to extend life. The honest position is narrower and
+stronger: **six things are known to move the risk of cognitive decline and death. They are all
+physical, none of them is a product, and four of the six can be read with nothing but your own
+attention — the other two can be trained without being measured.** Those six are sleep, aerobic
+fitness, strength, blood pressure, blood glucose and hearing. Everything else in this plan is support
+for those six.
+
+**Is not** a reason to consult a physician about every step. It is a reason to get two things checked
+professionally in the whole year: hearing, and teeth.
+
+---
+
+## The six levers, ranked by how much they buy
+
+Anyone selling you lever seven is selling something. This is the order, and the reason each one is
+where it is.
+
+| # | Lever | Why it is here | How the body gives you the reading |
+|---|---|---|---|
+| 1 | **Sleep regularity, duration, and airway** | The strongest and cheapest. Irregular sleep and short sleep both track with cognitive decline and all-cause mortality, and regular sleep beats merely long sleep. A bad airway is the worst single thing you could be carrying and not know about | Bed time and wake time to the minute, hours slept, number of wakings, one word for the morning, and whether you are asleep in the chair at 15:00 |
+| 2 | **Aerobic fitness** | The best-supported physical predictor of dementia risk. Fitness is trainable at any age, and the brain gets what the heart delivers | The talk test on a fixed hill (words per breath at the top), breaths taken to recover to normal, and the pulse you count yourself on waking |
+| 3 | **Strength, and the muscle you keep** | Resistance training twice a week moves both muscle and, in trials, cognition in people with mild impairment. It is also what keeps you off the floor and out of the hospital | Chair stands in 30 seconds, repetitions at a fixed load before the form goes, the carry distance in trips, and how many hands it takes to get up off the floor |
+| 4 | **Blood pressure** | Intensive control lowered the incidence of mild cognitive impairment in the SPRINT-MIND trial. This is the lever the no-instruments rule costs you the most, and the plan says so plainly in its own section below | Not measurable by feel. Substituted by the inputs you can control — salt, sleep, post-meal walking, isometrics, the breath — and by the warning signs you can notice |
+| 5 | **Glucose and waist** | Diabetes and prediabetes raise dementia risk; central fat is the visible marker of the mechanism. Beef and garden already put you ahead here | The belt notch, how the trousers sit, how the afternoon feels at 15:00, and how hard it is to stay awake after a carbohydrate-heavy meal |
+| 6 | **Hearing and vision** | Hearing loss in midlife is the largest single modifiable contributor in the current Lancet dementia commission. Vision uncorrected means falls | How many times a day you ask someone to repeat, the volume number you actually use, whether you hear the clock across the room, and whether you can follow one conversation in a noisy room |
+
+**What the body cannot tell you, and the one time to break the rule.** No instrument means no blood
+pressure, no glucose, no oxygen saturation, no decibels, and no weight. Those four are real blind spots
+and the plan is not going to pretend otherwise. So there is exactly one trigger written into the year:
+**two of the following, lasting two weeks, buys one measurement, once, and no more** — a headache that
+lives at the back of the head on waking; breathless on the stairs you used to take easily; a pulse you
+can feel in your ears lying down; asking for repeats more than a few times a day; sleepiness that
+arrives before noon. One measurement, written down, and then back to the body. A man who measures
+everything measures nothing but his instruments.
+
+**And one non-lever, said plainly:** no nootropic, no mushroom, no methylene-blue, no cold plunger, no
+continuous glucose monitor, no brain-training app, no "longevity protocol". None of it has the
+evidence that a walk after supper has.
+
+---
+
+## The brain argument, in one paragraph
+
+The brain has no separate maintenance schedule. It is fed by the same blood, washed by the same
+sleep, damaged by the same glucose and pressure, and trained by the same movement as the rest of the
+body. Every lever above works on cognition through a body pathway: fitness through perfusion and
+growth factors, sleep through glymphatic clearance and consolidation, strength through insulin
+sensitivity and fall prevention, pressure and glucose through the small vessels that dementia
+actually lives in, hearing through the cost of constant effortful listening and the withdrawal from
+conversation that follows it. There is no mental exercise that substitutes for any of it. The mind
+you are trying to save is downstream of a body you can train.
+
+---
+
+## The fixed shape of the Thursday block (75 minutes)
+
+The same every week of the year. Sameness is the most important design decision in the document.
+
+| Minutes | Part |
+|---|---|
+| 0–5 | Arrival, and the week's readings into the ledger, in ink |
+| 5–10 | Prayer, then the week's verse read aloud twice |
+| 10–25 | Mobility and joint prep, the week's named sequence |
+| 25–45 | Main work: lift, carry, walk, isometric, or the test of the block |
+| 45–52 | Conditioning: the week's drill, at the week's rhythm |
+| 52–62 | Breath practice, named, with counts |
+| 62–72 | Teaching: read the week's five sentences, then one question, then silence |
+| 72–75 | Close: one sentence into the victory log |
+
+**The other six days are the plan.** Four minutes of movement every thirty minutes during focus
+blocks (already the Rule). A prayer walk. The digging block when the ground allows. Sunday: nothing
+structured, no measuring, no ledger — a Sabbath is a Sabbath or it isn't one.
+
+---
+
+## The four-week rhythm inside every block
+
+Not a staircase; a rotation. **Teach** (slow, no fatigue, much talking, leave able to name the thing),
+then **Repetition** (the same thing many times, volume without speed), then **Capacity** (the same
+thing under controlled fatigue), then **Flow** (light integration, nothing new, longer circle, the
+week to bring someone or to skip guiltlessly if the ground is calling).
+
+Every week is complete in itself. No week assumes the previous one happened. Falling off is expected
+and has a re-entry path: **do the current week, take the numbers, say nothing about the gap.**
+
+---
+
+## The one decision you have to make in week one
+
+**The house is 42–47°F and the bedroom cannot be.** Cold-house asceticism is a discipline you have
+chosen and it has real costs you have accepted. Sleep is not one of the costs you can accept: the
+brain you are trying to protect is repaired in the first half of the night, and a sleeping room near
+45°F fights that in three ways — it fragments sleep as core temperature falls, it makes you get up,
+and it pushes you toward covers over the head, which is worse air. The fix is small and does not
+betray the discipline: **heat one room, or heat the bed, to 60–64°F for the sleep window only.**
+Close the door. Let the rest of the house be 42°F. The cold house stays a discipline; the bedroom
+becomes a workshop. This is decision one and it is worth more than everything else in the document
+combined.
+
+---
+
+## How to read a week's entry
+
+**Work** is what you actually do. **Breath** is named with counts, always 8–10 minutes, its own
+segment and not a warm-up. **Concept** is one idea in one sentence. **Verse** is one passage, cited;
+read it twice, out loud. **Teaching** is three to five sentences written out in full, to be read or
+paraphrased — the sentences are the lesson, not the summary of it.
+
+---
+
+## Things that never change, all year
+
+1. Bed by 20:30–21:00, up at 04:00, seven days, including the weekend.
+2. Holy Hour first, before any measurement, any training, any screen.
+3. Nothing structured on Sunday, and no ledger.
+4. Thursday 75 minutes, whatever else is on fire.
+5. Four minutes of movement every thirty minutes of focus work.
+6. Walking is transport; the prayer walk counts as both.
+7. Form breaks the set, not fatigue. Ceiling: a full sentence out loud.
+8. Nothing past what recovers by the next morning.
+9. Numbers go in the ledger the same day or they are lost.
+10. One change at a time, four weeks long, then measure.
+11. No purchase. The free version is the version.
+
+---
+
+## What we say, and what we refuse to say
+
+**We say:** "here are the numbers, here is what changed, here is what I did not do." "Come for eight
+weeks and tell me." "That is a hypothesis, not a finding."
+
+**We do not say:** evidence-based, proven, optimized, biohacked, longevity, anti-aging, superfood,
+inflammation (unless you can name the pathway), toxins, cortisol (unless you measured it), or any
+claim about IQ, test scores or "brain age". No doctor-blaming either. The medical system is not the
+plan; it is a tool used twice a year.
+
+---
+
+## Cost, for the year: nothing to buy
+
+| Item | Cost |
+|---|---|
+| Gear | $0. No cuff, no oximeter, no scale, no tape, no watch, no monitor, no test |
+| Instruments | $0. The wrist, the nose, the floor, the hill, the wall, the clock on the stove |
+| Lab work | $0. None, by decision |
+| Food | $0 extra. Two or three tins of sardines a week is food, not gear; buy it if it is on the shelf at the price you already pay for beef |
+| Optional consumables | $55/yr if you want them: creatine bulk and vitamin D3 for the dark months. The plan works without both, and either one is dropped in September without a word |
+| **Total required** | **$0.00** |
+
+The year this document replaces cost $415 and depended on a cuff and a lab. This one costs nothing and
+depends on attention, which is the more reliable instrument and the one you actually want to strengthen.
+
+# The year at a glance
+
+| Block | Weeks | Dates | Theme | Rhythm |
+|---|---|---|---|---|
+| 1 | 1–4 | Jan 4 – Jan 31 | Baseline: measure, change nothing | base |
+| 2 | 5–8 | Feb 1 – Feb 28 | Sleep: the room, the clock, the airway | build |
+| 3 | 9–12 | Mar 1 – Mar 28 | Aerobic base: the walk becomes training | build |
+| 4 | 13–16 | Mar 29 – Apr 25 | Strength: hinge, push, pull, carry | build |
+| 5 | 17–20 | Apr 26 – May 23 | Pressure: isometrics, salt, post-meal walking | peak |
+| 6 | 21–24 | May 24 – Jun 20 | Glucose: meal order, timing, the fast | peak |
+| 7 | 25–28 | Jun 21 – Jul 18 | Fuel: protein, DHA, D3, creatine | peak |
+| 8 | 29–32 | Jul 19 – Aug 15 | Senses: hearing, vision, teeth, balance | recover |
+| 9 | 33–36 | Aug 16 – Sep 12 | Breath and stress under heat | recover |
+| 10 | 37–40 | Sep 13 – Oct 10 | Maintenance only: the leaf window owns these weeks | maintain |
+| 11 | 41–44 | Oct 11 – Nov 7 | Maintenance, deload, sleep repair | maintain |
+| 12 | 45–48 | Nov 8 – Dec 5 | Frozen ground: retest what moved | test |
+| 13 | 49–52 | Dec 6 – Jan 2 | Re-measure everything, keep three, write 2028 | flow |
+
+---
+
+# Block 1 · Weeks 1–4 · Baseline: measure, change nothing
+
+*Why this block, why now:* the ground is frozen, the calendar is empty, and nothing can be judged
+without a starting number. Changing anything before measuring is how a year gets wasted feeling
+virtuous and learning nothing.
+
+*What a newcomer should expect:* a man with a notebook and no instruments, counting his own pulse and
+breaths, standing on one leg, and writing down what he finds. No training effect. It is the least
+exciting block and the most important.
+
+### Week 1 · 2027-01-04 · The nine readings
+
+**Work.** Thursday: take the nine readings and write them in ink, in this order. **One**, pulse counted
+at the wrist for thirty seconds on waking, three mornings, written as the number of beats. **Two**,
+breaths per minute at rest, counted, seated, after ten minutes of nothing. **Three**, chair stands in
+thirty seconds, one hand on the counter for safety only. **Four**, single-leg stand, eyes closed,
+barefoot, counted in seconds, best of three each side. **Five**, how many hands and knees it takes to
+get up off the floor, written as a word, not a number. **Six**, the usual walk timed on the stove clock,
+and the words-per-breath you can say at the top of the hill. **Seven**, breaths to recover to normal
+after that hill. **Eight**, the belt notch and how the trousers sit, written as a phrase. **Nine**, last
+night's hours, wakings, and one word for the morning. Days 2–7: four minutes of movement each half
+hour, and one prayer walk daily.
+
+**Breath.** Extended exhale, 4 in and 6 out, ten minutes, seated. Count breaths per minute and write
+the number down; that is number nine and it is free.
+
+**Concept.** A baseline is not a judgment, it is a coordinate.
+
+**Verse.** *"I will praise thee; for I am fearfully and wonderfully made."* Psalm 139:14.
+
+**Teaching.** You cannot improve what you have not measured, and the measuring itself is the first
+thing that starts to work, because it ends the guessing. Take the numbers badly and coldly, on a
+normal day, with no attempt to perform. Most men your age have never once counted their pulse on
+waking or timed the usual walk, and those two tell you more about the next decade than anything a doctor
+will read to you.
+Write them in ink. You will want to argue with them in April, and the ink is the answer.
+
+### Week 2 · 2027-01-11 · The sleep question
+
+**Work.** Start the 14-day log tonight: bed time, wake time, hours, one word. Answer three questions
+honestly: do you snore; has anyone heard you stop breathing; are you sleepy in the chair at 15:00.
+Two of three yes means the airway is looked at before anything else in this document, and that is the
+one place where the year allows a waiting room. Main work: the nine readings again, so you have two reading for the noise.
+
+**Breath.** Box breathing 4-4-4-4, ten minutes, evening, in the dark.
+
+**Concept.** Sleep regularity is a stronger signal than sleep length.
+
+**Verse.** *"It is vain for you to rise up early, to sit up late, to eat the bread of sorrows: for so
+he giveth his beloved sleep."* Psalm 127:2.
+
+**Teaching.** The 04:00 rising is not the problem, as long as the 20:30 bed time is real and the same
+on Sunday as on Wednesday. What wrecks sleep is the drift: one late night a week and the rhythm never
+settles. If you are doing five and a half hours and calling it discipline, that is not asceticism,
+that is a man stealing from the one repair process he cannot do awake. The room temperature decision
+from the front of this document gets made this week, not next month.
+
+### Week 3 · 2027-01-18 · The room, the light, the airway
+
+**Work.** Heat the sleep room to 60–64°F for the sleep window only; door closed. In the morning, ten
+minutes outside within an hour of rising, face to the sky, no sunglasses — in January that means
+walking, because standing still is not survivable. After 19:00, screens off or dimmed to the lowest
+setting; the phone charges in the kitchen. Report the room temperature and the sleep hours both.
+
+**Breath.** Physiological sigh: two nose inhales, long mouth exhale, five rounds, then ten minutes of
+4-6. Do it at lights-out rather than in the chair.
+
+**Concept.** Light and temperature set the clock; the clock sets the night.
+
+**Verse.** *"I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in
+safety."* Psalm 4:8.
+
+**Teaching.** The clock in your head is set by two things only: when light hits the eyes and when the
+body cools. Morning light in the first hour is the anchor, and it costs nothing but cold ears. Evening
+light after 19:00 delays the whole cascade, and a screen at 21:00 is you arguing with the sun. The
+cold house stays cold; the bedroom is the one exception, and it is an exception made for the brain and
+not for comfort.
+
+### Week 4 · 2027-01-25 · Flow: what the numbers said
+
+**Work.** Light week, nothing new. Repeat the nine readings plus breaths per minute. Then write one
+page: the three numbers that surprised you, the one you are tempted to explain away, and the one lever
+you will work first. That page decides Block 2's emphasis.
+
+**Breath.** Resonance breathing, 5.5 in and 5.5 out, ten minutes, and count again.
+
+**Concept.** The explanation you reach for is the thing to look at.
+
+**Verse.** *"Teach us to number our days, that we may apply our hearts unto wisdom."* Psalm 90:12.
+
+**Teaching.** Every man has one reading he explains rather than changes: the belt notch is "winter",
+the walk is "the boots", the breathlessness is "the hill". Find yours on paper and name it out loud. Then
+bring a friend or skip the week without a word of guilt, because the plan is built to survive a miss
+and not to earn a rest. Next block is sleep, and sleep is the only lever where one change of habit
+pays out inside a fortnight.
+
+---
+
+# Block 2 · Weeks 5–8 · Sleep: the room, the clock, the airway
+
+*Why this block, why now:* last month produced a sleep log, and February is the cheapest month of the
+year to fix a night, because there is nowhere to be and no garden to tempt you out of bed at 20:30.
+
+*What a newcomer should expect:* a man going to bed at the same minute every night, in a warm room,
+with his phone in another room, keeping a one-line record. Boring, and the highest-leverage block of
+the year.
+
+### Week 5 · 2027-02-01 · The anchor
+
+**Work.** Teach week. Fixed wake 04:00, fixed bed 20:30, seven days. No naps longer than 20 minutes and
+none after 14:00. Log every night. Lift Tuesday and Friday for 25 minutes: squat or deadlift variant,
+a press, a row, a carry — three sets each, RPE 6, form breaks the set.
+
+**Breath.** Step-locked breathing on the walk: four steps in, six out, twenty minutes.
+
+**Concept.** You cannot fix a night you cannot describe.
+
+**Verse.** *"The sleep of a labouring man is sweet."* Ecclesiastes 5:12.
+
+**Teaching.** For two weeks the only change is the anchor: same wake, same bed, no negotiation. Most
+sleep advice fails because it tries to fix six things at once and then cannot tell which one worked.
+A man who works with his hands and his mind sleeps like a labourer, provided he gives the night a
+fixed door to come in by. Log the hours even when they are bad, especially when they are bad.
+
+### Week 6 · 2027-02-08 · The airway, decided
+
+**Work.** Repetition week. Same anchor. If any of the three questions was positive, run the honest
+two-week test that needs no gadget: log the hour you wake, whether the mouth is dry, whether the head
+is thick for the first hour, and whether you are asleep in the chair at 15:00. Two weeks of that is a
+better case file than a night of numbers, and it is the file a sleep clinic would want. Then the nose:
+nasal breathing all day, and the position fix — on the side, chin slightly tucked, nothing over the
+head — if you wake with a dry mouth.
+
+**Breath.** Nasal-only walking for the whole prayer walk, no mouth breathing, thirty minutes.
+
+**Concept.** A body that cannot breathe at night cannot repair.
+
+**Verse.** *"Let every thing that hath breath praise the LORD."* Psalm 150:6.
+
+**Teaching.** Snoring is a sound; apnea is a stoppage, and the stoppage is the one that costs memory.
+Two weeks of your own notes answer more about your cognitive future than a $400 supplement stack.
+There is no gadget here by decision, so the case file is the log, and if the log is bad this is the one
+place in the year where a professional visit is worth the wait and the plan goes on hold until it is
+settled. A man who
+cannot breathe at night has no business blaming his age for the afternoons.
+
+### Week 7 · 2027-02-15 · Capacity: the short night
+
+**Work.** Capacity week. One deliberately short night (six hours), then measure: RPE on a fixed task,
+breaths per minute, and mood in one word. The point is not to tough it out, it is to see what a short
+night costs you, in your own numbers, so the future argument with yourself has evidence.
+
+**Breath.** Recovery ladder: count breaths to normal after a standard stair climb, then beat it by one
+next week. Write both.
+
+**Concept.** Knowing the price is how you stop paying it casually.
+
+**Verse.** *"Sufficient unto the day is the evil thereof."* Matthew 6:34.
+
+**Teaching.** A man who has never measured the cost of a short night will keep paying it, because the
+cost arrives a day late and looks like the weather. Once you have the number, the late night has to
+argue with data. The ceiling is a full sentence out loud; anything above that on six hours is
+adrenaline wearing a discipline costume.
+
+### Week 8 · 2027-02-22 · Flow: the night, rewritten
+
+**Work.** Light week. No lifting. Two long walks, one with someone. Rewrite the sleep protocol on one
+page: room temperature, light times, caffeine cut-off (12:00, no exceptions), alcohol (already zero),
+phone location, bed and wake, the nap rule. Put it where you will see it. Take the nine readings again.
+
+**Breath.** 4-6 for ten minutes at lights-out, every night, this week and from now on.
+
+**Concept.** A protocol is a decision made once so it is not made nightly.
+
+**Verse.** *"Thou shalt lie down, and thy sleep shall be sweet."* Proverbs 3:24.
+
+**Teaching.** Decisions that are hard at 21:30 are easy at 10:00, so make them at 10:00 and write them
+down. A written protocol is not rigidity; it is the removal of a nightly negotiation with a tired man
+who always loses. Bring a friend this week, or take the week off — the protocol holds either way.
+
+---
+
+# Block 3 · Weeks 9–12 · Aerobic base: the walk becomes training
+
+*Why this block, why now:* the ground is thawing and mud season is coming, which means walking is what
+there is. Fitness is the second lever and the one with the best evidence for the brain.
+
+*What a newcomer should expect:* more walking than seems necessary, at a pace that feels too easy, with
+a heart rate written down.
+
+### Week 9 · 2027-03-01 · The easy pace
+
+**Work.** Teach week. Four walks of 30 minutes and one of 60, all at a pace where you can speak a full
+sentence and would rather not. Record distance and the 60-second recovery HR after the long one.
+Lifting Tuesday and Friday, unchanged.
+
+**Breath.** Nasal-only for the first twenty minutes of every walk; if you must open the mouth, slow
+down. That is the whole intensity prescription.
+
+**Concept.** The pace that feels too easy is the pace that builds the engine.
+
+**Verse.** *"They that wait upon the LORD shall renew their strength."* Isaiah 40:31.
+
+**Teaching.** Most men your age train every walk as a test, and the result is a man who is tired and
+not fitter. The base is built below the point where it feels like training, which for you means a
+sentence out loud and a nose that stays shut. The brain gets its benefit from volume and perfusion, not
+from suffering, and the suffering version is the one that ends in a knee and a fortnight off.
+
+### Week 10 · 2027-03-08 · The hill
+
+**Work.** Repetition week. Same four walks, and on two of them add four repeats of a hill or a stair
+flight, thirty seconds each, walked down between. Not sprints. Record the recovery HR.
+
+**Breath.** Exhale on the effort up the hill, no breath-holding at the top, and the recovery ladder at
+the end.
+
+**Concept.** Hills are intervals that do not require a track or a stopwatch.
+
+**Verse.** *"In returning and rest shall ye be saved; in quietness and in confidence shall be your
+strength."* Isaiah 30:15.
+
+**Teaching.** Thirty seconds of honest uphill is enough to raise the ceiling, and it is short enough
+that the joints do not get a vote. The recovery heart rate is the number to watch all year: if it comes
+down faster in April than in March, the engine grew. Nothing past what recovers by the morning, and
+that includes an easy walk the day after hills.
+
+### Week 11 · 2027-03-15 · Capacity: the long one
+
+**Work.** Capacity week. One 90-minute walk, fuelled by nothing but water, on a route with no exit
+shortcut. Pace stays conversational. This is the week you learn whether the base is real.
+
+**Breath.** Step-locked 4-6 for the first half hour, then natural nasal. At the end, ten minutes of
+4-6 seated and a full breath count.
+
+**Concept.** Distance is a decision about the route, not about the will.
+
+**Verse.** *"Let us lay aside every weight, and the sin which doth so easily beset us, and let us run
+with patience the race that is set before us."* Hebrews 12:1.
+
+**Teaching.** The long walk is the cheapest test of metabolic honesty available, because there is no
+way to fake the last twenty minutes. Choose the route in advance and tell someone where you are going.
+If the pace collapses at seventy minutes, that is not failure, that is the number this block existed to
+find.
+
+### Week 12 · 2027-03-22 · Flow: the engine, logged
+
+**Work.** Light week, 20 minutes of walking daily, no hills, no lifting after Wednesday. Take the nine readings. Write one page on what the walks changed.
+
+**Breath.** Resonance 5.5/5.5 for ten minutes, sitting, twice.
+
+**Concept.** Rest is part of the block, not the absence of it.
+
+**Verse.** *"Be still, and know that I am God."* Psalm 46:10.
+
+**Teaching.** The adaptation happens in the light week, which is why the light week is written into the
+plan and not left to chance. Take the numbers on the same day of the week, at the same time, or they
+are not comparable. Bring someone on the walk this week; a conversation at that pace is the exact
+condition the training is for.
+
+---
+
+# Block 4 · Weeks 13–16 · Strength: hinge, push, pull, carry
+
+*Why this block, why now:* thaw is here and the holes begin, so the body must be able to dig. Strength
+is what buys the next twenty years of work and it is the lever that keeps you off the floor.
+
+*What a newcomer should expect:* two 30-minute sessions a week with a bar or a heavy object, five
+movements, and a great deal of talk about form.
+
+### Week 13 · 2027-03-29 · The five movements
+
+**Work.** Teach week. Tuesday and Friday, 30 minutes: a hinge (deadlift or kettlebell), a squat (goblet
+or box), a horizontal push, a horizontal pull, and a carry for distance. Three sets of five, RPE 6,
+nothing near failure. Learn the positions empty-bar first.
+
+**Breath.** Exhale on the drive, inhale at the top of the carry, never hold to strain. Ten minutes of
+4-6 afterwards.
+
+**Concept.** Five movements cover a body; twenty machines cover a gym.
+
+**Verse.** *"I have fought a good fight, I have finished my course, I have kept the faith."* 2
+Timothy 4:7.
+
+**Teaching.** A dig is a hinge with a twist, so the hinge is the movement that pays for itself on these
+lots. Strength in old age is not vanity, it is the difference between a man who picks up his own
+grandchild and a man who watches. Learn the positions now at a weight that insults you, because the
+first heavy day is not the place to discover that your back does not like a cue.
+
+### Week 14 · 2027-04-05 · The carry
+
+**Work.** Repetition week. Same two sessions, plus a loaded carry twice a week: two trips of 40
+metres with a weight you could carry 100, held tall, no leaning. Add it to the digging day fuel
+instead of adding a session.
+
+**Breath.** Nasal during the carry, exhale on the last ten metres.
+
+**Concept.** The carry is the most honest strength test there is.
+
+**Verse.** *"Bear ye one another's burdens, and so fulfil the law of Christ."* Galatians 6:2.
+
+**Teaching.** Grip and trunk fail together, and they are the two things that decide whether an older
+man stays independent. The carry also cannot be faked: the object either comes off the ground or it
+does not, which makes it the best weekly number in the strength block. Keep it out of the group
+program; this is your own practice.
+
+### Week 15 · 2027-04-12 · Capacity: dig day
+
+**Work.** Capacity week. One session becomes the digging block: 25 minutes of hole work plus 5 minutes
+of scoring, in soil that crumbles, gloves and boots on, spine long, exhale on the lift, and stop the
+moment the material stops looking like soil. Log it as a movement block.
+
+**Breath.** Between holes, 4-6 for two minutes; at the end, the recovery ladder.
+
+**Concept.** The work you already do is the training, if you count it and breathe through it.
+
+**Verse.** *"Whatsoever thy hand findeth to do, do it with thy might."* Ecclesiastes 9:10.
+
+**Teaching.** Digging is the only conditioning in this plan that also builds the soil project, which
+makes it the highest-value movement of the year per minute. It is also the one that injures a man who
+treats it as a race, so the ceiling is a sentence out loud and the shovel comes out of the ground on
+the exhale. Score it afterwards as you score every hole, and the log becomes both soil data and
+training data.
+
+### Week 16 · 2027-04-19 · Flow: the loaded life
+
+**Work.** Light week: one lifting session, one long walk, one digging day if the ground allows. Then
+the nine readings, plus a note on which of the five movements is weakest. That answer sets the year's
+accessory work.
+
+**Breath.** Physiological sigh, five rounds, then four minutes of nasal rest.
+
+**Concept.** Weakest link first, forever.
+
+**Verse.** *"Iron sharpeneth iron; so a man sharpeneth the countenance of his friend."* Proverbs 27:17.
+
+**Teaching.** The accessory work for the rest of the year is decided by which movement is weakest, not
+by which is most fun. A man tends to train what he is already good at and call it a program. Write the
+weak one on the Thursday sheet where you cannot avoid seeing it. Bring someone, or rest guiltlessly.
+
+---
+
+# Block 5 · Weeks 17–20 · Pressure: isometrics, salt, post-meal walking
+
+*Why this block, why now:* blood pressure is the fourth lever and the one most sensitive to cheap
+interventions. Hole season has started and isometrics can be done in the five minutes before a focus
+block, with a wall.
+
+*What a newcomer should expect:* a wall, a stove clock, and a record of what was actually done.
+
+### Week 17 · 2027-04-26 · The wall, and the honest gap
+
+**Work.** Teach week. No cuff, so the week is spent on the only two things that can be done without one:
+an identical daily routine, and isometrics. Wall sit, four holds of 45 seconds with two minutes'
+rest, three days a week, nose breathing throughout. Same time of day, 06:30, so that the thing being
+trained is a habit and not an experiment.
+
+**Breath.** No breath-holding during the hold. The point is pressure under normal breathing. Ten minutes
+of 4-6 afterwards.
+
+**Concept.** You cannot read your pressure by feel, so you train the inputs and watch for the warnings.
+
+**Verse.** *"A merry heart doeth good like a medicine."* Proverbs 17:22.
+
+**Teaching.** This is the block where the no-instruments rule costs you most, and pretending otherwise
+would be dishonest: pressure has no sensation until it is dangerous. What you can do is train the four
+inputs that move it — sleep, salt, the post-meal walk and the long exhale — and learn the five warning
+signs from the front of this document so the one-measurement trigger has something to fire on. Do not
+invent a felt sense of pressure; invent the habit and watch the signs.
+
+### Week 18 · 2027-05-03 · Salt, and the things that go with it
+
+**Work.** Repetition week. Same isometrics, same time. This week: no salt added at the table, no cured
+meat, and potassium up from the garden and the beef rather than from a pill. One line a day on what was
+different in the food, and whether the head felt clear.
+
+**Breath.** Extended exhale 4-6 at 06:30 and 20:30, ten minutes each.
+
+**Concept.** Pressure follows salt, potassium, sleep and tension, in that order.
+
+**Verse.** *"Hast thou found honey? eat so much as is sufficient for thee."* Proverbs 25:16.
+
+**Teaching.** You are already ahead because you cook, you do not eat out, and your diet is not built
+from packets. The change that matters is the one you can see: less salt in, more potassium in, and the
+evening breathing that lowers the pressure the night carries into the morning. A man who takes his
+disposition after a hard conversation is measuring the conversation; the same is true of a man who
+decides he can feel his blood pressure.
+
+### Week 19 · 2027-05-10 · Capacity: the walk after eating
+
+**Work.** Capacity week. A ten-minute walk within thirty minutes of every supper, every day, all week.
+Isometrics three days. Log the walk as a yes, and the head at 15:00 in one word.
+
+**Breath.** Step-locked 4-6 for the ten minutes after eating — walking and breathing, one act.
+
+**Concept.** The cheapest blood-pressure move is a walk after the meal.
+
+**Verse.** *"Whether therefore ye eat, or drink, or whatsoever ye do, do all to the glory of God."* 1
+Corinthians 10:31.
+
+**Teaching.** The post-meal walk does three jobs at once: it blunts the glucose rise, it lowers
+pressure, and it converts the sitting of the evening into movement. It costs ten minutes and no
+equipment, which under the no-instruments rule makes it the highest-value intervention of the block.
+Chain it to something that already happens — the plates get washed, then the walk — so it does not
+require a decision.
+
+### Week 20 · 2027-05-17 · Flow: the block, honestly read
+
+**Work.** Light week. Isometrics twice only, walks daily, and a written answer to one question: did the
+four inputs actually happen for four weeks, or did three of them? Nothing is measured this week except
+attendance at your own habits.
+
+**Breath.** 4-6, ten minutes, at both ends of the day, every day, from now on permanently.
+
+**Concept.** When you cannot measure the outcome, you measure the compliance.
+
+**Verse.** *"Let not your heart be troubled, neither let it be afraid."* John 14:27.
+
+**Teaching.** With no cuff the only honest reading of this block is whether the inputs were done — and
+that is a real reading, because pressure responds to them and nothing else you own can move it. Write
+the count: out of 28 days, how many had all four. If it is under twenty, the block was a plan and not a
+practice, and the answer is to cut one input rather than add a fifth. Bring someone, or take the light
+week as a gift.
+
+---
+
+# Block 6 · Weeks 21–24 · Glucose: meal order, timing, and the fast
+
+*Why this block, why now:* hole season is in full swing and the food question becomes practical —
+what a man eats when he is working outside and does not want to stop.
+
+*What a newcomer should expect:* no calorie counting, no app, no scale. Four rules about order and
+timing, and a walk.
+
+### Week 21 · 2027-05-24 · Order
+
+**Work.** Teach week. One rule: vegetables or protein first, starch last, at every meal. Same lifting,
+same walks, same isometrics. Note in the ledger the one meal a day where the rule is hardest.
+
+**Breath.** Physiological sigh before the meal, one round, and 4-6 after.
+
+**Concept.** The order of a meal changes the glucose response to it.
+
+**Verse.** *"Every man that striveth for the mastery is temperate in all things."* 1 Corinthians 9:25.
+
+**Teaching.** The same food in a different order produces a different glucose curve, which is the
+cheapest metabolic trick available and needs no purchase. You are not counting anything; you are
+deciding what the fork touches first. Do not evangelize this at the Saturday group.
+
+### Week 22 · 2027-05-31 · The window
+
+**Work.** Repetition week. Keep the eating window to ten hours — for you, 06:00 to 16:00 — which is
+mostly what the Rule already does. Two meals and a small third. Record hunger at 10:00 and 19:00 on a
+1–5 scale. If the score is 4 or 5 most days, the window is too tight and widens by an hour.
+
+**Breath.** Nasal-only through the hungry hour; hunger passes on its own clock.
+
+**Concept.** A fasting window is a scheduling decision, not a spiritual achievement.
+
+**Verse.** *"Is not this the fast that I have chosen? to loose the bands of wickedness, to undo the
+heavy burdens."* Isaiah 58:6.
+
+**Teaching.** Time-restricted eating works mostly by making the evening stop, which is where the
+excess lives, and it fits a man whose day already ends at 20:30. It is not magic and it is not
+merit — the lyric you wrote about fasting is about loosing bands, not about skipping breakfast. Keep
+protein high enough that the window does not cost muscle, which is the one thing an older man cannot
+afford to trade for leanness.
+
+### Week 23 · 2027-06-07 · Capacity: the working day
+
+**Work.** Capacity week. A full workday outdoors: water only in the morning, a real meal at midday,
+no grazing. Then the ten-minute walk after eating, and the score of how you felt at 15:00. Log it.
+
+**Breath.** Step-locked 4-6 on the post-meal walk, and box 4-4-4-4 for ten minutes at 20:00.
+
+**Concept.** Feeding the work is a different skill from feeding the desk.
+
+**Verse.** *"Man shall not live by bread alone, but by every word that proceedeth out of the mouth of
+God."* Matthew 4:4.
+
+**Teaching.** A working day outdoors burns more and hides hunger worse, so the meal at midday has to
+carry the afternoon or the afternoon is paid for out of the evening. The 15:00 score is the data.
+Salt and water on a hot day are not a failure of the plan; they are the plan.
+
+### Week 24 · 2027-06-14 · Flow: the glucose page
+
+**Work.** Light week. Take the nine readings, and write one page: the three food rules that survived,
+the one that did not, and what the belt notch has done since January. No lab draw, by decision — the
+glucose lever is read through the afternoon and the trousers, not through a number.
+
+**Breath.** Resonance 5.5/5.5, ten minutes, twice, and a full breath count.
+
+**Concept.** Keep the rules that survived contact with a real week.
+
+**Verse.** *"Whether therefore ye eat, or drink, or whatsoever ye do, do all to the glory of God."* 1
+Corinthians 10:31.
+
+**Teaching.** Most eating rules die in the third week because they were written for a different life
+than the one being lived. The ones that survive are the ones you can do while tired, which is why order
+and the post-meal walk are still here and the careful weighing is not. Bring someone to the walk.
+
+---
+
+# Block 7 · Weeks 25–28 · Fuel: protein, DHA, D3, creatine
+
+*Why this block, why now:* midsummer, the garden is producing, beef is cheap in bulk, and this is the
+month the four purchases of the year get trialled rather than assumed.
+
+*What a newcomer should expect:* a protein target, three cans of fish a week, a bottle of pills, and a
+scoop of powder. Almost no change to the actual meals.
+
+### Week 25 · 2027-06-21 · The protein target
+
+**Work.** Teach week. No scale, so the target is measured in hands: a palm-sized portion of beef, or
+three eggs, or a fist of cheese, at two meals and a smaller one at the third, every day. That lands an
+older man near the protein he needs without arithmetic. Note it once a day in the ledger as a
+checkmark, not a gram count.
+
+**Breath.** 4-6 after the largest meal, ten minutes.
+
+**Concept.** Muscle is the organ that keeps an old man independent.
+
+**Verse.** *"Who satisfieth thy mouth with good things; so that thy youth is renewed like the eagle's."*
+Psalm 103:5.
+
+**Teaching.** Protein needs rise with age while appetite falls, which is the trap: a man eats less of
+the thing he needs more of. If the target is hard to hit in two meals, that is the argument for the
+third meal and not for a shake. Track it as a yes or no, because the moment it becomes arithmetic, it
+becomes an app, and then it becomes abandoned.
+
+### Week 26 · 2027-06-28 · DHA, D3, creatine
+
+**Work.** Repetition week. Two to three tins of sardines a week, whole, bones and all, or herring if it
+is cheaper. Vitamin D3 2,000 IU daily, which in NW Iowa means all year, not just winter. Creatine 5 g
+daily, any time, no loading. Record nothing except that you took them.
+
+**Breath.** Nasal walking, thirty minutes, one of them a prayer walk.
+
+**Concept.** Three cheap purchases that are not a stack.
+
+**Verse.** *"Behold, I have given you every herb bearing seed ... and every tree."* Genesis 1:29.
+
+**Teaching.** These three are on the list because they are cheap, safe and have the best support per
+dollar of anything you could add: DHA for the brain's own fat, D3 for a man who sees little sun at
+47°F, creatine for muscle and for the modest cognitive effect seen in older adults. They are food-grade
+inputs, not a protocol, and they do not get to grow into a shelf of bottles. If one of them is dropped
+in September, the year does not care.
+
+### Week 27 · 2027-07-05 · Capacity: the hot week
+
+**Work.** Capacity week in the heat. Move the work to 05:30. Digging stops at heat index 103°F, water
+every quarter hour, and the post-meal walk is shortened to five minutes in the shade. Log the heat,
+the hours, and how the head felt at 15:00.
+
+**Breath.** Box 4-4-4-4 under the shade tree, ten minutes, and again at 20:00.
+
+**Concept.** Heat is a load, and the plan has an advance call for it.
+
+**Verse.** *"He giveth snow like wool: he scattereth the hoarfrost like ashes."* Psalm 147:16.
+
+**Teaching.** The rules you make in advance are the ones that hold, which is why the 103°F call was
+written before the summer and not during it. Heat dehydrates the head first and the mouth second, so
+the 15:00 note is the honest measure. Nothing in this block is worth a heat injury, and a skipped week
+in July is a plan working, not failing.
+
+### Week 28 · 2027-07-12 · Flow: the four inputs, judged
+
+**Work.** Light week. Take the nine readings. Write one page judging the four purchases: which one is
+still being taken, which one is invisible, and which one goes into the 2028 budget or out of it.
+
+**Breath.** Resonance, ten minutes, twice.
+
+**Concept.** A supplement that is not taken is a subscription, not a benefit.
+
+**Verse.** *"But godliness with contentment is great gain."* 1 Timothy 6:6.
+
+**Teaching.** Half of all supplements bought are never finished, which means the honest unit of
+judgment is the empty bottle, not the argument for the molecule. Three of these are cheap enough that
+keeping them on faith is defensible; the fourth is not, and you already know which one it is. Bring
+someone to the walk, or rest.
+
+---
+
+# Block 8 · Weeks 29–32 · Senses: hearing, vision, teeth, balance
+
+*Why this block, why now:* the hottest weeks, the least digging, and the only block whose work is
+counting your own repetitions and long silences. Hearing is the biggest single modifiable contributor to dementia risk
+and it is the one most men skip.
+
+*What a newcomer should expect:* a man counting how often he asks people to repeat, and standing on one
+leg in the kitchen with his eyes shut.
+
+### Week 29 · 2027-07-19 · The tone test
+
+**Work.** Teach week. No audiometer, so the week builds the four readings the body can give. **One**:
+count the times a day you ask someone to repeat, for seven days, roughly, in pencil. **Two**: the
+volume number you actually use on the television, written down, and whether it has crept up since last
+winter. **Three**: the clock across the room, ticking, each ear turned toward it, in the quiet, one line
+on whether it is even. **Four**: a conversation in a noisy room, and whether you follow it or nod. Same
+for the eyes: read at the distance you actually read, in the light you actually read in, and note
+whether you hold the page further away than a year ago. Take any free screening that comes along — a
+health fair, a clinic day — and treat it as a gift and not a plan.
+
+**Breath.** Extended exhale 4-6, ten minutes, seated, in silence with eyes closed — attention practice.
+
+**Concept.** Hearing loss is a cognitive load, not an ear problem.
+
+**Verse.** *"The hearing ear, and the seeing eye, the LORD hath made even both of them."* Proverbs 20:12.
+
+**Teaching.** A man who cannot hear spends attention on decoding and has none left for remembering,
+and then he withdraws from conversation, and the withdrawal is the part that costs cognition. If the
+test is bad, the answer is a device and not denial; that is the single highest-value purchase available
+to you this year, and it is not written into the body of the plan because it may not be needed. Get
+the reading first, from yourself, over two weeks.
+
+### Week 30 · 2027-07-26 · Balance and the floor
+
+**Work.** Repetition week. Daily: rise from the floor without hands, five times, and single-leg stand
+30 seconds each leg, eyes open then closed. Twice a week: the five movements. Nothing new in the heat.
+
+**Breath.** Nasal only, standing on one leg, thirty seconds each side — the breath and the balance are
+one system.
+
+**Concept.** Falls are the mechanism by which a good year becomes a bad decade.
+
+**Verse.** *"The steps of a good man are ordered by the LORD: and he delighteth in his way."* Psalm
+37:23.
+
+**Teaching.** The floor test is the most useful thing an older man can practise and the least
+glamorous. Rising without hands requires hip, core and confidence at once, and the man who can do it
+five times has bought himself years of independence. Practise it where a fall is harmless, which is
+the mats and not the kitchen.
+
+### Week 31 · 2027-08-02 · The mouth
+
+**Work.** Capacity week. No instrument, no lab: the free version. Floss daily, salt-water rinse, and
+note any bleeding gums in the ledger as a word. Add a chin-to-chest neck mobility drill, five minutes,
+twice daily, because the neck is where the head's plumbing lives. A cleaning is the one professional
+service the year still allows itself and it is optional; if the money is better spent elsewhere, the
+floss and the rinse are most of the benefit.
+
+**Breath.** One-minute physiological sigh at 15:00 every day, the trough of the day.
+
+**Concept.** The mouth is a vascular organ with a bacterial tenant.
+
+**Verse.** *"Out of the abundance of the heart the mouth speaketh."* Matthew 12:34.
+
+**Teaching.** Periodontal disease tracks with cognitive decline and with cardiovascular disease, and
+the association is strong enough to make a cleaning worth considering once and not strong enough to make it a miracle. Floss is free. The 15:00 sigh is included because the afternoon trough is where the day's
+decisions get made badly.
+
+### Week 32 · 2027-08-09 · Flow: the senses, on paper
+
+**Work.** Light week. Take the nine readings. Write one page: the repeat-count from the week of
+listening, the volume number you are using, how long you can stand on each leg with your eyes shut, and
+the one reading you have been avoiding taking.
+
+**Breath.** Resonance, ten minutes, twice, eyes closed, and listen to the room for the last two
+minutes.
+
+**Concept.** What is not counted is not known.
+
+**Verse.** *"Mine eyes are ever toward the LORD."* Psalm 25:15.
+
+**Teaching.** A reading you have been avoiding is information about you and not about the sense — note
+which one it is before you note its value. Four of these five senses of yourself cost nothing and will
+still be available in September, when the harvest is on and the money and the patience are gone. Bring
+someone, or rest.
+
+---
+
+# Block 9 · Weeks 33–36 · Breath and stress under heat
+
+*Why this block, why now:* the hard month ends, the harvest weeks begin, and the thing that will
+actually degrade the next two months is not fitness but arousal — a man breathing high in his chest at
+every problem.
+
+*What a newcomer should expect:* absurdly simple breath work, done properly, and a lot of walking.
+
+### Week 33 · 2027-08-16 · The long exhale, made permanent
+
+**Work.** Teach week. Two ten-minute sessions daily: 4 in, 6 out, seated, spine tall, no strain. Plus
+the four-minute drill between blocks as always. Log breaths per minute at the end of each.
+
+**Breath.** Extended exhale, as above, and note whether the shoulders moved; if they did, the breath
+was in the chest and not the belly.
+
+**Concept.** The exhale is the only part of the breath you control that lowers arousal.
+
+**Verse.** *"Be careful for nothing; but in every thing by prayer and supplication with thanksgiving
+let your requests be made known unto God."* Philippians 4:6.
+
+**Teaching.** Anxiety is a breathing pattern before it is a thought, which is why the drill works when
+the reasoning does not. Two sessions, same time, same chair, because a practice that needs a mood is
+not a practice. The number to watch is breaths per minute falling with the same counts.
+
+### Week 34 · 2027-08-23 · Capacity: the hard conversation
+
+**Work.** Capacity week. Deliberately put yourself in one hard conversation this week — the county
+office, the neighbour, a family call — and run box breathing for two minutes before and observe what
+happens in the first thirty seconds.
+
+**Breath.** Box 4-4-4-4, two minutes before, and 4-6 for ten minutes after.
+
+**Concept.** Pressure is an assignment; the breath is how you carry it.
+
+**Verse.** *"A soft answer turneth away wrath: but grievous words stir up anger."* Proverbs 15:1.
+
+**Teaching.** Eustress and distress differ mainly in whether you have a plan and a breath. This is the
+week to test the practice in the only place it matters, which is not the cushion but the counter at the
+county office. Note what the voice did, not what you felt; the voice is the observable.
+
+### Week 35 · 2027-08-30 · Heat, cold, and not being silly about either
+
+**Work.** Repetition week. Cold exposure as you already live it — a cold house, cold water at the end
+of a shower, a walk in the wind — done for two minutes and not as a religion. Heat: 15 minutes in the
+sun after 16:00, no more, hydrated. Log both.
+
+**Breath.** Nasal in the cold, exhale on entry, no breath-holds in cold water. Ten minutes of 4-6 after.
+
+**Concept.** Temperature tolerance is training; temperature heroics are a hobby.
+
+**Verse.** *"He appointeth the moon for seasons: the sun knoweth his going down."* Psalm 104:19.
+
+**Teaching.** Cold water raises alertness and mood for an hour and does not repair anything, so it is
+worth two minutes and not twenty. The house at 42°F is already a daily cold exposure and needs no
+elaboration. What matters for the brain is the sleep room, and the one rule from January still stands.
+No breath-holds in water, ever, alone.
+
+### Week 36 · 2027-09-06 · Flow: arousal, measured
+
+**Work.** Light week. Take the nine readings. Write one page: breaths per minute in January against
+now, the voice in the hard conversation, and the one stress habit to keep.
+
+**Breath.** 4-6, ten minutes, twice, then four minutes of silence with no technique at all.
+
+**Concept.** Skill is what you can do when you are not trying.
+
+**Verse.** *"In quietness and in confidence shall be your strength."* Isaiah 30:15.
+
+**Teaching.** The measure of a breath practice is not the practice, it is the Tuesday afternoon. Write
+what actually changed and delete the rest, because a man can collect techniques the way he collects
+tools and never use either. From here the year gets lighter on purpose.
+
+---
+
+# Block 10 · Weeks 37–40 · Maintenance only: the leaf window owns these weeks
+
+*Why this block, why now:* mid-September into October is the heaviest and best soil window of the year
+— most holes, every bag of leaves, the cover crop. A health plan that demands a session now is a plan
+that will be resented. This block is deliberately thin.
+
+*What a newcomer should expect:* nothing new at all. The Thursday block is 40 minutes, not 75, and the
+rest of the week is carrying, digging, walking and sleeping.
+
+### Week 37 · 2027-09-13 · The floor of the plan
+
+**Work.** Maintenance. Thursday 40 minutes: mobility, one carry, breath. Two lifting sessions of 20
+minutes. Daily: post-meal walk, floor rise, single-leg stands. The leaf harvest counts as conditioning
+and as carrying.
+
+**Breath.** 4-6, five minutes, twice daily. That is the whole requirement.
+
+**Concept.** Maintenance is a level, not a pause.
+
+**Verse.** *"He that is faithful in that which is least is faithful also in much."* Luke 16:10.
+
+**Teaching.** Most good years die in the season when the work is real, because the plan was written for
+a man with time. The maintenance floor is deliberately small enough to do on the worst day of the leaf
+window: five minutes of breathing, a walk, a floor rise. If all three happen, the block succeeded.
+
+### Week 38 · 2027-09-20 · Carrying is training
+
+**Work.** Same floor. This week every load is a training event: tall spine, exhale on the lift, distance
+counted in trips. Write the number of trips in the ledger as if it were a set.
+
+**Breath.** Exhale on every lift, nasal at rest, and step-locked 4-6 for the walk back.
+
+**Concept.** The harvest is a loaded carry program with a deadline.
+
+**Verse.** *"The husbandman that laboureth must be first partaker of the fruits."* 2 Timothy 2:6.
+
+**Teaching.** Carrying forty bags of leaves is a stronger stimulus than any session in the gym and it
+arrives free, provided the spine is long and the breath is not held. Count it, or the year's ledger will
+say you did nothing in the best month. Boots, gloves, and no lifting past a full sentence.
+
+### Week 39 · 2027-09-27 · Sleep under load
+
+**Work.** Same floor, with one addition: protect the 20:30 bed time even when the work is unfinished.
+Leave the last row of the season for the morning.
+
+**Breath.** 4-6 at lights-out, ten minutes, no exceptions this week.
+
+**Concept.** The work will take the morning; the night will not come back.
+
+**Verse.** *"It is vain for you to rise up early, to sit up late."* Psalm 127:2.
+
+**Teaching.** The temptation in harvest is to steal from the night, and the night is where the memory of
+the harvest gets written down. A man who finishes the row and loses the sleep has traded soil data for
+a broken week. The unfinished row is the correct decision, and the ledger should record it as a win.
+
+### Week 40 · 2027-10-04 · Flow: the thin block, honestly
+
+**Work.** Light. Take the nine readings, note which ones were not worth taking in this block, and drop
+them. Thursday 40 minutes, and the long walk on Saturday after the group.
+
+**Breath.** 4-6, ten minutes, once, and a full count.
+
+**Concept.** Delete the metric that costs more than it tells you.
+
+**Verse.** *"Every purpose is established by counsel: and with good advice make war."* Proverbs 20:18.
+
+**Teaching.** A number you resent taking will be the first thing abandoned, so the ledger this month is
+allowed to be three lines. Bring someone, or skip. Nothing is owed to the plan that the plan did not
+earn.
+
+---
+
+# Block 11 · Weeks 41–44 · Maintenance, deload, sleep repair
+
+*Why this block, why now:* the light is going, the ground is closing, and this is the month where the
+year's accumulated sleep debt gets paid and the first honest judgment of the whole plan is possible.
+
+*What a newcomer should expect:* easy sessions, early nights, and a page of judgment.
+
+### Week 41 · 2027-10-11 · Deload
+
+**Work.** Deload week: two lifting sessions at half the sets, walks daily, no digging, no isometrics.
+Sleep 20:00 to 04:00 all week if you can.
+
+**Breath.** Extended exhale, ten minutes, twice a day, and one session of nothing but silence.
+
+**Concept.** A deload is where the year's work becomes yours.
+
+**Verse.** *"Come ye yourselves apart into a desert place, and rest a while."* Mark 6:31.
+
+**Teaching.** The body does not get stronger in the session, it gets stronger in the week after, and a
+man who never deloads is a man who has been training the same three weeks since March. Sleeping an
+extra half hour for one week is not indulgence; it is the only way to find out how much debt was there.
+
+### Week 42 · 2027-10-18 · D3 and darkness
+
+**Work.** Repetition. D3 daily through the dark months, morning light walk within an hour of rising even
+when it is grey, and the lamp on at 06:00 in the kitchen if the sky is no help. Lifting resumes full.
+
+**Breath.** Nasal walk, thirty minutes, in the cold, and 4-6 after.
+
+**Concept.** In this latitude, winter is a light problem before it is a mood problem.
+
+**Verse.** *"While the earth remaineth, seedtime and harvest, and cold and heat, and summer and winter,
+and day and night shall not cease."* Genesis 8:22.
+
+**Teaching.** A man at 43°N in November gets almost no vitamin D from the sun and very little morning
+light, and both are cheap to fix with a bottle and a lamp. The walk in the grey is not a mood
+intervention, it is a clock intervention, and the clock is what keeps the sleep regular through
+February. Start it now, not in January when it is already dark at both ends of the day.
+
+### Week 43 · 2027-10-25 · Capacity: the cold session
+
+**Work.** Capacity week. One full Thursday block outdoors or in an unheated room: 25 minutes of work,
+then breath, then the teaching, in the cold. Note the hands and the attention.
+
+**Breath.** Nasal only, ten minutes, cold, and the physiological sigh at the end.
+
+**Concept.** Attention degrades with cold hands before it degrades with cold judgment.
+
+**Verse.** *"He giveth snow like wool."* Psalm 147:16.
+
+**Teaching.** The cold house is a training environment and this is the week to test what it costs,
+which is fine motor control first. Wear what you need for the hands and keep the rest cold. Nothing in
+this session is heroic; it is a rehearsal for the power being out.
+
+### Week 44 · 2027-11-01 · Flow: the year, half judged
+
+**Work.** Light. Take the nine readings. Write two pages: what moved since January, what did not, and
+what you would delete if you had to cut the plan in half.
+
+**Breath.** Resonance, ten minutes, twice.
+
+**Concept.** Halfway judgment is worth more than a final one, because it can still be acted on.
+
+**Verse.** *"Let us search and try our ways, and turn again to the LORD."* Lamentations 3:40.
+
+**Teaching.** Two numbers usually move and six do not, and the ones that move are the ones to defend
+next year. If nothing moved, the honest conclusion is that the plan was not run, not that it failed,
+and the January page will say which. Bring someone to read the two pages aloud.
+
+---
+
+# Block 12 · Weeks 45–48 · Frozen ground: retest what moved
+
+*Why this block, why now:* the ground is going hard, the digging is over, and this is the block where
+the year's claims get tested rather than asserted.
+
+*What a newcomer should expect:* a man repeating January's tests in a cold room, and disagreeing with
+the results.
+
+### Week 45 · 2027-11-08 · Re-run the nine
+
+**Work.** Teach week. All nine readings exactly as in week 1, same day, same time, same route, same
+boots. Write them beside January's in one table.
+
+**Breath.** Extended exhale, ten minutes, and the breath count to compare with January.
+
+**Concept.** A test only counts if it is the same test.
+
+**Verse.** *"Prove all things; hold fast that which is good."* 1 Thessalonians 5:21.
+
+**Teaching.** Change the route or the boots and the comparison is worthless, which is why week 1
+insisted on the details. Do the tests before you have decided what you hope they say. A man who has
+already concluded will read the number as confirmation; the table does not care.
+
+### Week 46 · 2027-11-15 · The strength retest
+
+**Work.** Repetition. Chair stands against January, the carry distance against April, and one
+five-movement session at the load that was hard in April. Note where the form broke.
+
+**Breath.** Exhale on the drive, no strain holds, ten minutes of 4-6 after.
+
+**Concept.** Strength is the number that most reliably improves and most reliably predicts independence.
+
+**Verse.** *"His eye was not dim, nor his natural force abated."* Deuteronomy 34:7.
+
+**Teaching.** Moses at a hundred and twenty is the standard, not the promise, but it is the direction.
+If the carry went from 40 metres to 60 at the same weight, that is a year of independence bought. If it
+went backwards, the cause is almost always sleep, food or a missed block, in that order.
+
+### Week 47 · 2027-11-22 · The brain questions, asked honestly
+
+**Work.** Capacity week. Three questions, written answers, no hedging: do you hear as well as last
+year; do you remember names as well; is there anything you have started avoiding because it is hard.
+Then the two-minute version of each: a phone number memorized cold, a route recalled without the map,
+a paragraph read and summarized aloud.
+
+**Breath.** 4-6 for ten minutes, then read Psalm 71 aloud.
+
+**Concept.** The thing to watch is avoidance, not forgetting.
+
+**Verse.** *"Cast me not off in the time of old age; forsake me not when my strength faileth."* Psalm
+71:9.
+
+**Teaching.** Ordinary forgetting is not decline; changing what you are willing to attempt is the
+signal worth acting on. Ask the questions in November, write the answers, and put the page where you
+will find it next year, because the comparison is the whole value. If something has changed, the answer
+is your own two-week log and a professional set of ears before it is a supplement.
+
+### Week 48 · 2027-11-29 · Flow: the table
+
+**Work.** Light. Finish the comparison table, one page, January against November, nine rows. Nothing
+else.
+
+**Breath.** Resonance, ten minutes, twice, and a full count.
+
+**Concept.** One page of numbers outlives a year of feelings.
+
+**Verse.** *"So teach us to number our days."* Psalm 90:12.
+
+**Teaching.** The table is the deliverable of the entire year. If it is honest, it is also the only
+thing that will make January's plan better than this one. Bring someone to look at it with you; a
+second pair of eyes catches the row you are explaining away.
+
+---
+
+# Block 13 · Weeks 49–52 · Re-measure, keep three, write 2028
+
+*Why this block, why now:* the year closes with the ground frozen and the house cold, which is the same
+condition it opened in, and the only thing that should differ is the page.
+
+*What a newcomer should expect:* a man pruning. Almost nothing is added.
+
+### Week 49 · 2027-12-06 · Keep three
+
+**Work.** Teach week. From the year, choose exactly three things to carry into 2028 and write them as
+instructions, not intentions: "pulse on waking, every day", "Thursday 75 minutes", "post-meal walk". Three is the
+limit, because three is what survives a bad month.
+
+**Breath.** Extended exhale, ten minutes, twice.
+
+**Concept.** Three carried habits beat twelve abandoned ones.
+
+**Verse.** *"Let your yea be yea; and your nay, nay."* James 5:12.
+
+**Teaching.** The plan that survives is the one small enough to run in a bad week, so the year-end work
+is subtraction and not addition. Name the three in the imperative and put them where the day will meet
+them. Anything else is planning to feel good in December.
+
+### Week 50 · 2027-12-13 · Delete the rest
+
+**Work.** Repetition week. Remove everything from the ledger that was not used, close out the powders and the
+half-used bottles, and write a short note on each abandoned item saying why. Empty the shelf.
+
+**Breath.** 4-6, ten minutes, and one session of silence.
+
+**Concept.** If it costs more than it returns, delete it.
+
+**Verse.** *"Let us lay aside every weight."* Hebrews 12:1.
+
+**Teaching.** Every abandoned habit has a reason, and the reason is the most useful sentence you will
+write all year, because it prevents the same purchase in 2028. Archive the note. Honest readings only.
+
+### Week 51 · 2027-12-20 · The week of no measuring
+
+**Work.** Capacity week inverted: no tests, no ledger, no sessions except walking and the group. Sleep,
+eat, pray, dig nothing, write nothing.
+
+**Breath.** Box breathing once a day, ten minutes, and otherwise nothing.
+
+**Concept.** A plan that cannot be set down for a week is not a plan, it is a worry.
+
+**Verse.** *"Be still, and know that I am God."* Psalm 46:10.
+
+**Teaching.** The discipline has to be able to rest or it becomes an idol with a spreadsheet. One week
+with no numbers proves the year was about the body and not about the record. If the week feels like
+loss, that is the finding, and it is worth writing down.
+
+### Week 52 · 2027-12-27 · The 2028 page
+
+**Work.** Flow. One page: the three carried habits, the two readings that moved, the one that did not,
+the warning signs you have learned by heart, and the single experiment for 2028. Nothing else. Then take
+the nine readings one last time so the year ends with a coordinate.
+
+**Breath.** Extended exhale, ten minutes, twice, and the breath count beside January's.
+
+**Concept.** A year ends usefully when it hands the next year one page and no guilt.
+
+**Verse.** *"Hope thou in God: for I shall yet praise him."* Psalm 42:11.
+
+**Teaching.** The next year's plan is written in a paragraph, and it starts from the table and not from
+ambition. If only two things moved, the year was a success and the plan should look almost the same. Be
+glad-hearted about the six that did not; they were not the point, and the six that did are the reason
+you will still be digging at seventy.
+
+---
+
+# Appendices
+
+## A. The ledger, one page
+
+A plain Markdown file, one row a week, nothing else. Columns: date, waking pulse (beats/30 s), breath
+rate, chair stands, single-leg (L/R seconds), floor rise (word), usual walk (stove clock), talk test at
+the hill (words), recovery breaths, belt notch (phrase), sleep (hours, wakings, one word), sessions
+done, protein hit (Y/N), one sentence. Fourteen columns and fifty-two rows, all of them countable on
+your fingers. An agent can read it and summarize the month; no app can lock it, and nothing in it needs
+a battery.
+
+## B. The one-page card, for the wall
+
+1. Up 04:00, bed 20:30. Room 60–64°F. Phone in the kitchen.
+2. Holy Hour first, then count the pulse.
+3. Thursday 75 minutes. Sunday nothing.
+4. Four minutes of movement every thirty minutes.
+5. Walk after every supper.
+6. Pulse and breaths, counted on waking. Nothing to buy.
+7. Protein at every meal, vegetables first.
+8. Sardines twice a week; D3 and creatine only if they are already on the shelf.
+9. Wall sit four holds, three days a week.
+10. Floor rise five times, every day.
+11. Heat index 103°F: stop. Cold water: two minutes, never alone. No breath-holds in water.
+12. Two of the five warning signs for two weeks: one measurement, once.
+
+## C. The nine readings, and what "good" looks like at your age
+
+Not targets to chase — coordinates to compare against yourself. The direction of travel is the point,
+and every one of these is taken with the body and a stove clock.
+
+| Reading | How you take it | The direction that matters |
+|---|---|---|
+| Waking pulse | Count beats for 30 s at the wrist, three mornings | Down slowly, and steady |
+| Breaths per minute at rest | Count for a minute, seated, after ten minutes of nothing | Down |
+| Chair stands in 30 s | Count, one hand on the counter for safety only | Up |
+| Single-leg stand, eyes closed | Count seconds, best of three each side | Up toward 30 s each side |
+| Floor rise | Word, not number: "no hands", "one hand", "a knee" | Fewer supports |
+| Usual walk, timed | The stove clock on the same route | Same route, less time |
+| Talk test at the hill | Words you can say at the top on one breath | More words |
+| Recovery breaths | Breaths to normal breathing after that hill | Fewer |
+| Belt notch | Which notch, and how the trousers sit | Same trousers, more notches comfortable |
+
+**What is not on this list, and why:** blood pressure, glucose, weight, waist in inches, oxygen
+saturation and hearing in decibels. Any of them would be a better measurement than the proxy beside it.
+All of them need an instrument, and the year has decided not to depend on one. The proxies are honest
+about being proxies; the warning-sign trigger at the front of the document is what stands in for the
+numbers you cannot take.
+
+## D. When a week goes wrong
+
+Do the current week, take the numbers, say nothing about the gap. There is no making up. A missed block
+gets a thirty-second recentering and a restart. If two blocks are missed, the re-entry is Block 10's
+maintenance floor for two weeks, then resume where the calendar is, not where you left off. The plan is
+a rotation, not a ladder.
+
+## E. Where the design comes from
+
+The Rule of Bruno for the shape of the day (04:00, thirty-minute blocks, four minutes of movement,
+Sunday Sabbath, victory log, examen). `mzb-body-temple` for the training principles — breath as the
+hinge, RPE spoken in full, form breaks the set, the four dimensions in every session, and the explicit
+refusal to put effort into doctor visits and pharma instead of into movement. `mzb-ascetic-homestead`
+for the $10-a-day budget and the cold house. `mzb-soil-quality-lab/references/2027-soil-roadmap.md` for
+the seasonal calendar, the 103°F call and the digging block. The six levers are the order I would put
+them in after reading the sleep-regularity, cardiorespiratory-fitness, resistance-training,
+SPRINT-MIND, glycemia and Lancet-commission literature — and if a 2028 paper reorders them, the order
+changes and the document does not get rewritten, because it is a rotation, not a doctrine.
+
+**Soli Deo gloria.**
+
+---
+
+## Revision note, 2026-11-30
+
+The first draft of this document bought a cuff, an oximeter, a scale and a grip tool, and budgeted $415.
+It was rewritten the same day under a hard rule: **no gear, no gauges, no wearable, no lab work.** What
+that costs is stated where it matters instead of hidden — blood pressure, glucose, weight and hearing in
+decibels are no longer measurable by you at all, so the plan substitutes the inputs you control, the
+proxies the body will give, and a two-week warning-sign trigger that buys exactly one measurement if it
+ever fires. What it buys is a year that cannot be abandoned because the battery died, the cuff broke,
+the app changed hands, or the money got tight. The instrument is you: it travels, it needs no
+calibration, and it is the thing the year was supposed to strengthen in the first place.

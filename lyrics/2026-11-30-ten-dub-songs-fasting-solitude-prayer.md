@@ -242,7 +242,7 @@ in the cold
 # 4. Selah
 
 **Text:** Psalm 55:6-8, with Hosea 2:14.
-**Claim:** solitude is not punishment and not escape; it is the place God takes you to talk like a lover.
+**Claim:** solitude is not punishment and not escape; it is the place God takes you to talk like it's an intimate Father-son talk ... just like Jehovah talking to Abram or Moses ... the important thing is to knock off your yodeling and LISTEN.
 **Tags:** dub instrumental weight, 66 BPM, one-drop and deep sine bass, congas and shaker, pedal steel in long slides, muted trumpet far back, enormous tape echo, vocal dry and close, three full seconds of nothing before each "selah".
 
 [Verse]
@@ -443,7 +443,7 @@ in the far north
 and the water
 is a name
 I haven't heard yet
-and I'm fifty-something
+and I'm sixty-something
 on a hard floor
 arguing with God
 like a man
