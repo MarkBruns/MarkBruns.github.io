@@ -113,6 +113,38 @@ the parapet
 before
 the guest
 
+
+[Scat]
+day-o
+day-o
+scat
+scat
+
+[Auctioneer Chant]
+build
+the parapet
+before
+the guest
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+the parapet
+once and stops)
+
+[Gospel Choir]
+build
+(build)
+the parapet
+(the parapet)
+
+[Yodel]
+a-lay-ee
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 no blood
 on this house
@@ -120,6 +152,31 @@ and no story
 about how
 it happened
 so fast
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+the parapet is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -197,6 +254,39 @@ and he said
 it was
 a joke
 
+
+[Scat]
+bim-bam
+flint
+bim-bam
+flint
+
+[Auctioneer Chant]
+firebrands
+arrows
+death
+and he said
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+a madman with firebrands
+once and stops)
+
+[Gospel Choir]
+firebrands
+(firebrands)
+arrows
+(arrows)
+
+[Yodel]
+o-del-ay-ee
+o-del-ay
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 nobody
 gets to be
@@ -206,6 +296,31 @@ and nobody
 gets to be
 funny
 about it
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+a madman with firebrands is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -284,12 +399,69 @@ and no man
 was
 hunting
 
+
+[Scat]
+doo-doo
+day
+doo-doo
+night
+
+[Auctioneer Chant]
+the head
+slippeth
+from the helve
+and no man
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+the axe head
+once and stops)
+
+[Gospel Choir]
+the head
+(the head)
+slippeth
+(slippeth)
+
+[Yodel]
+o-del-ay-ee
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 six cities
 for the man
 who did not
 hate
 his brother
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+the axe head is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -364,6 +536,38 @@ and hide
 the simple
 passeth on
 
+
+[Scat]
+one note
+and a
+scat
+phrase
+
+[Auctioneer Chant]
+foresee
+and hide
+the simple
+passeth on
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+the simple passeth on
+once and stops)
+
+[Gospel Choir]
+foresee
+(foresee)
+and hide
+(and hide)
+
+[Yodel]
+a-lay-ee
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 avoid
 the fight
@@ -371,6 +575,31 @@ and you
 already
 won
 one
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+the simple passeth on is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -449,6 +678,39 @@ word
 a certain
 man
 
+
+[Scat]
+wey-o
+wey-o-o
+and the
+steel
+
+[Auctioneer Chant]
+a certain
+sound
+a certain
+word
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+the uncertain trumpet
+once and stops)
+
+[Gospel Choir]
+a certain
+(a certain)
+sound
+(sound)
+
+[Yodel]
+o-del-ay-ee
+o-del-ay
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 say it
 plain
@@ -456,6 +718,31 @@ or
 don't
 say
 it
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+the uncertain trumpet is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -527,6 +814,38 @@ for lack
 of knowledge
 so teach
 
+
+[Scat]
+doo-way
+doo-way-o
+bim
+bam
+
+[Auctioneer Chant]
+perish
+for lack
+of knowledge
+so teach
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+my people perish
+once and stops)
+
+[Gospel Choir]
+perish
+(perish)
+for lack
+(for lack)
+
+[Yodel]
+o-del-ay-ee
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 put the card
 in the case
@@ -534,6 +853,31 @@ and the lesson
 in the kid
 and the kid
 in the field
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+my people perish is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -619,6 +963,38 @@ and say
 it
 plain
 
+
+[Scat]
+day-o
+day-o
+scat
+scat
+
+[Auctioneer Chant]
+who shall
+go down
+and who
+shall stay
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+who shall go down
+once and stops)
+
+[Gospel Choir]
+who shall
+(who shall)
+go down
+(go down)
+
+[Yodel]
+a-lay-ee
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 a plan
 that cannot
@@ -628,6 +1004,31 @@ is not
 a plan
 it's
 a trap
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+who shall go down is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -696,6 +1097,39 @@ breadth
 and not
 miss
 
+
+[Scat]
+bim-bam
+flint
+bim-bam
+flint
+
+[Auctioneer Chant]
+a hair's
+breadth
+and not
+miss
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+a hair's breadth
+once and stops)
+
+[Gospel Choir]
+a hair's
+(a hair's)
+breadth
+(breadth)
+
+[Yodel]
+o-del-ay-ee
+o-del-ay
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 accuracy
 is a kind
@@ -703,6 +1137,31 @@ of
 honesty
 with
 yourself
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+a hair's breadth is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -771,12 +1230,69 @@ left hand
 both
 hands
 
+
+[Scat]
+doo-doo
+day
+doo-doo
+night
+
+[Auctioneer Chant]
+right hand
+left hand
+both
+hands
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+both hands
+once and stops)
+
+[Gospel Choir]
+right hand
+(right hand)
+left hand
+(left hand)
+
+[Yodel]
+o-del-ay-ee
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 both hands
 and both
 feet
 and one
 head
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+both hands is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -869,12 +1385,69 @@ beyond thee
 read
 the fall
 
+
+[Scat]
+one note
+and a
+scat
+phrase
+
+[Auctioneer Chant]
+beyond thee
+beyond thee
+read
+the fall
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+beyond thee
+once and stops)
+
+[Gospel Choir]
+beyond thee
+(beyond thee)
+beyond thee
+(beyond thee)
+
+[Yodel]
+a-lay-ee
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 the arrow
 said
 what
 the mouth
 could not
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+beyond thee is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -961,6 +1534,39 @@ and the hand
 was his
 own
 
+
+[Scat]
+wey-o
+wey-o-o
+and the
+steel
+
+[Auctioneer Chant]
+thrice
+and stayed
+and the hand
+was his
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+thrice and stayed
+once and stops)
+
+[Gospel Choir]
+thrice
+(thrice)
+and stayed
+(and stayed)
+
+[Yodel]
+o-del-ay-ee
+o-del-ay
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 nobody
 else
@@ -968,6 +1574,31 @@ quit
 that day
 in that
 room
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+thrice and stayed is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -1036,6 +1667,38 @@ and the Lord
 sees
 the flight
 
+
+[Scat]
+doo-way
+doo-way-o
+bim
+bam
+
+[Auctioneer Chant]
+at a venture
+at a venture
+and the Lord
+sees
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+at a venture
+once and stops)
+
+[Gospel Choir]
+at a venture
+(at a venture)
+at a venture
+(at a venture)
+
+[Yodel]
+o-del-ay-ee
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 between
 the joints
@@ -1044,6 +1707,31 @@ harness
 and nobody
 aimed
 there
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+at a venture is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -1115,11 +1803,68 @@ the smith
 the instrument
 the work
 
+
+[Scat]
+day-o
+day-o
+scat
+scat
+
+[Auctioneer Chant]
+the coals
+the smith
+the instrument
+the work
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+the smith bloweth the coals
+once and stops)
+
+[Gospel Choir]
+the coals
+(the coals)
+the smith
+(the smith)
+
+[Yodel]
+a-lay-ee
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 bring forth
 the instrument
 then answer
 for it
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+the smith bloweth the coals is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -1188,6 +1933,39 @@ and he
 shall be
 hungry
 
+
+[Scat]
+bim-bam
+flint
+bim-bam
+flint
+
+[Auctioneer Chant]
+it shall break
+and he
+shall be
+hungry
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+it shall break
+once and stops)
+
+[Gospel Choir]
+it shall break
+(it shall break)
+and he
+(and he)
+
+[Yodel]
+o-del-ay-ee
+o-del-ay
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 the bench
 is honest
@@ -1196,6 +1974,31 @@ and honest
 work
 is
 tiring
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+it shall break is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -1269,6 +2072,38 @@ plain
 is
 clean
 
+
+[Scat]
+doo-doo
+day
+doo-doo
+night
+
+[Auctioneer Chant]
+no tool
+upon it
+plain
+is
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+no tool upon it
+once and stops)
+
+[Gospel Choir]
+no tool
+(no tool)
+upon it
+(upon it)
+
+[Yodel]
+o-del-ay-ee
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 true
 and
@@ -1277,6 +2112,31 @@ and
 plain
 and
 quiet
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+no tool upon it is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -1352,6 +2212,38 @@ in his business
 before
 kings
 
+
+[Scat]
+one note
+and a
+scat
+phrase
+
+[Auctioneer Chant]
+diligent
+in his business
+before
+kings
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+diligent in his business
+once and stops)
+
+[Gospel Choir]
+diligent
+(diligent)
+in his business
+(in his business)
+
+[Yodel]
+a-lay-ee
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 the work
 is the
@@ -1360,6 +2252,31 @@ and it
 cannot
 be
 faked
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+diligent in his business is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -1427,6 +2344,39 @@ to the
 ten
 thousandth
 
+
+[Scat]
+wey-o
+wey-o-o
+and the
+steel
+
+[Auctioneer Chant]
+wrought
+with the
+Spirit
+to the
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+wrought with the spirit
+once and stops)
+
+[Gospel Choir]
+wrought
+(wrought)
+with the
+(with the)
+
+[Yodel]
+o-del-ay-ee
+o-del-ay
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 wisdom
 and understanding
@@ -1434,6 +2384,31 @@ and knowledge
 and workmanship
 in that
 order
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+wrought with the spirit is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -1510,6 +2485,38 @@ and the other
 hand
 free
 
+
+[Scat]
+doo-way
+doo-way-o
+bim
+bam
+
+[Auctioneer Chant]
+tool
+in one hand
+and the other
+hand
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+tool in one hand
+once and stops)
+
+[Gospel Choir]
+tool
+(tool)
+in one hand
+(in one hand)
+
+[Yodel]
+o-del-ay-ee
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 and we
 built
@@ -1517,6 +2524,31 @@ the wall
 in fifty
 two
 days
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+tool in one hand is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -1593,11 +2625,68 @@ is not
 quickly
 broken
 
+
+[Scat]
+day-o
+day-o
+scat
+scat
+
+[Auctioneer Chant]
+a threefold
+cord
+is not
+quickly
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+a cord of three
+once and stops)
+
+[Gospel Choir]
+a threefold
+(a threefold)
+cord
+(cord)
+
+[Yodel]
+a-lay-ee
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 who
 is
 your
 three
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+a cord of three is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -1675,6 +2764,39 @@ safety
 count
 the men
 
+
+[Scat]
+bim-bam
+flint
+bim-bam
+flint
+
+[Auctioneer Chant]
+counsel
+and
+safety
+count
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+in the multitude of counsellors
+once and stops)
+
+[Gospel Choir]
+counsel
+(counsel)
+and
+(and)
+
+[Yodel]
+o-del-ay-ee
+o-del-ay
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 write it
 down
@@ -1683,6 +2805,31 @@ read it
 back
 to the
 men
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+in the multitude of counsellors is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -1762,6 +2909,38 @@ by
 the
 many
 
+
+[Scat]
+doo-doo
+day
+doo-doo
+night
+
+[Auctioneer Chant]
+by
+three
+hundred
+not
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+the three hundred
+once and stops)
+
+[Gospel Choir]
+by
+(by)
+three
+(three)
+
+[Yodel]
+o-del-ay-ee
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 and they
 blew
@@ -1772,6 +2951,31 @@ and the
 pitchers
 broke
 first
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+the three hundred is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -1862,6 +3066,38 @@ more
 are
 with us
 
+
+[Scat]
+one note
+and a
+scat
+phrase
+
+[Auctioneer Chant]
+fear not
+more
+are
+with us
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+more with us
+once and stops)
+
+[Gospel Choir]
+fear not
+(fear not)
+more
+(more)
+
+[Yodel]
+a-lay-ee
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 how shall
 we do
@@ -1869,6 +3105,31 @@ and the answer
 was
 look
 again
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+more with us is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -1952,6 +3213,39 @@ or
 carry
 the blood
 
+
+[Scat]
+wey-o
+wey-o-o
+and the
+steel
+
+[Auctioneer Chant]
+blow
+the trumpet
+or
+carry
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+the watchman
+once and stops)
+
+[Gospel Choir]
+blow
+(blow)
+the trumpet
+(the trumpet)
+
+[Yodel]
+o-del-ay-ee
+o-del-ay
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 say it
 plain
@@ -1961,6 +3255,31 @@ and let
 him
 be
 annoyed
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+the watchman is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -2065,6 +3384,38 @@ into
 its
 place
 
+
+[Scat]
+doo-way
+doo-way-o
+bim
+bam
+
+[Auctioneer Chant]
+put it up
+again
+into
+its
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+put it up again
+once and stops)
+
+[Gospel Choir]
+put it up
+(put it up)
+again
+(again)
+
+[Yodel]
+o-del-ay-ee
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 the man
 who can
@@ -2072,6 +3423,31 @@ and
 does
 not
 that one
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+put it up again is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
@@ -2158,6 +3534,38 @@ answer
 for
 it
 
+
+[Scat]
+day-o
+day-o
+scat
+scat
+
+[Auctioneer Chant]
+deliver
+them
+or
+answer
+sold
+
+[Trumpet Solo]
+(sparse modal, no build, no show, and the horn says
+deliver them
+once and stops)
+
+[Gospel Choir]
+deliver
+(deliver)
+them
+(them)
+
+[Yodel]
+a-lay-ee
+o
+
+[Dub]
+(the vocal comes back in pieces and the bass carries it)
+
 [Outro]
 as much
 as lieth
@@ -2211,6 +3619,31 @@ case is better at both jobs.
 fingers to fight."* It is the best verse in the set and it makes a poor song, because it is a boast if the
 man singing it has not learned verse 2, *"my goodness, and my fortress."* Keep the pair, quote them in the
 room before the drill, and don't put them on a hook.
+[Dub]
+(yodeling inspired scat vocal displays the joy that words can't)
+
+[Refrain]
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+loose the bands
+undo the load
+
+Selah!
+
+Selah!
+
+Selah!
+
+deliver them is a LOVE song
+... of FREEDOM
+
+[Dub]
+(yodeling gospel chorus inspired scat vocal displays the charismatic joy that words or language can't touch)
+
 
 ---
 
