@@ -1,6 +1,6 @@
 # Roadmap
 
-# **The Agentic Knowledge Architect: A 100-Day Plan for AI-Driven Personal Knowledge Management**
+# **The Agentic BASB Architect: A 100-Day Plan for AI-Driven Personal Knowledge Management**
 
 ## **Introduction: The Shift to Agentic Development**
 
