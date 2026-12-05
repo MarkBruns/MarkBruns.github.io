@@ -1,10 +1,8 @@
 # Summary
 
-- [Process JOURNAL](Journal.md)
-
 - [Gratitude Lifestyle](Manifesto.md)
 
-- [PKM Methodology](nested/Roadmap.md)
+- [PKM Methodology Roadmap](nested/Roadmap.md)
   - [PARA Architecture](nested/Architecture.md)
     - [Projects](./1.Projects/Template.md)  
       - [Christian Spiritual Health](./1.Projects/staging/01ChristianSpiritualHealth.md)
@@ -18,3 +16,6 @@
     - [Resources](./3.Resources/Template.md)
     - [Archives](./4.Archives/Template.md)
   
+  - [Process JOURNAL](Journal.md)
+
+

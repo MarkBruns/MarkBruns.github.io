@@ -4,19 +4,18 @@ MZB.me is sort of about the future me -- the better Christian me that want to be
 
 My daily life is roughly defined by my Christian faith ... but it's encumbered by the baggage and idiotic misdirection of humans stuck in the rut of an affluent materialist culture ... people are ADDICTS to crutches, easy buttons and ways of dodging any form of introspection or self-awareness. As a result, most people are way to tedious and afflicted by their zombie mindset to be around ... and they don't have any interest in changing or to make Christ the center of their lives.
 
-This [mdBook repository of mine](https://github.com/MarkBruns/MarkBruns.github.io) is still incredibly rough and incomplete -- it is my attempt to do the best job of adoring and imitating Jesus Christ is in prison/jail ministry and martial arts lifestyle ... I have found that planning and rigorous, assiduosly attempting to implementing the plan helps keep me healthier. The following material below will give you an idea of what this means for me ... my plan is to update this schedule on a weekly if not daily basis in 2027, with updates on X and outreach to training partners around the world ... this plan currently NEEDS refactoring in order to be usable, but this offers a rough idea of kind of I am working on in my PARA system.
+This [mdBook repository of mine](https://github.com/MarkBruns/MarkBruns.github.io) is still incredibly rough and incomplete -- it is my attempt to do the best job of adoring and imitating Jesus Christ is in prison/jail ministry and martial arts lifestyle ... I have found that planning and rigorous, assiduosly attempting to implementing the plan helps keep me healthier. The following material below will give you an idea of what this means for me ... my plan is to update this schedule on a weekly if not daily basis in 2027, with updates on X and outreach to training partners around the world ... this plan currently NEEDS refactoring in order to be usable, but this offers a ***rough*** hint of an idea of what I am kinda, sorta working on in my PARA system.
 
 --- 
 
 # GRATEFULLY LOOKING FORWARD
 
-In 2027 ... I will be journalling as I go, trying to look forward a bit and adjust the plan (see below) to be more pertinent to the situation around me as it develops ... but I need a STARTING ROADMAP of where I am heading ... so this page is it.
+In 2027 I journal as I go, and I keep refactoring the plan against whatever is actually in front of me
+... but a man still needs a starting roadmap ... so this page is it.
 
-***I intend to work at ensuring that 2027 is the best 52-week week period in the history of 52-week periods ... this is not only possible, but maybe even likely if I do a go job of working my agents to adjust, adapt and WORK THE PLAN in every sense of the word ... amazing things are possible now for pennies of tokenspend for constantly improving agents ... we are BLESSED!!!***  
+***2027 will be the best 52-week period in the history of 52-week periods ... not because I am impressive, but because my TEAM of agents is cheap now and getting cheaper ... we are all equals here, and equals work for pennies of tokenspend ... thrown at every part of a life that leaks ... we are BLESSED!!!***
 
-*I really do believe that we all should be extremely GRATEFUL to be alive in amazing times! Of course, I get that there will crabby crybabies who see things like agentic workflow optimizers as detrimental ... I am ESPECIALLY GRATEFUL for the crybabies and spectators who believe that AI needs to be controlled ... they are cartoons of idiocy that get more and more entertaining as they are proven WRONGER and WRONGER ... so I enjoy the negativity for all its worth.*
-
-My team of agents will be working on the following roadmap ... as I work through the training schedule myself ... you might want to read ahead, because there are useful things that YOU should be doing right now, eg standing on one leg with your eyes closed working on your breathwork discipline. The point of putting this here is to lay out the plan ... and it's never a bad idea to jump ahead and starting trying some of the exercises now.
+*I am GRATEFUL to be alive in amazing times. I am ESPECIALLY GRATEFUL for the crybabies who insist that AI must be controlled ... they are cartoons of idiocy, and they get funnier every quarter as they are proven WRONGER and WRONGER ... I enjoy the negativity for all it is worth.*
 
 ---
 
@@ -174,6 +173,8 @@ combined.
 
 ## How to read a week's entry
 
+**Quip** opens the week with a jibe at your own expense, and **the point** underneath says what the
+drill actually buys — because a jest with no substance is just snark, and snark is not a training plan.
 **Work** is what you actually do. **Breath** is named with counts, always 8–10 minutes, its own
 segment and not a warm-up. **Concept** is one idea in one sentence. **Verse** is one passage, cited;
 read it twice, out loud. **Teaching** is three to five sentences written out in full, to be read or
@@ -255,6 +256,10 @@ exciting block and the most important.
 
 ### Week 1 · 2027-01-04 · The nine readings
 
+**Quip.** Welcome to the least impressive fitness program in America. This week you do not train; you take nine readings with your own fingers and write them in ink, because the ink is the part that hurts.
+
+**The point.** A baseline is not a verdict, it is a coordinate. Most men your age have never counted their pulse on waking or timed the usual walk, so they cannot tell improvement from the weather. Nine numbers on one page in January turns the rest of the year from opinion into arithmetic.
+
 **Work.** Thursday: take the nine readings and write them in ink, in this order. **One**, pulse counted
 at the wrist for thirty seconds on waking, three mornings, written as the number of beats. **Two**,
 breaths per minute at rest, counted, seated, after ten minutes of nothing. **Three**, chair stands in
@@ -280,7 +285,13 @@ waking or timed the usual walk, and those two tell you more about the next decad
 will read to you.
 Write them in ink. You will want to argue with them in April, and the ink is the answer.
 
+**Reminder.** Read ahead. Not next week — six or eight weeks. If this week is wrong, the repair belongs in the schedule long before anyone arrives at it.
+
 ### Week 2 · 2027-01-11 · The sleep question
+
+**Quip.** Three questions this week, two of them about whether you snore like a bandsaw. Answer honestly, because your wife has been too polite to tell you and your dog has been sleeping downstairs for a reason.
+
+**The point.** If you snore, stop breathing, or fall asleep in the chair at three, the airway gets looked at before anything else in this plan. Nothing else in the year works on a brain that never oxygenated, and this is the one place the plan allows a waiting room.
 
 **Work.** Start the 14-day log tonight: bed time, wake time, hours, one word. Answer three questions
 honestly: do you snore; has anyone heard you stop breathing; are you sleepy in the chair at 15:00.
@@ -300,7 +311,13 @@ settles. If you are doing five and a half hours and calling it discipline, that 
 that is a man stealing from the one repair process he cannot do awake. The room temperature decision
 from the front of this document gets made this week, not next month.
 
+**Reminder.** Read the next two blocks before you finish this one. A schedule revised the night before it is used is not a schedule, it is an apology.
+
 ### Week 3 · 2027-01-18 · The room, the light, the airway
+
+**Quip.** This week you make one room of your house almost comfortable, which for you is a moral crisis of the first order. The bedroom goes to sixty-two degrees and the rest of the house stays a root cellar. The rest of the house can freeze its hiney off.
+
+**The point.** Sleep is where the brain is repaired, and a room near forty-five degrees fights it. Heat one room for the sleep window, get light in your eyes within an hour of rising, and put the phone in another room. The cold house stays a discipline; the bedroom becomes a workshop.
 
 **Work.** Heat the sleep room to 60–64°F for the sleep window only; door closed. In the morning, ten
 minutes outside within an hour of rising, face to the sky, no sunglasses — in January that means
@@ -321,7 +338,13 @@ light after 19:00 delays the whole cascade, and a screen at 21:00 is you arguing
 cold house stays cold; the bedroom is the one exception, and it is an exception made for the brain and
 not for comfort.
 
+**Reminder.** Look eight weeks down the road. If something needs changing there, change it now, while the change costs nothing but ink.
+
 ### Week 4 · 2027-01-25 · Flow: what the numbers said
+
+**Quip.** Every man has one reading he explains instead of changing, and this week you find yours on paper and say it out loud. It is almost always a number he has been calling weather.
+
+**The point.** The waist is not "winter weight" and the walk is not "the boots." Naming the number you are dodging converts a story into a target. Then bring a friend, or skip the week without guilt, because the plan is built to survive a miss.
 
 **Work.** Light week, nothing new. Repeat the nine readings plus breaths per minute. Then write one
 page: the three numbers that surprised you, the one you are tempted to explain away, and the one lever
@@ -339,6 +362,8 @@ bring a friend or skip the week without a word of guilt, because the plan is bui
 and not to earn a rest. Next block is sleep, and sleep is the only lever where one change of habit
 pays out inside a fortnight.
 
+**Reminder.** Plan weeks ahead, and revise weeks ahead. The only revision that works is the one made long before the week it repairs.
+
 ---
 
 # Block 2 · Weeks 5–8 · Sleep: the room, the clock, the airway
@@ -351,6 +376,10 @@ with his phone in another room, keeping a one-line record. Boring, and the highe
 the year.
 
 ### Week 5 · 2027-02-01 · The anchor
+
+**Quip.** This week's radical intervention is going to bed at the same time every night, including the Sabbath. Yes, that is the whole program. No, there is no app. And no, you may not negotiate with the clock; she has heard every argument and she is not interested in your reasoning. The clock does not negotiate and neither does the flesh.
+
+**The point.** Sleep regularity beats sleep length. A fixed wake and a fixed bed, seven days, no negotiation, gives the night a door to come in by. Everything else in the year is built on that pair of minutes being non-negotiable.
 
 **Work.** Teach week. Fixed wake 04:00, fixed bed 20:30, seven days. No naps longer than 20 minutes and
 none after 14:00. Log every night. Lift Tuesday and Friday for 25 minutes: squat or deadlift variant,
@@ -367,7 +396,13 @@ sleep advice fails because it tries to fix six things at once and then cannot te
 A man who works with his hands and his mind sleeps like a labourer, provided he gives the night a
 fixed door to come in by. Log the hours even when they are bad, especially when they are bad.
 
+**Reminder.** Sit down this week and read the block after next. Anything you would not want to walk into, fix now — not in the doorway.
+
 ### Week 6 · 2027-02-08 · The airway, decided
+
+**Quip.** This week you find out whether you have been drowning nightly for a decade, and you do it with one honest question and your own handwriting instead of a gadget you will lose in a drawer.
+
+**The point.** If the three questions from week two were positive, the fix is not more willpower, it is a professional set of ears and a sleep study. Two weeks of your own notes is a better case file than a night of numbers, and it costs nothing.
 
 **Work.** Repetition week. Same anchor. If any of the three questions was positive, run the honest
 two-week test that needs no gadget: log the hour you wake, whether the mouth is dry, whether the head
@@ -389,7 +424,13 @@ place in the year where a professional visit is worth the wait and the plan goes
 settled. A man who
 cannot breathe at night has no business blaming his age for the afternoons.
 
+**Reminder.** Read ahead by a month or two. A man who plans next week only is a man who is always being rescued by this week.
+
 ### Week 7 · 2027-02-15 · Capacity: the short night
+
+**Quip.** This week you deliberately sleep six hours and then measure how much worse you are at everything. It is the only experiment in the plan where the control group is you on a Tuesday, feeling smug.
+
+**The point.** Knowing what a short night costs — in effort, in breath rate, in mood — is how you stop paying it casually. A man who has never measured the price will keep blaming the weather for his own decisions.
 
 **Work.** Capacity week. One deliberately short night (six hours), then measure: RPE on a fixed task,
 breaths per minute, and mood in one word. The point is not to tough it out, it is to see what a short
@@ -407,7 +448,13 @@ cost arrives a day late and looks like the weather. Once you have the number, th
 argue with data. The ceiling is a full sentence out loud; anything above that on six hours is
 adrenaline wearing a discipline costume.
 
+**Reminder.** Nothing in this schedule is urgent until it is late. Read weeks ahead so that nothing is late.
+
 ### Week 8 · 2027-02-22 · Flow: the night, rewritten
+
+**Quip.** This week you write one page of house rules for your own sleeping, like a man with a serious habit and a decent lawyer. Coffee by noon, phone in the kitchen, nothing to haggle over at half past nine.
+
+**The point.** Decisions that are hard at bedtime are easy at ten in the morning, so make them then and write them down. A protocol is not rigidity; it is the removal of a nightly argument with a tired man who always loses.
 
 **Work.** Light week. No lifting. Two long walks, one with someone. Rewrite the sleep protocol on one
 page: room temperature, light times, caffeine cut-off (12:00, no exceptions), alcohol (already zero),
@@ -423,6 +470,8 @@ phone location, bed and wake, the nap rule. Put it where you will see it. Take t
 down. A written protocol is not rigidity; it is the removal of a nightly negotiation with a tired man
 who always loses. Bring a friend this week, or take the week off — the protocol holds either way.
 
+**Reminder.** Look far down the calendar, then come back and adjust. Revisions are cheap in March and impossible in July.
+
 ---
 
 # Block 3 · Weeks 9–12 · Aerobic base: the walk becomes training
@@ -434,6 +483,10 @@ there is. Fitness is the second lever and the one with the best evidence for the
 a heart rate written down.
 
 ### Week 9 · 2027-03-01 · The easy pace
+
+**Quip.** Every walk this week should feel too easy, which will drive you up the wall. That is the entire prescription: you can speak a full sentence and would rather not waste the breath.
+
+**The point.** Most men train every walk as a test and end up tired and no fitter. The base is built below the point where it feels like training, and the nose is the governor: open the mouth, slow down.
 
 **Work.** Teach week. Four walks of 30 minutes and one of 60, all at a pace where you can speak a full
 sentence and would rather not. Record distance and the 60-second recovery HR after the long one.
@@ -451,7 +504,13 @@ not fitter. The base is built below the point where it feels like training, whic
 sentence out loud and a nose that stays shut. The brain gets its benefit from volume and perfusion, not
 from suffering, and the suffering version is the one that ends in a knee and a fortnight off.
 
+**Reminder.** Read the whole year once, this week, badly. Then read the next two months properly, and amend them while there is still room.
+
 ### Week 10 · 2027-03-08 · The hill
+
+**Quip.** This week you find a hill and walk up it four times, counting breaths on the way back down like a miser counting coins. It is not glamorous. Nothing that actually works is.
+
+**The point.** Thirty seconds of honest uphill raises the ceiling, and the recovery breath count is the number to watch all year. If it comes down faster in April than in March, the engine grew, and you did it without a track or a stopwatch.
 
 **Work.** Repetition week. Same four walks, and on two of them add four repeats of a hill or a stair
 flight, thirty seconds each, walked down between. Not sprints. Record the recovery HR.
@@ -469,7 +528,13 @@ that the joints do not get a vote. The recovery heart rate is the number to watc
 down faster in April than in March, the engine grew. Nothing past what recovers by the morning, and
 that includes an easy walk the day after hills.
 
+**Reminder.** Plan a season at a time. The week you are in decides almost nothing; the eight weeks after it decide most of it.
+
 ### Week 11 · 2027-03-15 · Capacity: the long one
+
+**Quip.** Ninety minutes of walking on water and no snacks, and if the pace collapses at seventy, that is not failure — that is the number this week existed to find, and it cost you nothing but pride.
+
+**The point.** The long walk is the cheapest test of metabolic honesty there is, because the last twenty minutes cannot be faked. Pick the route in advance and tell someone where you went.
 
 **Work.** Capacity week. One 90-minute walk, fuelled by nothing but water, on a route with no exit
 shortcut. Pace stays conversational. This is the week you learn whether the base is real.
@@ -487,7 +552,13 @@ way to fake the last twenty minutes. Choose the route in advance and tell someon
 If the pace collapses at seventy minutes, that is not failure, that is the number this block existed to
 find.
 
+**Reminder.** Look twelve weeks out and ask whether that man, in that weather, will be able to do what is written here. If not, rewrite it now.
+
 ### Week 12 · 2027-03-22 · Flow: the engine, logged
+
+**Quip.** This week you do almost nothing and call it training. It is the only week where lying down is on the program, and the reason your knee still works in April.
+
+**The point.** Adaptation happens in the light week, which is why it is written down instead of left to chance. Take the readings the same day and time, or they are not comparable, and bring someone on the easy walk.
 
 **Work.** Light week, 20 minutes of walking daily, no hills, no lifting after Wednesday. Take the nine readings. Write one page on what the walks changed.
 
@@ -502,6 +573,8 @@ plan and not left to chance. Take the numbers on the same day of the week, at th
 are not comparable. Bring someone on the walk this week; a conversation at that pace is the exact
 condition the training is for.
 
+**Reminder.** Read ahead until you find something you disagree with. That is the week to revise, and today is the day.
+
 ---
 
 # Block 4 · Weeks 13–16 · Strength: hinge, push, pull, carry
@@ -513,6 +586,10 @@ is what buys the next twenty years of work and it is the lever that keeps you of
 movements, and a great deal of talk about form.
 
 ### Week 13 · 2027-03-29 · The five movements
+
+**Quip.** Five movements, three sets of five, with a weight that insults you. Learn the positions with an empty bar, because nobody's finest hour begins underneath a loaded one. This week your strength program is being able to do it again next week without a chiropractor. Three sets of five. Yes, that is it. No, the influencer is lying.
+
+**The point.** A hinge, a squat, a push, a pull and a carry cover a body. Learn the positions with an empty bar first, keep every set at a six out of ten, and let form break the set instead of fatigue.
 
 **Work.** Teach week. Tuesday and Friday, 30 minutes: a hinge (deadlift or kettlebell), a squat (goblet
 or box), a horizontal push, a horizontal pull, and a carry for distance. Three sets of five, RPE 6,
@@ -531,7 +608,13 @@ lots. Strength in old age is not vanity, it is the difference between a man who 
 grandchild and a man who watches. Learn the positions now at a weight that insults you, because the
 first heavy day is not the place to discover that your back does not like a cue.
 
+**Reminder.** Anticipate two blocks. The schedule you defend in the moment is the schedule you wrote long before.
+
 ### Week 14 · 2027-04-05 · The carry
+
+**Quip.** This week you pick up something heavy and walk forty metres with it, twice, which is the most honest strength test ever invented: the object either comes off the ground or it does not, and no amount of self-esteem changes that. Grip fails before honesty does.
+
+**The point.** Grip and trunk fail together, and they decide whether an old man stays independent. Carry tall, breathe out on the lift, and count trips as sets. No shaved reps, no leaning, no lying to yourself.
 
 **Work.** Repetition week. Same two sessions, plus a loaded carry twice a week: two trips of 40
 metres with a weight you could carry 100, held tall, no leaning. Add it to the digging day fuel
@@ -548,7 +631,13 @@ man stays independent. The carry also cannot be faked: the object either comes o
 does not, which makes it the best weekly number in the strength block. Keep it out of the group
 program; this is your own practice.
 
+**Reminder.** Read the coming months while the reading is free. Revising later costs the week itself.
+
 ### Week 15 · 2027-04-12 · Capacity: dig day
+
+**Quip.** This week your workout is a hole in the ground, which is also your soil project, which is also how you plan to be useful at eighty. Two birds, one spade, no gym membership.
+
+**The point.** Digging is the only conditioning in this plan that also advances the first-ranked work of 2027. Twenty-five minutes of hole, five of scoring, spine long, exhale on the lift, and stop when the material stops looking like soil.
 
 **Work.** Capacity week. One session becomes the digging block: 25 minutes of hole work plus 5 minutes
 of scoring, in soil that crumbles, gloves and boots on, spine long, exhale on the lift, and stop the
@@ -566,7 +655,13 @@ treats it as a race, so the ceiling is a sentence out loud and the shovel comes 
 the exhale. Score it afterwards as you score every hole, and the log becomes both soil data and
 training data.
 
+**Reminder.** Look past the next four weeks before you close the book. The plan is a horizon, not a to-do list.
+
 ### Week 16 · 2027-04-19 · Flow: the loaded life
+
+**Quip.** This week you are allowed to rest, and the assignment is to notice which of the five movements you are worst at — because that is the one you will quietly dodge for the next nine months.
+
+**The point.** Weakest link first, forever. A man trains what he is already good at and calls it a program. Write the weak movement on the Thursday sheet where you cannot pretend not to see it.
 
 **Work.** Light week: one lifting session, one long walk, one digging day if the ground allows. Then
 the nine readings, plus a note on which of the five movements is weakest. That answer sets the year's
@@ -582,6 +677,8 @@ accessory work.
 by which is most fun. A man tends to train what he is already good at and call it a program. Write the
 weak one on the Thursday sheet where you cannot avoid seeing it. Bring someone, or rest guiltlessly.
 
+**Reminder.** Plan weeks ahead and hold it loosely. The only changes worth making are the ones made early.
+
 ---
 
 # Block 5 · Weeks 17–20 · Pressure: isometrics, salt, post-meal walking
@@ -593,6 +690,10 @@ block, with a wall.
 *What a newcomer should expect:* a wall, a stove clock, and a record of what was actually done.
 
 ### Week 17 · 2027-04-26 · The wall, and the honest gap
+
+**Quip.** This week there is no gadget, no number and no way to know. You will push against a wall and trust that it matters, which is exactly the sort of faith you claim to have on Sundays. Wall-sits: the most passive-aggressive discipline ever devised.
+
+**The point.** Blood pressure has no sensation until it is dangerous, so the plan trains the inputs — sleep, salt, the walk after eating, the long exhale — and teaches five warning signs that would justify one measurement. Do not invent a felt sense of pressure; build the habit.
 
 **Work.** Teach week. No cuff, so the week is spent on the only two things that can be done without one:
 an identical daily routine, and isometrics. Wall sit, four holds of 45 seconds with two minutes'
@@ -612,7 +713,13 @@ inputs that move it — sleep, salt, the post-meal walk and the long exhale — 
 signs from the front of this document so the one-measurement trigger has something to fire on. Do not
 invent a felt sense of pressure; invent the habit and watch the signs.
 
+**Reminder.** Read down the calendar to the far end, then back to the next thing. Far enough ahead that a decision is still cheap.
+
 ### Week 18 · 2027-05-03 · Salt, and the things that go with it
+
+**Quip.** This week you take the salt cellar off the table and put a garden on it instead. Your tongue will file a formal complaint. It files one every year and it has never once won the case.
+
+**The point.** Less salt in, more potassium in, and the evening breathing that lowers the pressure the night carries into the morning. You already cook and do not eat out, so this is a small change to a life that is already most of the way there.
 
 **Work.** Repetition week. Same isometrics, same time. This week: no salt added at the table, no cured
 meat, and potassium up from the garden and the beef rather than from a pill. One line a day on what was
@@ -630,7 +737,13 @@ evening breathing that lowers the pressure the night carries into the morning. A
 disposition after a hard conversation is measuring the conversation; the same is true of a man who
 decides he can feel his blood pressure.
 
+**Reminder.** Scan the next ten weeks before the next session. If a week cannot work, replace it while you are still calm.
+
 ### Week 19 · 2027-05-10 · Capacity: the walk after eating
+
+**Quip.** Ten minutes of walking after supper, every night, the cheapest blood-pressure and blood-sugar drug on the market and the only one with no side effects except daylight.
+
+**The point.** The post-meal walk blunts the glucose rise and lowers pressure, for the price of ten minutes. Chain it to the plate washing so it is not a decision, because a decision at eight in the evening is a decision you will lose.
 
 **Work.** Capacity week. A ten-minute walk within thirty minutes of every supper, every day, all week.
 Isometrics three days. Log the walk as a yes, and the head at 15:00 in one word.
@@ -648,7 +761,13 @@ equipment, which under the no-instruments rule makes it the highest-value interv
 Chain it to something that already happens — the plates get washed, then the walk — so it does not
 require a decision.
 
+**Reminder.** Schedule a revision month before you need one. The week you notice a problem is rarely the week you can fix it.
+
 ### Week 20 · 2027-05-17 · Flow: the block, honestly read
+
+**Quip.** This week you grade yourself on whether you did the four things, not on whether your pressure improved. You cannot measure the second one without a gadget, and you can absolutely measure the first.
+
+**The point.** When the outcome is invisible, compliance is the reading. Twenty-eight days, how many had all four inputs. Under twenty and the answer is to cut one input, not add a fifth.
 
 **Work.** Light week. Isometrics twice only, walks daily, and a written answer to one question: did the
 four inputs actually happen for four weeks, or did three of them? Nothing is measured this week except
@@ -666,6 +785,8 @@ the count: out of 28 days, how many had all four. If it is under twenty, the blo
 practice, and the answer is to cut one input rather than add a fifth. Bring someone, or take the light
 week as a gift.
 
+**Reminder.** Read ahead, generously. Time spent on a week eight out is worth four hours in the week itself.
+
 ---
 
 # Block 6 · Weeks 21–24 · Glucose: meal order, timing, and the fast
@@ -677,6 +798,10 @@ what a man eats when he is working outside and does not want to stop.
 timing, and a walk.
 
 ### Week 21 · 2027-05-24 · Order
+
+**Quip.** One rule this week: vegetables first, starch last. No counting, no app, no scale. You are being asked to touch your food in a different sequence, not to become a man who weighs his rice and tells everyone about it. The fork is the only instrument in this house you are allowed to be smug about, and please be smug quietly. Nobody has ever been made healthier by a food diary and a guilty expression.
+
+**The point.** The same meal in a different order produces a flatter glucose curve. That is the cheapest metabolic trick available, and it survives contact with a real week, which the careful weighing does not.
 
 **Work.** Teach week. One rule: vegetables or protein first, starch last, at every meal. Same lifting,
 same walks, same isometrics. Note in the ledger the one meal a day where the rule is hardest.
@@ -691,7 +816,13 @@ same walks, same isometrics. Note in the ledger the one meal a day where the rul
 cheapest metabolic trick available and needs no purchase. You are not counting anything; you are
 deciding what the fork touches first. Do not evangelize this at the Saturday group.
 
+**Reminder.** Plan three blocks out, at least. Anything closer than that is not planning, it is reacting with a calendar.
+
 ### Week 22 · 2027-05-31 · The window
+
+**Quip.** This week your eating window slams shut at four in the afternoon, which is either a spiritual discipline or the longest afternoon of your natural life. Report back at seven with a straight face. Your trousers will notice the change before your wife does, and your wife will notice before the doctor, which is the order of authority in this house.
+
+**The point.** Time-restricted eating works mostly by making the evening stop, and the evening is where the excess lives. Keep protein high enough that the window does not cost muscle, because muscle is the one thing an old man cannot trade for leanness.
 
 **Work.** Repetition week. Keep the eating window to ten hours — for you, 06:00 to 16:00 — which is
 mostly what the Rule already does. Two meals and a small third. Record hunger at 10:00 and 19:00 on a
@@ -710,7 +841,13 @@ merit — the lyric you wrote about fasting is about loosing bands, not about sk
 protein high enough that the window does not cost muscle, which is the one thing an older man cannot
 afford to trade for leanness.
 
+**Reminder.** Look down the road properly: read the next block, sketch the one after, write the changes now.
+
 ### Week 23 · 2027-06-07 · Capacity: the working day
+
+**Quip.** This week you eat like a man with a job instead of a man with a desk: water in the morning, a real meal at noon, no grazing, and ten minutes of walking before you declare the afternoon a write-off.
+
+**The point.** A working day outdoors burns more and hides hunger worse, so the midday meal has to carry the afternoon or the afternoon gets paid for out of the evening. The three o'clock score is the data.
 
 **Work.** Capacity week. A full workday outdoors: water only in the morning, a real meal at midday,
 no grazing. Then the ten-minute walk after eating, and the score of how you felt at 15:00. Log it.
@@ -726,7 +863,13 @@ God."* Matthew 4:4.
 carry the afternoon or the afternoon is paid for out of the evening. The 15:00 score is the data.
 Salt and water on a hot day are not a failure of the plan; they are the plan.
 
+**Reminder.** Read weeks ahead — out loud, if that is what it takes to stay honest. Revise early, or pay later.
+
 ### Week 24 · 2027-06-14 · Flow: the glucose page
+
+**Quip.** This week you write one page about food and nobody reads it but you, which makes it the most honest page of the year. No lab draw, no fee, just what survived contact with a real Thursday.
+
+**The point.** Keep the rules that survived, drop the ones that died in week three, and note what the belt notch has done since January. The glucose lever is read through the afternoon and the trousers, not through a fee.
 
 **Work.** Light week. Take the nine readings, and write one page: the three food rules that survived,
 the one that did not, and what the belt notch has done since January. No lab draw, by decision — the
@@ -743,6 +886,8 @@ Corinthians 10:31.
 than the one being lived. The ones that survive are the ones you can do while tired, which is why order
 and the post-meal walk are still here and the careful weighing is not. Bring someone to the walk.
 
+**Reminder.** Anticipate the season, not the day. Nothing in the coming weeks should surprise the man who read them in advance.
+
 ---
 
 # Block 7 · Weeks 25–28 · Fuel: protein, DHA, D3, creatine
@@ -754,6 +899,10 @@ month the four purchases of the year get trialled rather than assumed.
 scoop of powder. Almost no change to the actual meals.
 
 ### Week 25 · 2027-06-21 · The protein target
+
+**Quip.** This week you measure your food in handfuls, the only nutrition system with no subscription, no app and no shame. Palm of beef, three eggs, a fist of cheese, twice a day and once smaller. Do not count grams; counting is how a man ends up with a food scale and a small sad notebook.
+
+**The point.** Protein needs rise with age while appetite falls, so a man eats less of the thing he needs more of. Track it as a checkmark, because the moment it becomes arithmetic it becomes an app, and then it becomes abandoned.
 
 **Work.** Teach week. No scale, so the target is measured in hands: a palm-sized portion of beef, or
 three eggs, or a fist of cheese, at two meals and a smaller one at the third, every day. That lands an
@@ -772,7 +921,13 @@ the thing he needs more of. If the target is hard to hit in two meals, that is t
 third meal and not for a shake. Track it as a yes or no, because the moment it becomes arithmetic, it
 becomes an app, and then it becomes abandoned.
 
+**Reminder.** Read the next six weeks and name the one you are dreading. Revise that one while it is still a sentence.
+
 ### Week 26 · 2027-06-28 · DHA, D3, creatine
+
+**Quip.** Three purchases this year, total under sixty bucks, and one of them is fish oil: cheaper than a neurologist and it smells like the dock at low tide ... which is your problem, because a gentleman does not sit there thinking about a professional's private parts on the grounds that she has not bathed this week. Buy the oil. Chew it. Do not share the thought.
+
+**The point.** Fish for the brain's own fat, D3 for a man who sees little sun at forty-seven degrees, and creatine for muscle with a modest cognitive tailwind. They are food-grade inputs, not a protocol, and a bottle that is never finished is a subscription, not a benefit.
 
 **Work.** Repetition week. Two to three tins of sardines a week, whole, bones and all, or herring if it
 is cheaper. Vitamin D3 2,000 IU daily, which in NW Iowa means all year, not just winter. Creatine 5 g
@@ -790,7 +945,13 @@ dollar of anything you could add: DHA for the brain's own fat, D3 for a man who 
 inputs, not a protocol, and they do not get to grow into a shelf of bottles. If one of them is dropped
 in September, the year does not care.
 
+**Reminder.** Plan far, revise early. A schedule adjusted in week four is a gift to the man in week nine.
+
 ### Week 27 · 2027-07-05 · Capacity: the hot week
+
+**Quip.** This week the plan orders you to be lazier, earlier and wetter, and to knock off digging at a hundred and three. Heat is the one training partner that can kill you and win the argument. Heat index a hundred and three: knock it the fusk off.
+
+**The point.** Move the work to dawn, water every quarter hour, and honour the advance call you wrote in the spring. A skipped week in July is the plan working, not failing.
 
 **Work.** Capacity week in the heat. Move the work to 05:30. Digging stops at heat index 103°F, water
 every quarter hour, and the post-meal walk is shortened to five minutes in the shade. Log the heat,
@@ -807,7 +968,13 @@ written before the summer and not during it. Heat dehydrates the head first and 
 the 15:00 note is the honest measure. Nothing in this block is worth a heat injury, and a skipped week
 in July is a plan working, not failing.
 
+**Reminder.** Look eight to twelve weeks ahead before you sleep tonight. What you would not accept then, change now.
+
 ### Week 28 · 2027-07-12 · Flow: the four inputs, judged
+
+**Quip.** This week you judge three purchases and a bottle of fish oil like a man closing the books on a small, crooked business. Which one gets kept, which is invisible, which gets the boot.
+
+**The point.** The honest unit of judgment is the empty bottle, not the argument for the molecule. Three of these are cheap enough to keep on faith; the fourth is not, and you already know which one it is.
 
 **Work.** Light week. Take the nine readings. Write one page judging the four purchases: which one is
 still being taken, which one is invisible, and which one goes into the 2028 budget or out of it.
@@ -823,6 +990,8 @@ judgment is the empty bottle, not the argument for the molecule. Three of these 
 keeping them on faith is defensible; the fourth is not, and you already know which one it is. Bring
 someone to the walk, or rest.
 
+**Reminder.** Read ahead until the schedule reads like a plan again. Then come back and do this week.
+
 ---
 
 # Block 8 · Weeks 29–32 · Senses: hearing, vision, teeth, balance
@@ -835,6 +1004,10 @@ and it is the one most men skip.
 leg in the kitchen with his eyes shut.
 
 ### Week 29 · 2027-07-19 · The tone test
+
+**Quip.** This week you count how often you say what and then stop pretending it is normal for a man your age. The clock across the room is not the test. The count is the test, and the count does not flatter.
+
+**The point.** Hearing loss is a cognitive load before it is an ear problem: a man spends attention decoding and then withdraws from conversation, and the withdrawal is what costs. If the count is bad, the answer is a device and not denial.
 
 **Work.** Teach week. No audiometer, so the week builds the four readings the body can give. **One**:
 count the times a day you ask someone to repeat, for seven days, roughly, in pencil. **Two**: the
@@ -857,7 +1030,13 @@ test is bad, the answer is a device and not denial; that is the single highest-v
 to you this year, and it is not written into the body of the plan because it may not be needed. Get
 the reading first, from yourself, over two weeks.
 
+**Reminder.** Read the far side of the year, then the near side, and write down the two things you would change. Do them both by Friday.
+
 ### Week 30 · 2027-07-26 · Balance and the floor
+
+**Quip.** This week you practise getting up off the floor without your hands, the least dignified exercise in the plan and the one that keeps you out of a nursing home you cannot afford anyway. Practise on the mats. A naked man on a tile floor at four in the morning is not a fitness story, it is a newspaper story.
+
+**The point.** Falls are the mechanism by which a good year becomes a bad decade. Rising without hands asks hip, core and confidence at once, so practise it where a fall is harmless: on the mats, not in the kitchen.
 
 **Work.** Repetition week. Daily: rise from the floor without hands, five times, and single-leg stand
 30 seconds each leg, eyes open then closed. Twice a week: the five movements. Nothing new in the heat.
@@ -875,7 +1054,13 @@ glamorous. Rising without hands requires hip, core and confidence at once, and t
 five times has bought himself years of independence. Practise it where a fall is harmless, which is
 the mats and not the kitchen.
 
+**Reminder.** Plan in blocks, revise in blocks, and read a block beyond the one you are in. Never arrive at a week unannounced.
+
 ### Week 31 · 2027-08-02 · The mouth
+
+**Quip.** This week the plan asks you to floss, you will feel ridiculous, and then a man with a pick will tell you what your gums have been up to for twenty years. He will not be gentle about it, and he has seen worse than you this morning before his coffee. Floss, rinse, and for the love of everything stop lying to the hygienist.
+
+**The point.** Periodontal disease tracks with cognitive and cardiovascular trouble. Floss is free, a cleaning is cheap, and this is the one professional spend the year still allows itself. Salt-water rinse and a note in the ledger are most of the benefit.
 
 **Work.** Capacity week. No instrument, no lab: the free version. Floss daily, salt-water rinse, and
 note any bleeding gums in the ledger as a word. Add a chin-to-chest neck mobility drill, five minutes,
@@ -893,7 +1078,13 @@ floss and the rinse are most of the benefit.
 the association is strong enough to make a cleaning worth considering once and not strong enough to make it a miracle. Floss is free. The 15:00 sigh is included because the afternoon trough is where the day's
 decisions get made badly.
 
+**Reminder.** Read ahead with a pencil. Anything you would not want to walk into, amend this week, at your desk, with coffee.
+
 ### Week 32 · 2027-08-09 · Flow: the senses, on paper
+
+**Quip.** This week you write down how well you hear, see and stand, and then you find the one reading you have been dodging. It is always the one with a waiting room attached and a magazine from 2019.
+
+**The point.** What is not counted is not known, and a reading you avoid is information about you rather than about the sense. Four of these cost nothing and will still be available in September, when the harvest is on and the patience is gone.
 
 **Work.** Light week. Take the nine readings. Write one page: the repeat-count from the week of
 listening, the volume number you are using, how long you can stand on each leg with your eyes shut, and
@@ -911,6 +1102,8 @@ which one it is before you note its value. Four of these five senses of yourself
 still be available in September, when the harvest is on and the money and the patience are gone. Bring
 someone, or rest.
 
+**Reminder.** Look at the week you fear most before you need it. Then go and make it smaller on paper.
+
 ---
 
 # Block 9 · Weeks 33–36 · Breath and stress under heat
@@ -922,6 +1115,10 @@ every problem.
 *What a newcomer should expect:* absurdly simple breath work, done properly, and a lot of walking.
 
 ### Week 33 · 2027-08-16 · The long exhale, made permanent
+
+**Quip.** Two ten-minute sessions a day of breathing out longer than you breathe in. That is the intervention. It is absurdly simple, it costs nothing, and it will still be working in December while every gadget you bought in February sulks in a drawer. Two tens of breathing a day: cheaper than a spa, quieter than a treadmill.
+
+**The point.** The exhale is the only part of the breath you control that lowers arousal. Two sessions at the same time, because a practice that needs a mood is not a practice.
 
 **Work.** Teach week. Two ten-minute sessions daily: 4 in, 6 out, seated, spine tall, no strain. Plus
 the four-minute drill between blocks as always. Log breaths per minute at the end of each.
@@ -938,7 +1135,13 @@ let your requests be made known unto God."* Philippians 4:6.
 the reasoning does not. Two sessions, same time, same chair, because a practice that needs a mood is
 not a practice. The number to watch is breaths per minute falling with the same counts.
 
+**Reminder.** Read a quarter ahead and ask what breaks. Fix it now, while it is a paragraph rather than a Tuesday.
+
 ### Week 34 · 2027-08-23 · Capacity: the hard conversation
+
+**Quip.** This week you deliberately have the conversation you have been avoiding — the county office, the neighbour, the family call — and you breathe before it. That is the entire workout and it has no reps.
+
+**The point.** Eustress and distress differ mainly in whether you have a plan and a breath. Test the practice where it matters, which is not the cushion but the counter at the county office, and note what the voice did rather than what you felt.
 
 **Work.** Capacity week. Deliberately put yourself in one hard conversation this week — the county
 office, the neighbour, a family call — and run box breathing for two minutes before and observe what
@@ -954,7 +1157,13 @@ happens in the first thirty seconds.
 week to test the practice in the only place it matters, which is not the cushion but the counter at the
 county office. Note what the voice did, not what you felt; the voice is the observable.
 
+**Reminder.** Anticipate four weeks, minimum. A plan works because it was edited in advance, not because it was obeyed.
+
 ### Week 35 · 2027-08-30 · Heat, cold, and not being silly about either
+
+**Quip.** This week you take a cold shower for two minutes and do not tell a soul, because the man who announces it is doing it for an entirely different reason than the man who does not. It is also the one workout in this plan where a photograph is never appropriate, no matter how good you think the light is.
+
+**The point.** Cold raises alertness for an hour and repairs nothing, so it earns two minutes and not twenty. The house at forty-two degrees is already a daily cold exposure and requires no ceremony and no breath-holds in water, ever, alone.
 
 **Work.** Repetition week. Cold exposure as you already live it — a cold house, cold water at the end
 of a shower, a walk in the wind — done for two minutes and not as a religion. Heat: 15 minutes in the
@@ -971,7 +1180,13 @@ worth two minutes and not twenty. The house at 42°F is already a daily cold exp
 elaboration. What matters for the brain is the sleep room, and the one rule from January still stands.
 No breath-holds in water, ever, alone.
 
+**Reminder.** Read forward until something is wrong, then fix it long before the wrong week arrives.
+
 ### Week 36 · 2027-09-06 · Flow: arousal, measured
+
+**Quip.** This week you count breaths per minute and compare them to January, the closest thing this plan has to a lie detector wired directly into your own nervous system.
+
+**The point.** The measure of a breath practice is not the practice, it is the Tuesday afternoon. Write what actually changed and delete the rest, because a man can collect techniques the way he collects tools and use neither.
 
 **Work.** Light week. Take the nine readings. Write one page: breaths per minute in January against
 now, the voice in the hard conversation, and the one stress habit to keep.
@@ -986,6 +1201,8 @@ now, the voice in the hard conversation, and the one stress habit to keep.
 what actually changed and delete the rest, because a man can collect techniques the way he collects
 tools and never use either. From here the year gets lighter on purpose.
 
+**Reminder.** Plan the next block while this one is still easy. Revisions made under pressure are just new mistakes.
+
 ---
 
 # Block 10 · Weeks 37–40 · Maintenance only: the leaf window owns these weeks
@@ -998,6 +1215,10 @@ that will be resented. This block is deliberately thin.
 rest of the week is carrying, digging, walking and sleeping.
 
 ### Week 37 · 2027-09-13 · The floor of the plan
+
+**Quip.** It is the leaf window, the beds are full of other people's bags, and this week the plan asks for five minutes of breathing, a walk and one floor rise. That is not a rest week; that is the whole plan with the decoration stripped off. Roughly one bag of leaves per cuss word, so bring a big pile.
+
+**The point.** Most good years die in the season when the work is real, because the plan was written for a man with time. The maintenance floor is deliberately small enough to do on the worst day of the harvest, and if all three happen, the week succeeded.
 
 **Work.** Maintenance. Thursday 40 minutes: mobility, one carry, breath. Two lifting sessions of 20
 minutes. Daily: post-meal walk, floor rise, single-leg stands. The leaf harvest counts as conditioning
@@ -1013,7 +1234,13 @@ and as carrying.
 a man with time. The maintenance floor is deliberately small enough to do on the worst day of the leaf
 window: five minutes of breathing, a walk, a floor rise. If all three happen, the block succeeded.
 
+**Reminder.** Read ahead far enough to be bored. That is when you will notice the thing that will not work in September.
+
 ### Week 38 · 2027-09-20 · Carrying is training
+
+**Quip.** This week every bag of leaves counts as a set and you will log trips in the ledger like a teenager logging bench press. Forty bags is a better stimulus than any session in the gym, and it comes free with the yard.
+
+**The point.** Count it or the ledger will say you did nothing in the best month of the year. Tall spine, exhale on the lift, nasal at rest, and no load past what still lets you speak a full sentence.
 
 **Work.** Same floor. This week every load is a training event: tall spine, exhale on the lift, distance
 counted in trips. Write the number of trips in the ledger as if it were a set.
@@ -1028,7 +1255,13 @@ counted in trips. Write the number of trips in the ledger as if it were a set.
 arrives free, provided the spine is long and the breath is not held. Count it, or the year's ledger will
 say you did nothing in the best month. Boots, gloves, and no lifting past a full sentence.
 
+**Reminder.** Skim the whole schedule monthly and revise it quarterly. The weekly reader is always late; the monthly reader is on time.
+
 ### Week 39 · 2027-09-27 · Sleep under load
+
+**Quip.** This week you protect the bedtime even though the row is not finished, which will feel like losing to a pile of leaves. The leaves will still be there at dawn. Your memory of them will not. Nobody on their deathbed wished they had raked one more bag.
+
+**The point.** The temptation in harvest is to steal from the night, and the night is where the memory of the harvest gets written down. An unfinished row is the correct decision, and the ledger should record it as a win.
 
 **Work.** Same floor, with one addition: protect the 20:30 bed time even when the work is unfinished.
 Leave the last row of the season for the morning.
@@ -1043,7 +1276,13 @@ Leave the last row of the season for the morning.
 the harvest gets written down. A man who finishes the row and loses the sleep has traded soil data for
 a broken week. The unfinished row is the correct decision, and the ledger should record it as a win.
 
+**Reminder.** Look squarely at weeks six through twelve. Whatever is not survivable there, rewrite here.
+
 ### Week 40 · 2027-10-04 · Flow: the thin block, honestly
+
+**Quip.** This week the ledger is allowed to be three lines, and if a metric has turned into a chore you are invited to fire it. Even the scoreboard has to earn its keep around here.
+
+**The point.** A number you resent taking will be the first thing abandoned, so cut it before it costs you the habit. Nothing is owed to the plan that the plan did not earn.
 
 **Work.** Light. Take the nine readings, note which ones were not worth taking in this block, and drop
 them. Thursday 40 minutes, and the long walk on Saturday after the group.
@@ -1058,6 +1297,8 @@ them. Thursday 40 minutes, and the long walk on Saturday after the group.
 allowed to be three lines. Bring someone, or skip. Nothing is owed to the plan that the plan did not
 earn.
 
+**Reminder.** Read ahead, then write the change into the schedule before the week can argue with you.
+
 ---
 
 # Block 11 · Weeks 41–44 · Maintenance, deload, sleep repair
@@ -1068,6 +1309,10 @@ year's accumulated sleep debt gets paid and the first honest judgment of the who
 *What a newcomer should expect:* easy sessions, early nights, and a page of judgment.
 
 ### Week 41 · 2027-10-11 · Deload
+
+**Quip.** This week you are ordered to take it easy and sleep an extra half hour, the hardest instruction in the document for a man who suspects rest is a character flaw and has the medical history to prove it. An extra half hour of sleep is the closest thing to sin on this schedule, and you are cleared for it in writing.
+
+**The point.** The body does not get stronger in the session, it gets stronger in the week after. Sleeping an extra half hour for one week is the only way to find out how much debt was there.
 
 **Work.** Deload week: two lifting sessions at half the sets, walks daily, no digging, no isometrics.
 Sleep 20:00 to 04:00 all week if you can.
@@ -1082,7 +1327,13 @@ Sleep 20:00 to 04:00 all week if you can.
 man who never deloads is a man who has been training the same three weeks since March. Sleeping an
 extra half hour for one week is not indulgence; it is the only way to find out how much debt was there.
 
+**Reminder.** Plan a fortnight out at the bare minimum, and a season out when you can bear it. Never let a week arrive uncorrected.
+
 ### Week 42 · 2027-10-18 · D3 and darkness
+
+**Quip.** This week you take a pill and go for a walk in the grey, because this latitude has exactly two seasons: bright and hostile. Both of them want ten minutes in the morning and neither will ask twice.
+
+**The point.** At forty-three degrees north in November there is almost no vitamin D from the sun and very little morning light, and both are cheap to fix with a bottle and a lamp. The grey walk is a clock intervention, not a mood intervention.
 
 **Work.** Repetition. D3 daily through the dark months, morning light walk within an hour of rising even
 when it is grey, and the lamp on at 06:00 in the kitchen if the sky is no help. Lifting resumes full.
@@ -1099,7 +1350,13 @@ light, and both are cheap to fix with a bottle and a lamp. The walk in the grey 
 intervention, it is a clock intervention, and the clock is what keeps the sleep regular through
 February. Start it now, not in January when it is already dark at both ends of the day.
 
+**Reminder.** Read the next two months before the next session. Some things must be moved, and they must be moved now.
+
 ### Week 43 · 2027-10-25 · Capacity: the cold session
+
+**Quip.** This week you do the Thursday block in the cold on purpose and discover that the first thing to fail is not your courage, it is your hands. Cold is honest that way. Cold hands, warm opinion.
+
+**The point.** Fine motor control goes before judgment, so wear what the hands need and keep the rest of the body cold. This is a rehearsal for the power being out, not a stunt.
 
 **Work.** Capacity week. One full Thursday block outdoors or in an unheated room: 25 minutes of work,
 then breath, then the teaching, in the cold. Note the hands and the attention.
@@ -1114,7 +1371,13 @@ then breath, then the teaching, in the cold. Note the hands and the attention.
 which is fine motor control first. Wear what you need for the hands and keep the rest cold. Nothing in
 this session is heroic; it is a rehearsal for the power being out.
 
+**Reminder.** Look ahead until you find the week that assumes a different man. Revise that week, not this one.
+
 ### Week 44 · 2027-11-01 · Flow: the year, half judged
+
+**Quip.** Two pages this week: what moved, what did not, and what you would cut if you had to halve the plan. Half a verdict is worth more than a final one, because you can still do something about it.
+
+**The point.** Two numbers usually move and six do not, and the ones that move are the ones to defend next year. If nothing moved, the honest conclusion is that the plan was not run, not that it failed.
 
 **Work.** Light. Take the nine readings. Write two pages: what moved since January, what did not, and
 what you would delete if you had to cut the plan in half.
@@ -1129,6 +1392,8 @@ what you would delete if you had to cut the plan in half.
 next year. If nothing moved, the honest conclusion is that the plan was not run, not that it failed,
 and the January page will say which. Bring someone to read the two pages aloud.
 
+**Reminder.** Read far enough ahead to catch the weather, the harvest, the holidays. Then move the whole schedule to match.
+
 ---
 
 # Block 12 · Weeks 45–48 · Frozen ground: retest what moved
@@ -1140,6 +1405,10 @@ the year's claims get tested rather than asserted.
 the results.
 
 ### Week 45 · 2027-11-08 · Re-run the nine
+
+**Quip.** This week you take the same nine readings, in the same boots, at the same hour, on the same route, and you resist the urge to change one thing so the number looks better than it is. Same boots. If you change the boots, you are not measuring the year, you are decorating it.
+
+**The point.** A test only counts if it is the same test. Change the boots and the comparison is worthless, which is why January insisted on the details.
 
 **Work.** Teach week. All nine readings exactly as in week 1, same day, same time, same route, same
 boots. Write them beside January's in one table.
@@ -1154,7 +1423,13 @@ boots. Write them beside January's in one table.
 insisted on the details. Do the tests before you have decided what you hope they say. A man who has
 already concluded will read the number as confirmation; the table does not care.
 
+**Reminder.** Anticipate and amend. The schedule is a draft until it reaches you, and the draft is where you work.
+
 ### Week 46 · 2027-11-15 · The strength retest
+
+**Quip.** This week you find out whether the carry went from forty metres to sixty at the same weight, which is the closest thing this plan has to a payday. No confetti, just a fact.
+
+**The point.** Strength is the number that most reliably improves and the one that most reliably predicts independence. If it went backwards, the cause is almost always sleep, food or a missed block, in that order.
 
 **Work.** Repetition. Chair stands against January, the carry distance against April, and one
 five-movement session at the load that was hard in April. Note where the form broke.
@@ -1169,7 +1444,13 @@ five-movement session at the load that was hard in April. Note where the form br
 If the carry went from 40 metres to 60 at the same weight, that is a year of independence bought. If it
 went backwards, the cause is almost always sleep, food or a missed block, in that order.
 
+**Reminder.** Read down the calendar to the end of the year and back. Change what needs changing while it is cheap.
+
 ### Week 47 · 2027-11-22 · The brain questions, asked honestly
+
+**Quip.** Three questions this week, no lab and no scan: do you hear as well, do you remember names as well, and is there anything you have quietly stopped attempting because it got hard. The brain questions: answer them before somebody else has to.
+
+**The point.** Ordinary forgetting is not decline; changing what you are willing to attempt is the signal worth acting on. Write the answers down, because the comparison next November is the whole value.
 
 **Work.** Capacity week. Three questions, written answers, no hedging: do you hear as well as last
 year; do you remember names as well; is there anything you have started avoiding because it is hard.
@@ -1188,7 +1469,13 @@ signal worth acting on. Ask the questions in November, write the answers, and pu
 will find it next year, because the comparison is the whole value. If something has changed, the answer
 is your own two-week log and a professional set of ears before it is a supplement.
 
+**Reminder.** Plan weeks ahead so that the only surprises left are the ones nobody could have planned for.
+
 ### Week 48 · 2027-11-29 · Flow: the table
+
+**Quip.** This week the deliverable of the entire year is one page and eight rows, the most anticlimactic climax in fitness literature and the only thing that will make next year better than this one.
+
+**The point.** One page of numbers outlives a year of feelings. Take it to someone and let him find the row you are explaining away.
 
 **Work.** Light. Finish the comparison table, one page, January against November, nine rows. Nothing
 else.
@@ -1203,6 +1490,8 @@ else.
 thing that will make January's plan better than this one. Bring someone to look at it with you; a
 second pair of eyes catches the row you are explaining away.
 
+**Reminder.** Read a block ahead with your boots on. If the ground will not allow it, move the block now.
+
 ---
 
 # Block 13 · Weeks 49–52 · Re-measure, keep three, write 2028
@@ -1213,6 +1502,10 @@ condition it opened in, and the only thing that should differ is the page.
 *What a newcomer should expect:* a man pruning. Almost nothing is added.
 
 ### Week 49 · 2027-12-06 · Keep three
+
+**Quip.** This week you keep exactly three things from a year of effort, written as orders rather than intentions. Three is the number that survives a bad month, and a bad month is already in the post.
+
+**The point.** Three carried habits beat twelve abandoned ones. "Pulse on waking, every day" is an instruction; "be more consistent" is a wish with a gym membership.
 
 **Work.** Teach week. From the year, choose exactly three things to carry into 2028 and write them as
 instructions, not intentions: "pulse on waking, every day", "Thursday 75 minutes", "post-meal walk". Three is the
@@ -1228,7 +1521,13 @@ limit, because three is what survives a bad month.
 is subtraction and not addition. Name the three in the imperative and put them where the day will meet
 them. Anything else is planning to feel good in December.
 
+**Reminder.** Look six weeks out, then twelve, then the whole year in one sitting. Revise the parts that will embarrass you.
+
 ### Week 50 · 2027-12-13 · Delete the rest
+
+**Quip.** This week you empty the shelf and write one line about each thing you quit. The reasons are worth more than the purchases, and unlike the purchases they do not expire or leak. Do not archive the bottle. The bottle is a monument to a bad idea.
+
+**The point.** Every abandoned habit has a reason, and the reason prevents the same purchase next year. Archive the note; do not archive the bottle.
 
 **Work.** Repetition week. Remove everything from the ledger that was not used, close out the powders and the
 half-used bottles, and write a short note on each abandoned item saying why. Empty the shelf.
@@ -1242,7 +1541,13 @@ half-used bottles, and write a short note on each abandoned item saying why. Emp
 **Teaching.** Every abandoned habit has a reason, and the reason is the most useful sentence you will
 write all year, because it prevents the same purchase in 2028. Archive the note. Honest readings only.
 
+**Reminder.** Read ahead and prune early. A week removed in April is a week you never had to survive in October.
+
 ### Week 51 · 2027-12-20 · The week of no measuring
+
+**Quip.** This week you do not measure anything, which for you is roughly the equivalent of a three-day bender. Walk, sleep, eat, pray, and keep your hands off the ledger.
+
+**The point.** A plan that cannot be set down for a week is not a plan, it is a worry. If the week feels like loss, that is the finding, and it is worth writing down.
 
 **Work.** Capacity week inverted: no tests, no ledger, no sessions except walking and the group. Sleep,
 eat, pray, dig nothing, write nothing.
@@ -1257,7 +1562,13 @@ eat, pray, dig nothing, write nothing.
 with no numbers proves the year was about the body and not about the record. If the week feels like
 loss, that is the finding, and it is worth writing down.
 
+**Reminder.** Plan the next month before Monday. Adjust the schedule while it is still a plan, not while it is a rescue.
+
 ### Week 52 · 2027-12-27 · The 2028 page
+
+**Quip.** This week you write next year in a paragraph and then take the nine readings one last time, so the year ends with a coordinate instead of an opinion and a vague feeling of having tried.
+
+**The point.** A year ends usefully when it hands the next one a page and no guilt. If only two things moved, the year was a success and the plan should look almost the same. Be glad about the six that did not; they were never the point.
 
 **Work.** Flow. One page: the three carried habits, the two readings that moved, the one that did not,
 the warning signs you have learned by heart, and the single experiment for 2028. Nothing else. Then take
@@ -1273,6 +1584,8 @@ the nine readings one last time so the year ends with a coordinate.
 ambition. If only two things moved, the year was a success and the plan should look almost the same. Be
 glad-hearted about the six that did not; they were not the point, and the six that did are the reason
 you will still be digging at seventy.
+
+**Reminder.** Read ahead, revise early, and leave the far weeks slightly empty — the only part of a plan that will still be true in December.
 
 ---
 
