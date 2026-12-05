@@ -1326,13 +1326,3 @@ changes and the document does not get rewritten, because it is a rotation, not a
 
 ---
 
-## Revision note, 2026-11-30
-
-The first draft of this document bought a cuff, an oximeter, a scale and a grip tool, and budgeted $415.
-It was rewritten the same day under a hard rule: **no gear, no gauges, no wearable, no lab work.** What
-that costs is stated where it matters instead of hidden — blood pressure, glucose, weight and hearing in
-decibels are no longer measurable by you at all, so the plan substitutes the inputs you control, the
-proxies the body will give, and a two-week warning-sign trigger that buys exactly one measurement if it
-ever fires. What it buys is a year that cannot be abandoned because the battery died, the cuff broke,
-the app changed hands, or the money got tight. The instrument is you: it travels, it needs no
-calibration, and it is the thing the year was supposed to strengthen in the first place.
