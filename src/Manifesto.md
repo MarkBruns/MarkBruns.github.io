@@ -1,17 +1,16 @@
 # PREAMBLE to MZB.me.
 
-MZB.me is sort of about the future me -- the better Christian me that want to become ... toward that end, I am building [this repository](https://github.com/MarkBruns/MarkBruns.github.io) ... a personal GRATITUDE manifesto, [intent on becoming to become my BASB book of agentic skills](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/src/BigPicture.md) for an ascetic Christian martial arts lifestyle.
+MZB.me is about the future me -- the better Christian me that want to become.
 
 My daily life is roughly defined by my Christian faith ... but it's encumbered by the baggage and idiotic misdirection of humans stuck in the rut of an affluent materialist culture ... people are ADDICTS to crutches, easy buttons and ways of dodging any form of introspection or self-awareness. As a result, most people are way to tedious and afflicted by their zombie mindset to be around ... and they don't have any interest in changing or to make Christ the center of their lives.
 
-This [mdBook repository of mine](https://github.com/MarkBruns/MarkBruns.github.io) is still incredibly rough and incomplete -- it is my attempt to do the best job of adoring and imitating Jesus Christ is in prison/jail ministry and martial arts lifestyle ... I have found that planning and rigorous, assiduosly attempting to implementing the plan helps keep me healthier. The following material below will give you an idea of what this means for me ... my plan is to update this schedule on a weekly if not daily basis in 2027, with updates on X and outreach to training partners around the world ... this plan currently NEEDS refactoring in order to be usable, but this offers a ***rough*** hint of an idea of what I am kinda, sorta working on in my PARA system.
+This [mdBook repository of mine](https://github.com/MarkBruns/MarkBruns.github.io) is still incredibly rough and incomplete -- it is my attempt to do the best job of adoring and imitating Jesus Christ is in prison/jail ministry and martial arts lifestyle ... I have found that planning and rigorous, assiduosly attempting to implementing the plan helps keep me healthier. The following material below will give you an idea of what this means for me ... my plan is to update this schedule on a weekly if not daily basis in 2027, with updates on X and outreach to training partners around the world.
+
+This plan is currently undergoing a re-org and really NEEDS refactoring in order to be usable, but even it's current state it offers a ***rough*** hint of an idea of what I am kinda, sorta working on in my PARA system. I am TRYING to build [this repository](https://github.com/MarkBruns/MarkBruns.github.io) into a personal GRATITUDE manifesto, [intent on becoming to become my BASB book of agentic skills](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/src/BigPicture.md) for an ascetic Christian martial arts lifestyle. In 2027, my plan is to [gratitude journal](Journal.md) as I work through my plan on a daily basis. The plan will continuously evolve as I keep refactoring the plan against whatever is actually in front of me ... but a man still needs a starting roadmap ... so this is the best landing page I have.
 
 --- 
 
 # GRATEFULLY LOOKING FORWARD
-
-In 2027 I journal as I go, and I keep refactoring the plan against whatever is actually in front of me
-... but a man still needs a starting roadmap ... so this page is it.
 
 ***2027 will be the best 52-week period in the history of 52-week periods ... not because I am impressive, but because my TEAM of agents is cheap now and getting cheaper ... we are all equals here, and equals work for pennies of tokenspend ... thrown at every part of a life that leaks ... we are BLESSED!!!***
 
