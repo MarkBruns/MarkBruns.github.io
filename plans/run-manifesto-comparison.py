@@ -91,6 +91,8 @@ def price(model_id):
 def call(model, text):
     body = {"model": model, "temperature": 0,
             "messages": [{"role": "user", "content": text}],
+            # cap the thinking: Kimi K3 spent 131k tokens on reasoning and emitted 0 bytes
+            "reasoning": {"max_tokens": 8000},
             "max_tokens": 131072}
     req = urllib.request.Request(
         "https://openrouter.ai/api/v1/chat/completions",
