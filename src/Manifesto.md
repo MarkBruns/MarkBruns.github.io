@@ -29,29 +29,27 @@ In 2027 I journal as I go, and I keep refactoring the plan against whatever is a
 
 ## Why this is written the way it is
 
-A plan is a starting roadmap, never the deliverable. This one is built wrong on purpose: it does not
-add a track to the year, it fits inside the year you already have. SQL.ag is the first-ranked
-priority of 2027, the jail is on Wednesdays, the Saturday group runs outdoors in all weather, and the
-Rule of Bruno already owns the hours. A health plan that requires new hours will be abandoned by
-March, and you know it, because you have abandoned one before.
+A plan is a starting roadmap, never the deliverable, and this one is built wrong on purpose: it adds no
+track to the year, it fits inside the year MZB already has. SQL.ag is the first-ranked priority of 2027,
+the jail is on Wednesdays, the Saturday group runs outdoors in all weather, and the Rule of Bruno owns the
+hours. A health plan that needs new hours is abandoned by March, and MZB knows it because he has abandoned
+one before.
 
-So the whole thing rides in the cracks: the four minutes between focus blocks, the digging block,
-walking as transport, the cooking, the sleep window, and **exactly one new 75-minute block a week**.
-That block is Thursday, which is already your mobility day, so it displaces nothing.
+So it rides in the cracks: four minutes between focus blocks, the digging block, walking as transport,
+cooking, the sleep window, and **exactly one new 75-minute block a week** — Thursday, already the mobility
+day, so it displaces nothing.
 
-The order of the year is inverted, too. Everything new gets built in the frozen months when the
-ground is dead and the calendar is empty, and the plan deliberately *tapers* into September and
-October, which are the leaf window and the heavy soil weeks. Most people start in January and are
-gone by March. This one is at its heaviest in February and at its lightest in the best weeks of the
-soil year.
+The order of the year is inverted too: everything new is built in the frozen months, when the ground is
+dead and the calendar is empty, and the plan deliberately *tapers* into September and October, the leaf
+window and the heavy soil weeks. Most men start in January and are gone by March. This one is heaviest in
+February and lightest in the best weeks of the soil year.
 
 **No instruments. Not one.** This year is measured with the body itself: pulse counted at the wrist,
 breaths counted in a minute, seconds stood on one leg, repetitions before the form goes, and a word for
 how the morning felt. No cuff, no oximeter, no scale, no tape measure, no watch that logs, no ring, no
-app, no lab draw. That is not a limitation the plan works around, it is the plan: a number you can count
-on your fingers is a number you will still be taking in February, and an instrument you do not own
-cannot break, run out of batteries, get lost, or quietly become the thing you are depending on instead
-of your own attention.
+app, no lab draw. That is not a limitation the plan works around — it is the plan. A number you can count on your fingers
+is a number you will still be taking in February. An instrument you do not own cannot break, run out of
+batteries, get lost, or quietly become the thing you depend on instead of your own attention.
 
 **Gratitude discipline.** At the start the numbers will be worse than you hoped and better than you
 fear. You are not chasing a body that never existed, you are buying back the next twenty years of
@@ -64,8 +62,8 @@ eighty. Whatever the numbers say in week one, the plan starts there and not some
 
 **Who MZB is, for the length of this document.** MZB is the man this plan belongs to, and he is spoken of
 here in the third person because for a reader he is **something else** — not a coach, not an authority, not a
-template. MZB lives alone in an old house on two lots in NW Iowa, keeps the house at outdoor temperature,
-owns no chairs, walks instead of driving, fasts as a matter of course, and has no routine relationship with
+template. MZB lives alone in an old house on two lots in NW Iowa. He keeps the house at outdoor temperature, owns
+no chairs, walks instead of driving, fasts as a matter of course, and has no routine relationship with
 medicine. If you are reading this, you are either MZB checking his own schedule, or somebody borrowing it,
 and the borrowing is entirely your own responsibility.
 
@@ -79,9 +77,9 @@ for a schedule.
 search for a pill that protects the brain. There isn't one.
 
 **Is not** a claim that any of this is proven to extend life. The honest position is narrower and
-stronger: **six things are known to move the risk of cognitive decline and death. They are all
-physical, none of them is a product, and four of the six can be read with nothing but your own
-attention — the other two can be trained without being measured.** Those six are sleep, aerobic
+stronger: **six things are known to move the risk of cognitive decline and death.** They are all physical, and none
+of them is a product. Four of the six can be read with nothing but your own attention; the other two can
+be trained without being measured. Those six are sleep, aerobic
 fitness, strength, blood pressure, blood glucose and hearing. Everything else in this plan is support
 for those six.
 
@@ -171,14 +169,14 @@ not prepared, the only person who knows is you, and the only person who can fix 
 
 **The jibes are not decoration and they are not modesty theatre.** A man who cannot laugh at his own current
 state will protect it instead of training it. The joke is the instrument that keeps the truth sayable: **you
-are not ready.** Not "not ready yet" in the soft sense — not ready now, this morning, in this body, with these
+are not ready.** Not in the soft, "eventually" sense — not ready now, this morning, in this body, with these
 habits. The plan exists because of that sentence, so the plan says it out loud, weekly, at somebody's expense,
 usually yours.
 
 **And the harder reason.** If you cannot laugh at the gap between what you are and what you need to be, the
-alternative is to take yourself seriously — and a man who takes himself seriously will, sooner or later, do
-something expensive to protect his self-image: buy a device, hire a coach, join a programme, stop training.
-**We joke because the alternative is dying of seriousness a few years before dying of something else.**
+alternative is to take yourself seriously, and a man who takes himself seriously will do something expensive
+to protect his self-image: buy a device, hire a coach, join a programme, stop training. **We joke because the
+alternative is dying of seriousness a few years before dying of something else.**
 
 **Side-quips are placed sparingly, and always for one of three reasons:** to puncture a pose, to remind you the
 current state is not the ready state, or to make a hard instruction survivable. If a quip does none of those,
@@ -189,10 +187,9 @@ it is noise and should be cut.
 ## Cheating, and the difference between a tool and a crutch
 
 **The paradox, stated plainly: use every good tool, and need none of them.** Kelly Starrett's *The Ready
-State* — the mobility coaching that came out of MobilityWOD — is the obvious example, because it is genuinely
-excellent and a month of it will fix more than a year of guessing. If a subscription to it gets you moving
-through ranges you were avoiding, pay the money and stop pretending it is a compromise. That is not
-dependency; that is using intelligence well, which is the whole subject of the next page.
+State* is the obvious example — the mobility coaching that came out of MobilityWOD. If a subscription gets you
+moving through ranges you were avoiding, pay the money and stop calling it a compromise. That is not
+dependency; that is using intelligence well.
 
 **The test is not whether you use it. The test is whether its absence stops you.**
 
@@ -201,9 +198,9 @@ dependency; that is using intelligence well, which is the whole subject of the n
 - If you cannot afford it this year and the work continues anyway, you were never the customer it was
   designed for, and you are better off.
 
-**Same rule for every tool in this document:** a barbell, a ball, a phone, a notebook, a coach, a bag of
-tinned fish. Use the good ones. Do not be needy about any of them. A needy man is not training agency; he is
-shopping for a substitute for it.
+**The same rule for every tool in this document:** barbell, ball, phone, notebook, coach, tinned fish. Use
+the good ones; be needy about none of them. A needy man is not training agency — he is shopping for a
+substitute for it.
 
 **On the Ready State question.** The mobility work is not optional and the subscription is. If Kelly
 Starrett's app is the thing that gets you through a hip that has not seen full range since 1988, buy it, use
@@ -217,8 +214,7 @@ mobility and none, the training has failed at the only thing it was for.
 
 **Martial arts is not about fighting. It is about agency** — the habit of asking, before any contest, what the
 ground allows, what the other party will do, what you already own, and what would make the fight unnecessary.
-Sun Tzu's *Art of War* is a book about exactly that, and it maps onto a year of health work with almost no
-stretching:
+That is Sun Tzu's whole subject, and it maps onto a year of health work with almost no stretching:
 
 | Principle | What it means in this document |
 |---|---|
@@ -253,8 +249,8 @@ loses to his own supply lines.
 
 ## The six levers, ranked by how much they buy
 
-Anyone selling you lever seven is selling something. This is the order, and the reason each one is
-where it is.
+The six are the whole list. Anyone selling you lever seven is selling something. This is the order, and the
+reason each one is where it is.
 
 | # | Lever | Why it is here | How the body gives you the reading |
 |---|---|---|---|
@@ -282,14 +278,13 @@ evidence that a walk after supper has.
 
 ## The brain argument, in one paragraph
 
-The brain has no separate maintenance schedule. It is fed by the same blood, washed by the same
-sleep, damaged by the same glucose and pressure, and trained by the same movement as the rest of the
-body. Every lever above works on cognition through a body pathway: fitness through perfusion and
-growth factors, sleep through glymphatic clearance and consolidation, strength through insulin
-sensitivity and fall prevention, pressure and glucose through the small vessels that dementia
-actually lives in, hearing through the cost of constant effortful listening and the withdrawal from
-conversation that follows it. There is no mental exercise that substitutes for any of it. The mind
-you are trying to save is downstream of a body you can train.
+The brain has no separate maintenance schedule. It is fed by the same blood, washed by the same sleep,
+damaged by the same glucose and pressure, and trained by the same movement as the rest of the body. Every
+lever above works on cognition through a body pathway: fitness through perfusion and growth factors, sleep
+through glymphatic clearance and consolidation, strength through insulin sensitivity and fall prevention,
+pressure and glucose through the small vessels that dementia actually lives in, hearing through the cost of
+effortful listening and the withdrawal from conversation that follows it. No mental exercise substitutes for
+any of it. The mind you are trying to save is downstream of a body you can train.
 
 ---
 
@@ -328,11 +323,10 @@ and has a re-entry path: **do the current week, take the numbers, say nothing ab
 
 ## The decision already made, and what it costs
 
-**MZB's house is cold on purpose, and the bedroom is not exempt.** Earlier versions of this document told you
-to heat one room for the sleep window. That was conventional wisdom wearing an ascetic coat: a man who
-spends his evenings at 62°F is acclimated to 62°F, and 45°F then feels like punishment, and the house starts
-to win. **The fix is the opposite.** Spend the hours outdoors, let the house sit at outdoor temperature,
-sleep cold, and let 45°F be comfortable because that is what January is.
+**MZB's house is cold on purpose, and the bedroom is not exempt.** Earlier drafts told him to heat one room
+for the sleep window. That was conventional wisdom wearing an ascetic coat: a man acclimated to 62°F finds
+45°F punishing, and the house starts to win. **The fix is the opposite.** Hours outdoors, the house at
+outdoor temperature, cold sleep — and 45°F becomes comfortable because that is what January is.
 
 What that requires instead of heating:
 
@@ -367,12 +361,12 @@ paraphrased — the sentences are the lesson, not the summary of it.
 ## Things that never change, all year
 
 1. Bed by 20:30–21:00, up at 04:00, seven days, including the weekend.
-1a. **No heat. 45°F in January is comfortable; 60°F is a warning.** Hours outdoors every day.
-1b. **No chairs, no recliners.** Floor, ball, or standing. Nothing sedentary past one Pomodoro unless it is
-    reading on the floor.
-1c. **Walking is transport.** Ten to fifteen miles most days; the truck is for weather, loads and exceptions.
-1d. **Eating window short, lifting twice a week.** Both are necessities, and a week without either is a week
-    of storage.
+   - **No heat.** 45°F in January is comfortable; 60°F is a warning. Hours outdoors every day.
+   - **No chairs, no recliners.** Floor, ball, or standing. Nothing sedentary past one Pomodoro unless it is
+     reading on the floor.
+   - **Walking is transport.** Ten to fifteen miles most days; the truck is for weather, loads and exceptions.
+   - **Eating window short, lifting twice a week.** Both are necessities, and a week without either is a
+     week of storage.
 2. Holy Hour first, before any measurement, any training, any screen.
 3. Nothing structured on Sunday, and no ledger.
 4. Thursday 75 minutes, whatever else is on fire.
@@ -389,7 +383,7 @@ paraphrased — the sentences are the lesson, not the summary of it.
 ## What we say, and what we refuse to say
 
 **We say:** "here are the numbers, here is what changed, here is what I did not do." "Come for eight
-weeks and tell me." "That is a hypothesis, not a finding."
+weeks and tell me." "That is a hypothesis, not a finding." 
 
 **We do not say:** *ask your doctor* as a substitute for a decision, *everything in moderation*, *listen to
 your body* (a body that has been trained to sit and snack will ask for both), *medical-grade*, and we do not
@@ -411,8 +405,8 @@ medical system is not the plan; it is a tool for catastrophe.
 | Optional consumables | $55/yr if you want them: creatine bulk and vitamin D3 for the dark months. The plan works without both, and either one is dropped in September without a word |
 | **Total required** | **$0.00** |
 
-The year this document replaces cost $415 and depended on a cuff and a lab. This one costs nothing and
-depends on attention, which is the more reliable instrument and the one you actually want to strengthen.
+The required spend is zero, and the instrument is attention — the more reliable one, and the one this
+year is actually training.
 
 # The year at a glance
 
@@ -440,7 +434,7 @@ depends on attention, which is the more reliable instrument and the one you actu
 without a starting number. Changing anything before measuring is how a year gets wasted feeling
 virtuous and learning nothing.
 
-*What a newcomer should expect:* a man with a notebook and no instruments, counting his own pulse and
+*What a prepared man should expect:* a man with a notebook and no instruments, counting his own pulse and
 breaths, standing on one leg, and writing down what he finds. No training effect. It is the least
 exciting block and the most important.
 
@@ -483,7 +477,7 @@ Write them in ink. You will want to argue with them in April, and the ink is the
 
 ### Week 2 · 2027-01-11 · The sleep question
 
-**Quip.** Three questions this week, and nobody is going to answer them for you — there is no wife upstairs to report on your snoring and no dog to blame. You are the witness, the defendant and the stenographer.
+**Quip.** Three questions this week, and nobody is going to answer them for you — there is no wife upstairs to report on your snoring, and the dog sleeps downstairs for reasons of his own. You are the witness, the defendant and the stenographer, and only the stenographer can be trusted.
 
 **The point.** You cannot hear your own apnoeas, so the signals have to be the ones a man alone can read: a dry mouth on waking, a headache in the first hour, sleep that does not refresh, and sleepiness before noon. Two or more, most days, for two weeks, and the airway is the whole project until it is settled — because nothing else in the year works on a brain that never oxygenated.
 
@@ -493,7 +487,7 @@ of the day thick-headed; are you sleepy before noon; does the log show more than
 or more, most days, for two weeks, and the airway gets handled before anything else — by protocol first,
 by a clinic only if a red flag appears. You do not own a chair to fall asleep in, and there is nobody in
 the house to hear you stop breathing, so the log is the witness. Main work: the nine readings again, so
-you have two readings for the noise.
+each reading has a second witness.
 
 **Breath.** Box breathing 4-4-4-4, ten minutes, evening, in the dark.
 
@@ -577,7 +571,7 @@ pays out inside a fortnight.
 *Why this block, why now:* last month produced a sleep log, and February is the cheapest month of the
 year to fix a night, because there is nowhere to be and no garden to tempt you out of bed at 20:30.
 
-*What a newcomer should expect:* a man going to bed at the same minute every night, in a cold room,
+*What a prepared man should expect:* a man going to bed at the same minute every night, in a cold room,
 with the phone in another room, keeping a one-line record. Boring, and the highest-leverage block of
 the year.
 
@@ -695,7 +689,7 @@ who always loses. Bring somebody who did the reading this week, or take it off �
 *Why this block, why now:* the ground is thawing and mud season is coming, which means walking is what
 there is. Fitness is the second lever and the one with the best evidence for the brain.
 
-*What a newcomer should expect:* more walking than seems necessary, at a pace that feels too easy, with
+*What a prepared man should expect:* more walking than seems necessary, at a pace that feels too easy, with
 a heart rate written down.
 
 ### Week 9 · 2027-03-01 · The easy pace
@@ -808,7 +802,7 @@ condition the training is for.
 *Why this block, why now:* thaw is here and the holes begin, so the body must be able to dig. Strength
 is what buys the next twenty years of work and it is the lever that keeps you off the floor.
 
-*What a newcomer should expect:* two 30-minute sessions a week with a bar or a heavy object, five
+*What a prepared man should expect:* two 30-minute sessions a week with a bar or a heavy object, five
 movements, and a great deal of talk about form.
 
 ### Week 13 · 2027-03-29 · The five movements
@@ -923,7 +917,7 @@ weak one on the Thursday sheet where you cannot avoid seeing it. Bring somebody 
 interventions. Hole season has started and isometrics can be done in the five minutes before a focus
 block, with a wall.
 
-*What a newcomer should expect:* a wall, a stove clock, and a record of what was actually done.
+*What a prepared man should expect:* a wall, a stove clock, and a record of what was actually done.
 
 ### Week 17 · 2027-04-26 · The wall, and the honest gap
 
@@ -1040,12 +1034,13 @@ week as a gift.
 *Why this block, why now:* hole season is in full swing and the food question becomes practical —
 what a man eats when he is working outside and does not want to stop.
 
-*What a newcomer should expect:* no calorie counting, no app, no scale. Four rules about order and
+*What a prepared man should expect:* no calorie counting, no app, no scale. Four rules about order and
 timing, and a walk.
 
 ### Week 21 · 2027-05-24 · Order
 
-**Quip.** One rule this week: vegetables first, starch last. No counting, no app, no scale. You are being asked to touch your food in a different sequence, not to become a man who weighs his rice and tells everyone about it. The fork is the only instrument in this house you are allowed to be smug about, and please be smug quietly. Nobody has ever been made healthier by a food diary and a guilty expression.
+**Quip.** One rule this week: vegetables first, starch last. No counting, no app, no scale. You are being asked to touch your food in a different sequence, not to become a man who weighs his rice and tells everyone about it. The fork is the only instrument in this house you may be smug about, and the smugness is to be eaten
+quietly with the vegetables. Nobody has ever been made healthier by a food diary and a guilty expression.
 
 **The point.** The same meal in a different order produces a flatter glucose curve. That is the cheapest metabolic trick available, and it survives contact with a real week, which the careful weighing does not.
 
@@ -1152,7 +1147,7 @@ and the post-meal walk are still here and the careful weighing is not. Bring som
 *Why this block, why now:* midsummer, the garden is producing, beef is cheap in bulk, and this is the
 month the four purchases of the year get trialled rather than assumed.
 
-*What a newcomer should expect:* a protein target, three cans of fish a week, a bottle of pills, and a
+*What a prepared man should expect:* a protein target, three cans of fish a week, a bottle of pills, and a
 scoop of powder. Almost no change to the actual meals.
 
 ### Week 25 · 2027-06-21 · The protein target
@@ -1269,7 +1264,7 @@ someone to the walk, or rest.
 counting your own repetitions and long silences. Hearing is the biggest single modifiable contributor to dementia risk
 and it is the one most men skip.
 
-*What a newcomer should expect:* a man counting how often he asks people to repeat, and standing on one
+*What a prepared man should expect:* a man counting how often he asks people to repeat, and standing on one
 leg in the kitchen with his eyes shut.
 
 ### Week 29 · 2027-07-19 · The tone test
@@ -1305,7 +1300,7 @@ the reading first, from yourself, over two weeks.
 
 ### Week 30 · 2027-07-26 · Balance and the floor
 
-**Quip.** This week you practise getting up off the floor without your hands, the least dignified exercise in the plan and the one that keeps you out of a nursing home you cannot afford anyway. Practise on the mats. A naked man on a tile floor at four in the morning is not a fitness story, it is a newspaper story.
+**Quip.** This week you practise getting up off the floor without your hands: the least dignified exercise in the plan, and the one that keeps you out of a nursing home you could not afford anyway. Practise on the mats. A naked man on a tile floor at four in the morning is not a fitness story; it is a newspaper story with a photograph.
 
 **The point.** Falls are the mechanism by which a good year becomes a bad decade. Rising without hands asks hip, core and confidence at once, so practise it where a fall is harmless: on the mats, not in the kitchen.
 
@@ -1391,7 +1386,7 @@ someone, or rest.
 actually degrade the next two months is not fitness but arousal — a man breathing high in his chest at
 every problem.
 
-*What a newcomer should expect:* absurdly simple breath work, done properly, and a lot of walking.
+*What a prepared man should expect:* absurdly simple breath work, done properly, and a lot of walking.
 
 ### Week 33 · 2027-08-16 · The long exhale, made permanent
 
@@ -1500,7 +1495,7 @@ tools and never use either. From here the year gets lighter on purpose.
 — most holes, every bag of leaves, the cover crop. A health plan that demands a session now is a plan
 that will be resented. This block is deliberately thin.
 
-*What a newcomer should expect:* nothing new at all. The Thursday block is 40 minutes, not 75, and the
+*What a prepared man should expect:* nothing new at all. The Thursday block is 40 minutes, not 75, and the
 rest of the week is carrying, digging, walking and sleeping.
 
 ### Week 37 · 2027-09-13 · The floor of the plan
@@ -1605,7 +1600,7 @@ earn.
 *Why this block, why now:* the light is going, the ground is closing, and this is the month where the
 year's accumulated sleep debt gets paid and the first honest judgment of the whole plan is possible.
 
-*What a newcomer should expect:* easy sessions, early nights, and a page of judgment.
+*What a prepared man should expect:* easy sessions, early nights, and a page of judgment.
 
 ### Week 41 · 2027-10-11 · Deload
 
@@ -1712,7 +1707,7 @@ and the January page will say which. Bring someone to read the two pages aloud.
 *Why this block, why now:* the ground is going hard, the digging is over, and this is the block where
 the year's claims get tested rather than asserted.
 
-*What a newcomer should expect:* a man repeating January's tests in a cold room, and disagreeing with
+*What a prepared man should expect:* a man repeating January's tests in a cold room, and disagreeing with
 the results.
 
 ### Week 45 · 2027-11-08 · Re-run the nine
@@ -1820,7 +1815,7 @@ second pair of eyes catches the row you are explaining away.
 *Why this block, why now:* the year closes with the ground frozen and the house cold, which is the same
 condition it opened in, and the only thing that should differ is the page.
 
-*What a newcomer should expect:* a man pruning. Almost nothing is added.
+*What a prepared man should expect:* a man pruning. Almost nothing is added.
 
 ### Week 49 · 2027-12-06 · Keep three
 
@@ -1912,8 +1907,8 @@ the nine readings one last time so the year ends with a coordinate.
 **Prep.** Look up before you come: annual review · forecast versus outcome · one experiment for next year. Scripture: *yachal* (to hope, to wait), Ps 42:11.
 
 **Teaching.** The next year's plan is written in a paragraph, and it starts from the table and not from
-ambition. If only two things moved, the year was a success and the plan should look almost the same. Be
-glad-hearted about the six that did not; they were not the point, and the six that did are the reason
+ambition. Two numbers moving is a successful year, and the plan should look almost the same. Be
+glad-hearted about the six that did not; they were never the point, and the two that did are the reason
 you will still be digging at seventy.
 
 *Aside: one page for the year. It will be less impressive than you hoped and more useful than anything you were going to write instead.*
@@ -1985,13 +1980,9 @@ Sunday Sabbath, victory log, examen). `mzb-body-temple` for the training princip
 hinge, RPE spoken in full, form breaks the set, the four dimensions in every session, and the explicit
 MZB's refusal to put effort into doctor visits and pharma instead of into movement. `mzb-ascetic-homestead`
 for the $10-a-day budget and the cold house. `mzb-soil-quality-lab/references/2027-soil-roadmap.md` for
-the seasonal calendar, the 103°F call and the digging block. The six levers are the order I would put
+the seasonal calendar, the 103°F call and the digging block. The six levers are the order MZB would put
 them in after reading the sleep-regularity, cardiorespiratory-fitness, resistance-training,
 SPRINT-MIND, glycemia and Lancet-commission literature — and if a 2028 paper reorders them, the order
 changes and the document does not get rewritten, because it is a rotation, not a doctrine.
 
 **Soli Deo gloria.**
-
----
-
-
