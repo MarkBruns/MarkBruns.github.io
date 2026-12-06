@@ -62,10 +62,18 @@ eighty. Whatever the numbers say in week one, the plan starts there and not some
 
 ## What this document is, and what it is not
 
-**Is:** a year of measuring, then changing one or two things at a time, then re-measuring. A program
-of work that a solo reader with a notebook can run without an app, a subscription, a gym or a doctor
-visit. There is one optional exception at the end of the year — a dental cleaning if the money is free
-and the gums are bleeding — and it is optional.
+**Who MZB is, for the length of this document.** MZB is the man this plan belongs to, and he is spoken of
+here in the third person because for a reader he is **something else** — not a coach, not an authority, not a
+template. MZB lives alone in an old house on two lots in NW Iowa, keeps the house at outdoor temperature,
+owns no chairs, walks instead of driving, fasts as a matter of course, and has no routine relationship with
+medicine. If you are reading this, you are either MZB checking his own schedule, or somebody borrowing it,
+and the borrowing is entirely your own responsibility.
+
+**Is:** a year of measuring, then changing one or two things at a time, then re-measuring. A program of
+work that a man alone can run with a notebook: no app, no subscription, no gym, no clinician and no
+household. **Nothing here assumes a routine relationship with medicine.** A dental cleaning is optional and
+paid for once; a hearing check is something you can do at the kitchen table. A clinic is for a red flag, not
+for a schedule.
 
 **Is not:** a medical program, a training plan for competition, or a supplement stack. It is not a
 search for a pill that protects the brain. There isn't one.
@@ -77,8 +85,169 @@ attention — the other two can be trained without being measured.** Those six a
 fitness, strength, blood pressure, blood glucose and hearing. Everything else in this plan is support
 for those six.
 
-**Is not** a reason to consult a physician about every step. It is a reason to get two things checked
-professionally in the whole year: hearing, and teeth.
+**Is not** a reason to ask permission for every step. There is no routine clinical errand in this year: a dental cleaning is optional and paid for once, and a hearing check can be done at the kitchen table.
+
+---
+
+## Six assumptions this plan does not argue about
+
+**These are not preferences.** They are the working conditions the rest of the year is built on, and a plan
+written for a different man — an affluent one, indoors, seated, insured, married, and eating six times a
+day — would be wrong in every week. If you copy any of this, the copy is yours; these are the choices that
+suit MZB's body and MZB's life.
+
+1. **Cold is the default, and comfort is the exception.** MZB's house runs at outdoor temperature. In January
+   that means roughly 42–47°F, and 45°F is *the comfortable temperature* then, because the ground outside is
+   frozen and the body is acclimated to it. Sixty degrees in an Iowa January should feel **warm enough to be
+   unpleasant** — that is the signal that the acclimation has slipped. Artificial heat is not a convenience;
+   it is a way of staying soft, and dry indoor air is its accomplice. **Time outdoors is the intervention**:
+   hours, daily, in whatever the weather is doing. The house is a place to sleep, cook and work; it is not a
+   climate.
+2. **Fasting is continuous, and the large muscles are how glucose gets spent.** Calories are cheap and
+   everywhere; the modern diet delivers more glucose than any sedentary body can dispose of. So the eating
+   window stays short, and the big muscles — legs, back, chest, the muscles that move a body and a load —
+   are worked regularly, because a worked large muscle keeps asking for more. **Lifting and fasting are
+   necessities, not habits.** A week with neither is a week of storage.
+3. **MZB's house has no chairs and no recliners.** Not one, not for guests, not folded in a closet.
+   Sitting is the affluent default and it is the thing being trained out. If concentration demands a seat,
+   use a stability ball, and never for longer than one Pomodoro — 25 minutes — of focused sedentary work.
+   Napping in a chair at three in the afternoon should be **incomprehensible**, not tempting.
+4. **Walking is transport, and the car is the exception.** Ten to fifteen miles a day, most days, is MZB's
+   human amount; it is built up, not attempted. That means removing the vehicle from the ordinary day: no
+   commuting, no hopping in the truck for one item, no driving to a walk. A vehicle is for weather that
+   would kill, loads that cannot be carried, and the rare errand that genuinely needs it. No step counter is
+   required; the missing car is the counter.
+5. **Nothing in MZB's life depends on insurance or on routine medical care.** A clinician is an emergency
+   service, not a habit and not a lifestyle. No routine prescriptions, no maintenance dosing, no chemical
+   assistance to do what a body should do on its own — including the bedroom. A pill to recover from
+   surgery is a tool; a pill to live an ordinary Tuesday is a confession that the inputs are wrong. Insurance
+   is for catastrophe, and catastrophe is not a plan.
+6. **MZB lives alone.** No spouse, no household, no one to hear MZB snore, no one to wake MZB, no one to
+   notice anything. Every self-assessment in this document is therefore **self-assessed**, and the plan is
+   written so it can be: a log, a stopwatch, a jar of soil, a notebook. Advice built for a married man with a
+   witness in the next room is not advice; it is decoration.
+
+**If any of that is wrong for you, change the assumption and rewrite the weeks.** That is what the plan is
+for. What it is *not* for is pretending the conventional assumptions are neutral.
+
+---
+
+## Preparation is the price of admission
+
+**This is not a follow-along programme.** Every week assumes a man who has done an hour of homework before he
+arrives, and every week is written as a **jumping-off point**: named drills, named breath practices, named
+scriptural terms, and a short exposition that tells you what to do with them. The rest is yours to look up.
+
+**What you are assumed to know already.** If you wrestled, did judo, boxing, Muay Thai or BJJ in high school,
+the movement vocabulary is familiar and the weeks will read like instructions. If you did not, the vocabulary
+is three searches away, and nobody is going to explain it to you twice:
+
+- **Grappling and stance:** base, posture, framing, shrimping, bridging, technical stand-up, sprawl, knee-on-belly,
+  guard recovery, pummelling, underhook, whizzer, hand fighting, the wall.
+- **Breath:** diaphragmatic versus thoracic breathing, nasal breathing, extended exhale, box breathing, resonance
+  breathing, physiological sigh, CO₂ tolerance, breath-hold recovery, the Valsalva manoeuvre (and why this
+  programme does not use it).
+- **Yoga and mobility:** tadasana, cat-cow, thread-the-needle, 90/90 hip switches, Turkish get-up positions,
+  half-kneeling, deep squat hold, wrist prep, neck CARs, passive versus active range.
+- **Loading:** hip hinge, goblet and box squat, RPE and RIR, tempo, isometric hold, loaded carry, rate of
+  perceived exertion spoken out loud.
+
+**What you are assumed to know about the Book.** Each week names one passage and one term worth looking up —
+Hebrew or Greek, with a gloss — because the exposition is worthless if the word is a fog. If a week cites
+*yare'* or *hupomone* and you cannot say what it means, do that before you do the drill. The drill is the
+application; the word is the thing being applied.
+
+**The homework, per week.** Forty-five minutes before the session: read the passage twice, look up the named
+term, look up the two or three drill names, and decide what you will actually do. That is the price. A man who
+arrives without it will find the week reads like a language he does not speak, **and that discomfort is
+intentional**. The document is not written to flatter a browser.
+
+**Nobody is coming to fetch you.** There is no instructor, no leader, no attendance, no certificate. If you are
+not prepared, the only person who knows is you, and the only person who can fix it is you, tonight.
+
+---
+
+## Why the jokes are load-bearing
+
+**The jibes are not decoration and they are not modesty theatre.** A man who cannot laugh at his own current
+state will protect it instead of training it. The joke is the instrument that keeps the truth sayable: **you
+are not ready.** Not "not ready yet" in the soft sense — not ready now, this morning, in this body, with these
+habits. The plan exists because of that sentence, so the plan says it out loud, weekly, at somebody's expense,
+usually yours.
+
+**And the harder reason.** If you cannot laugh at the gap between what you are and what you need to be, the
+alternative is to take yourself seriously — and a man who takes himself seriously will, sooner or later, do
+something expensive to protect his self-image: buy a device, hire a coach, join a programme, stop training.
+**We joke because the alternative is dying of seriousness a few years before dying of something else.**
+
+**Side-quips are placed sparingly, and always for one of three reasons:** to puncture a pose, to remind you the
+current state is not the ready state, or to make a hard instruction survivable. If a quip does none of those,
+it is noise and should be cut.
+
+---
+
+## Cheating, and the difference between a tool and a crutch
+
+**The paradox, stated plainly: use every good tool, and need none of them.** Kelly Starrett's *The Ready
+State* — the mobility coaching that came out of MobilityWOD — is the obvious example, because it is genuinely
+excellent and a month of it will fix more than a year of guessing. If a subscription to it gets you moving
+through ranges you were avoiding, pay the money and stop pretending it is a compromise. That is not
+dependency; that is using intelligence well, which is the whole subject of the next page.
+
+**The test is not whether you use it. The test is whether its absence stops you.**
+
+- If the app lapses and you still mobilise for eleven minutes on the floor of a cold room, it was a tool.
+- If the app lapses and the mobility work stops, it was a crutch with a login.
+- If you cannot afford it this year and the work continues anyway, you were never the customer it was
+  designed for, and you are better off.
+
+**Same rule for every tool in this document:** a barbell, a ball, a phone, a notebook, a coach, a bag of
+tinned fish. Use the good ones. Do not be needy about any of them. A needy man is not training agency; he is
+shopping for a substitute for it.
+
+**On the Ready State question.** The mobility work is not optional and the subscription is. If Kelly
+Starrett's app is the thing that gets you through a hip that has not seen full range since 1988, buy it, use
+it, and stop calling it a compromise — see "Cheating, and the difference between a tool and a crutch." Then
+cancel it for a year and keep mobilising anyway, because the day a $15 subscription is the difference between
+mobility and none, the training has failed at the only thing it was for.
+
+---
+
+## The Art of War, applied lightly
+
+**Martial arts is not about fighting. It is about agency** — the habit of asking, before any contest, what the
+ground allows, what the other party will do, what you already own, and what would make the fight unnecessary.
+Sun Tzu's *Art of War* is a book about exactly that, and it maps onto a year of health work with almost no
+stretching:
+
+| Principle | What it means in this document |
+|---|---|
+| **Terrain decides** | Two lots, four seasons, a frozen ground and a hot one. You do not fight the terrain; you schedule around it. That is why the plan has a dig season and a leaf season and a July that stops at 103°F |
+| **Know the ground and know yourself** | The nine readings are self-knowledge; the feature store is ground. You cannot win a campaign against your own aorta if you do not know its numbers |
+| **All warfare is based on deception** | The enemy here is your own laziness, and it is stupid. Put the biscuits out of the house, the phone in the kitchen, the bag by the door, the appointment in the calendar. Deceive the part of you that plans to be disciplined later |
+| **The supreme excellence is winning without fighting** | The whole point of the rig, the rails and the parapet: prevent the injury, prevent the fall, prevent the ambulance. A man who wins a fight in a parking lot has already lost something |
+| **Economy of force** | Minimum effective dose. Three sets, not eleven. Two tens of breathing, not an hour of devotion. Never spend the force you will need tomorrow |
+| **The opportunity is provided by the enemy himself** | Your weaknesses are the openings: the bad shoulder, the sitting habit, the sweet tooth, the 11 p.m. phone. They are also the map. Train the weakest link because it is the exposed flank |
+| **Spies are the most important element** | Intelligence beats heroism. The log, the two-week sleep record, the soil test, the agents that read the year for you — these are spies. Pay them, read their reports, and do not trust a spy you have not tested |
+
+**Paradoxes to carry around, because they are cheaper than opinions:**
+
+- The only way to get stronger is to spend strength you will need tomorrow.
+- The training that looks like doing nothing — the deload, the long night, the easy pace — is where the
+  adaptation actually happens.
+- You cannot manage what you do not measure, and the man who measures everything stops living. Both halves
+  are true and the line between them is the whole skill.
+- The colder the house, the more comfortable the man; the warmer the room, the softer the body.
+- The man who needs no medicine is the man who spends the least on it. That is not a financial observation.
+- A tool you cannot live without is a crutch; a tool you never use is a museum. Own few, use them all, and be
+  prepared to lose every one of them and keep training.
+- Preparation is the price of admission, and nobody is standing at the door to collect it. The bill arrives
+  in the fall, in the form of whether you can still get off the floor.
+
+**The light-hearted part.** Sun Tzu never had to explain to a neighbour why the house is 44 degrees, or talk
+himself out of a nap at three in the afternoon, or argue with a cat about the stability ball. **Take the strategy
+seriously and the strategist lightly.** The general who cannot laugh at his own logistics is a general who
+loses to his own supply lines.
 
 ---
 
@@ -89,9 +258,9 @@ where it is.
 
 | # | Lever | Why it is here | How the body gives you the reading |
 |---|---|---|---|
-| 1 | **Sleep regularity, duration, and airway** | The strongest and cheapest. Irregular sleep and short sleep both track with cognitive decline and all-cause mortality, and regular sleep beats merely long sleep. A bad airway is the worst single thing you could be carrying and not know about | Bed time and wake time to the minute, hours slept, number of wakings, one word for the morning, and whether you are asleep in the chair at 15:00 |
+| 1 | **Sleep regularity, duration, and airway** | The strongest and cheapest. Irregular sleep and short sleep both track with cognitive decline and all-cause mortality, and regular sleep beats merely long sleep. A bad airway is the worst single thing you could be carrying and not know about | Bed time and wake time to the minute, hours slept, number of wakings, one word for the morning, and whether you are asleep at 15:00 |
 | 2 | **Aerobic fitness** | The best-supported physical predictor of dementia risk. Fitness is trainable at any age, and the brain gets what the heart delivers | The talk test on a fixed hill (words per breath at the top), breaths taken to recover to normal, and the pulse you count yourself on waking |
-| 3 | **Strength, and the muscle you keep** | Resistance training twice a week moves both muscle and, in trials, cognition in people with mild impairment. It is also what keeps you off the floor and out of the hospital | Chair stands in 30 seconds, repetitions at a fixed load before the form goes, the carry distance in trips, and how many hands it takes to get up off the floor |
+| 3 | **Strength, and the muscle you keep** | Resistance training twice a week moves both muscle and, in trials, cognition in people with mild impairment. It is also what keeps you off the floor and out of the hospital | Squats in 30 seconds, repetitions at a fixed load before the form goes, the carry distance in trips, and how many hands it takes to get up off the floor |
 | 4 | **Blood pressure** | Intensive control lowered the incidence of mild cognitive impairment in the SPRINT-MIND trial. This is the lever the no-instruments rule costs you the most, and the plan says so plainly in its own section below | Not measurable by feel. Substituted by the inputs you can control — salt, sleep, post-meal walking, isometrics, the breath — and by the warning signs you can notice |
 | 5 | **Glucose and waist** | Diabetes and prediabetes raise dementia risk; central fat is the visible marker of the mechanism. Beef and garden already put you ahead here | The belt notch, how the trousers sit, how the afternoon feels at 15:00, and how hard it is to stay awake after a carbohydrate-heavy meal |
 | 6 | **Hearing and vision** | Hearing loss in midlife is the largest single modifiable contributor in the current Lancet dementia commission. Vision uncorrected means falls | How many times a day you ask someone to repeat, the volume number you actually use, whether you hear the clock across the room, and whether you can follow one conversation in a noisy room |
@@ -150,31 +319,44 @@ structured, no measuring, no ledger — a Sabbath is a Sabbath or it isn't one.
 Not a staircase; a rotation. **Teach** (slow, no fatigue, much talking, leave able to name the thing),
 then **Repetition** (the same thing many times, volume without speed), then **Capacity** (the same
 thing under controlled fatigue), then **Flow** (light integration, nothing new, longer circle, the
-week to bring someone or to skip guiltlessly if the ground is calling).
+week to bring somebody who did the reading, or to skip it and say nothing).
 
 Every week is complete in itself. No week assumes the previous one happened. Falling off is expected
 and has a re-entry path: **do the current week, take the numbers, say nothing about the gap.**
 
 ---
 
-## The one decision you have to make in week one
+## The decision already made, and what it costs
 
-**The house is 42–47°F and the bedroom cannot be.** Cold-house asceticism is a discipline you have
-chosen and it has real costs you have accepted. Sleep is not one of the costs you can accept: the
-brain you are trying to protect is repaired in the first half of the night, and a sleeping room near
-45°F fights that in three ways — it fragments sleep as core temperature falls, it makes you get up,
-and it pushes you toward covers over the head, which is worse air. The fix is small and does not
-betray the discipline: **heat one room, or heat the bed, to 60–64°F for the sleep window only.**
-Close the door. Let the rest of the house be 42°F. The cold house stays a discipline; the bedroom
-becomes a workshop. This is decision one and it is worth more than everything else in the document
-combined.
+**MZB's house is cold on purpose, and the bedroom is not exempt.** Earlier versions of this document told you
+to heat one room for the sleep window. That was conventional wisdom wearing an ascetic coat: a man who
+spends his evenings at 62°F is acclimated to 62°F, and 45°F then feels like punishment, and the house starts
+to win. **The fix is the opposite.** Spend the hours outdoors, let the house sit at outdoor temperature,
+sleep cold, and let 45°F be comfortable because that is what January is.
+
+What that requires instead of heating:
+
+- **Hours outside, every day, in the weather.** That is the acclimation. A walk in the wind at 20°F does more
+  for cold tolerance than a month of resolve indoors.
+- **Layers, not furnaces.** Wool next to the skin, a hat indoors, warm feet, and a bed that is warm because
+  of a body and a quilt rather than a thermostat.
+- **Dry air is the enemy, and heat is what makes it.** Cold air holds little moisture; heating it lowers the
+  relative humidity further and the sinuses, skin and sleep all pay. Ventilate, humidify only by cooking and
+  washing, and keep the heat off.
+- **The exception is frostbite, hypothermia and guests.** Warm a room for a sick visitor, a newborn, a
+  repair, or a genuine red flag. Not for comfort on a Tuesday.
+
+**The test is simple.** On a January morning, 60°F should feel *too warm* to MZB. If it feels pleasant, he has
+been indoors too long.
 
 ---
 
 ## How to read a week's entry
 
-**Quip** opens the week with a jibe at your own expense, and **the point** underneath says what the
-drill actually buys — because a jest with no substance is just snark, and snark is not a training plan.
+**Quip** opens the week with a jibe at your own expense, and **the point** underneath says what the drill
+actually buys — because a jest with no substance is just snark, and snark is not a training plan.
+**Prep** lists what to look up before you arrive: the drills, the breath practice and the scriptural term,
+with a gloss. It is a search list, not a summary; the week assumes you did the looking.
 **Work** is what you actually do. **Breath** is named with counts, always 8–10 minutes, its own
 segment and not a warm-up. **Concept** is one idea in one sentence. **Verse** is one passage, cited;
 read it twice, out loud. **Teaching** is three to five sentences written out in full, to be read or
@@ -185,6 +367,12 @@ paraphrased — the sentences are the lesson, not the summary of it.
 ## Things that never change, all year
 
 1. Bed by 20:30–21:00, up at 04:00, seven days, including the weekend.
+1a. **No heat. 45°F in January is comfortable; 60°F is a warning.** Hours outdoors every day.
+1b. **No chairs, no recliners.** Floor, ball, or standing. Nothing sedentary past one Pomodoro unless it is
+    reading on the floor.
+1c. **Walking is transport.** Ten to fifteen miles most days; the truck is for weather, loads and exceptions.
+1d. **Eating window short, lifting twice a week.** Both are necessities, and a week without either is a week
+    of storage.
 2. Holy Hour first, before any measurement, any training, any screen.
 3. Nothing structured on Sunday, and no ledger.
 4. Thursday 75 minutes, whatever else is on fire.
@@ -203,10 +391,12 @@ paraphrased — the sentences are the lesson, not the summary of it.
 **We say:** "here are the numbers, here is what changed, here is what I did not do." "Come for eight
 weeks and tell me." "That is a hypothesis, not a finding."
 
-**We do not say:** evidence-based, proven, optimized, biohacked, longevity, anti-aging, superfood,
+**We do not say:** *ask your doctor* as a substitute for a decision, *everything in moderation*, *listen to
+your body* (a body that has been trained to sit and snack will ask for both), *medical-grade*, and we do not
+pretend you have a spouse who will notice. Also refused: evidence-based, proven, optimized, biohacked, longevity, anti-aging, superfood,
 inflammation (unless you can name the pathway), toxins, cortisol (unless you measured it), or any
-claim about IQ, test scores or "brain age". No doctor-blaming either. The medical system is not the
-plan; it is a tool used twice a year.
+claim about IQ, test scores or "brain age". No doctor-blaming either — and no doctor-dependence. The
+medical system is not the plan; it is a tool for catastrophe.
 
 ---
 
@@ -262,8 +452,8 @@ exciting block and the most important.
 
 **Work.** Thursday: take the nine readings and write them in ink, in this order. **One**, pulse counted
 at the wrist for thirty seconds on waking, three mornings, written as the number of beats. **Two**,
-breaths per minute at rest, counted, seated, after ten minutes of nothing. **Three**, chair stands in
-thirty seconds, one hand on the counter for safety only. **Four**, single-leg stand, eyes closed,
+breaths per minute at rest, counted, on the floor, after ten minutes of nothing. **Three**, squats in
+thirty seconds, down to a box you never sit on. **Four**, single-leg stand, eyes closed,
 barefoot, counted in seconds, best of three each side. **Five**, how many hands and knees it takes to
 get up off the floor, written as a word, not a number. **Six**, the usual walk timed on the stove clock,
 and the words-per-breath you can say at the top of the hill. **Seven**, breaths to recover to normal
@@ -271,12 +461,14 @@ after that hill. **Eight**, the belt notch and how the trousers sit, written as 
 night's hours, wakings, and one word for the morning. Days 2–7: four minutes of movement each half
 hour, and one prayer walk daily.
 
-**Breath.** Extended exhale, 4 in and 6 out, ten minutes, seated. Count breaths per minute and write
+**Breath.** Extended exhale, 4 in and 6 out, ten minutes, on the floor. Count breaths per minute and write
 the number down; that is number nine and it is free.
 
 **Concept.** A baseline is not a judgment, it is a coordinate.
 
 **Verse.** *"I will praise thee; for I am fearfully and wonderfully made."* Psalm 139:14.
+
+**Prep.** Look up before you come: radial pulse palpation · Romberg single-leg stance · 6-minute walk test · box squat to a stool. Scripture: *yare'* (to fear, to be awed), Ps 139:14 — the psalm is about being *formed*, not measured.
 
 **Teaching.** You cannot improve what you have not measured, and the measuring itself is the first
 thing that starts to work, because it ends the guessing. Take the numbers badly and coldly, on a
@@ -285,18 +477,23 @@ waking or timed the usual walk, and those two tell you more about the next decad
 will read to you.
 Write them in ink. You will want to argue with them in April, and the ink is the answer.
 
+*Aside: nine numbers is not a health programme. It is a survey of the ground you are about to fight on, conducted by a man who has been avoiding the map.*
+
 **Reminder.** Read ahead. Not next week — six or eight weeks. If this week is wrong, the repair belongs in the schedule long before anyone arrives at it.
 
 ### Week 2 · 2027-01-11 · The sleep question
 
-**Quip.** Three questions this week, two of them about whether you snore like a bandsaw. Answer honestly, because your wife has been too polite to tell you and your dog has been sleeping downstairs for a reason.
+**Quip.** Three questions this week, and nobody is going to answer them for you — there is no wife upstairs to report on your snoring and no dog to blame. You are the witness, the defendant and the stenographer.
 
-**The point.** If you snore, stop breathing, or fall asleep in the chair at three, the airway gets looked at before anything else in this plan. Nothing else in the year works on a brain that never oxygenated, and this is the one place the plan allows a waiting room.
+**The point.** You cannot hear your own apnoeas, so the signals have to be the ones a man alone can read: a dry mouth on waking, a headache in the first hour, sleep that does not refresh, and sleepiness before noon. Two or more, most days, for two weeks, and the airway is the whole project until it is settled — because nothing else in the year works on a brain that never oxygenated.
 
 **Work.** Start the 14-day log tonight: bed time, wake time, hours, one word. Answer three questions
-honestly: do you snore; has anyone heard you stop breathing; are you sleepy in the chair at 15:00.
-Two of three yes means the airway is looked at before anything else in this document, and that is the
-one place where the year allows a waiting room. Main work: the nine readings again, so you have two reading for the noise.
+honestly, and only with signals a man alone can observe: is your mouth dry on waking; is the first hour
+of the day thick-headed; are you sleepy before noon; does the log show more than two wakings a night. Two
+or more, most days, for two weeks, and the airway gets handled before anything else — by protocol first,
+by a clinic only if a red flag appears. You do not own a chair to fall asleep in, and there is nobody in
+the house to hear you stop breathing, so the log is the witness. Main work: the nine readings again, so
+you have two readings for the noise.
 
 **Breath.** Box breathing 4-4-4-4, ten minutes, evening, in the dark.
 
@@ -304,6 +501,8 @@ one place where the year allows a waiting room. Main work: the nine readings aga
 
 **Verse.** *"It is vain for you to rise up early, to sit up late, to eat the bread of sorrows: for so
 he giveth his beloved sleep."* Psalm 127:2.
+
+**Prep.** Look up before you come: STOP-BANG screen · Epworth Sleepiness Scale · nasal patency · positional therapy. Scripture: *yedid* (beloved), Ps 127:2 — sleep as a gift, not a reward.
 
 **Teaching.** The 04:00 rising is not the problem, as long as the 20:30 bed time is real and the same
 on Sunday as on Wednesday. What wrecks sleep is the drift: one late night a week and the rhythm never
@@ -315,22 +514,25 @@ from the front of this document gets made this week, not next month.
 
 ### Week 3 · 2027-01-18 · The room, the light, the airway
 
-**Quip.** This week you make one room of your house almost comfortable, which for you is a moral crisis of the first order. The bedroom goes to sixty-two degrees and the rest of the house stays a root cellar. The rest of the house can freeze its hiney off.
+**Quip.** This week you make the house colder and call it an upgrade. No thermostat, no space heater, no electric blanket — layers, a hat, a quilt, and hours outside so that forty-five degrees stops being an ordeal. The rest of the house can freeze its hiney off.
 
-**The point.** Sleep is where the brain is repaired, and a room near forty-five degrees fights it. Heat one room for the sleep window, get light in your eyes within an hour of rising, and put the phone in another room. The cold house stays a discipline; the bedroom becomes a workshop.
+**The point.** Cold is the acclimation, not the obstacle. The sleep room stays cold, the quilt does the work, and the light in your eyes within an hour of rising sets the clock that makes a cold night sleepable. Dry heated air is what actually wrecks sleep: it dries the airway you are trying to protect.
 
-**Work.** Heat the sleep room to 60–64°F for the sleep window only; door closed. In the morning, ten
-minutes outside within an hour of rising, face to the sky, no sunglasses — in January that means
-walking, because standing still is not survivable. After 19:00, screens off or dimmed to the lowest
-setting; the phone charges in the kitchen. Report the room temperature and the sleep hours both.
+**Work.** No heat. Layers on the bed, a hat on the head, the window cracked if the room goes stale. In the
+morning, thirty minutes outside within an hour of rising, face to the sky, no sunglasses — in January that
+means walking, because standing still is not survivable, and the walk is the acclimation. After 19:00,
+screens off or dimmed; the phone charges in the kitchen. Report the room temperature, the outside
+temperature and the sleep hours.
 
 **Breath.** Physiological sigh: two nose inhales, long mouth exhale, five rounds, then ten minutes of
-4-6. Do it at lights-out rather than in the chair.
+4-6. Do it at lights-out, on the floor, not in a chair you do not own.
 
 **Concept.** Light and temperature set the clock; the clock sets the night.
 
 **Verse.** *"I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in
 safety."* Psalm 4:8.
+
+**Prep.** Look up before you come: cold acclimation and brown adipose tissue · circadian phase response curve · bedroom microclimate · lux at the eye. Scripture: *shakab* (to lie down), Ps 4:8.
 
 **Teaching.** The clock in your head is set by two things only: when light hits the eyes and when the
 body cools. Morning light in the first hour is the anchor, and it costs nothing but cold ears. Evening
@@ -338,13 +540,15 @@ light after 19:00 delays the whole cascade, and a screen at 21:00 is you arguing
 cold house stays cold; the bedroom is the one exception, and it is an exception made for the brain and
 not for comfort.
 
+*Aside: yes, the neighbours think you are unwell. Let them. Warm is not the same as well, and thick socks are cheaper than a boiler.*
+
 **Reminder.** Look eight weeks down the road. If something needs changing there, change it now, while the change costs nothing but ink.
 
 ### Week 4 · 2027-01-25 · Flow: what the numbers said
 
 **Quip.** Every man has one reading he explains instead of changing, and this week you find yours on paper and say it out loud. It is almost always a number he has been calling weather.
 
-**The point.** The waist is not "winter weight" and the walk is not "the boots." Naming the number you are dodging converts a story into a target. Then bring a friend, or skip the week without guilt, because the plan is built to survive a miss.
+**The point.** The waist is not "winter weight" and the walk is not "the boots." Naming the number you are dodging converts a story into a target. Bring somebody who did the reading, or skip the week and say nothing about it — the plan survives a miss; it does not survive an excuse.
 
 **Work.** Light week, nothing new. Repeat the nine readings plus breaths per minute. Then write one
 page: the three numbers that surprised you, the one you are tempted to explain away, and the one lever
@@ -356,9 +560,11 @@ you will work first. That page decides Block 2's emphasis.
 
 **Verse.** *"Teach us to number our days, that we may apply our hearts unto wisdom."* Psalm 90:12.
 
+**Prep.** Look up before you come: test–retest reliability · coefficient of variation · measurement error · regression to the mean. Scripture: *manah* (to number, to appoint), Ps 90:12.
+
 **Teaching.** Every man has one reading he explains rather than changes: the belt notch is "winter",
 the walk is "the boots", the breathlessness is "the hill". Find yours on paper and name it out loud. Then
-bring a friend or skip the week without a word of guilt, because the plan is built to survive a miss
+bring somebody who did the reading, or skip the week and say nothing about it — the plan is built to survive a miss
 and not to earn a rest. Next block is sleep, and sleep is the only lever where one change of habit
 pays out inside a fortnight.
 
@@ -371,8 +577,8 @@ pays out inside a fortnight.
 *Why this block, why now:* last month produced a sleep log, and February is the cheapest month of the
 year to fix a night, because there is nowhere to be and no garden to tempt you out of bed at 20:30.
 
-*What a newcomer should expect:* a man going to bed at the same minute every night, in a warm room,
-with his phone in another room, keeping a one-line record. Boring, and the highest-leverage block of
+*What a newcomer should expect:* a man going to bed at the same minute every night, in a cold room,
+with the phone in another room, keeping a one-line record. Boring, and the highest-leverage block of
 the year.
 
 ### Week 5 · 2027-02-01 · The anchor
@@ -381,8 +587,8 @@ the year.
 
 **The point.** Sleep regularity beats sleep length. A fixed wake and a fixed bed, seven days, no negotiation, gives the night a door to come in by. Everything else in the year is built on that pair of minutes being non-negotiable.
 
-**Work.** Teach week. Fixed wake 04:00, fixed bed 20:30, seven days. No naps longer than 20 minutes and
-none after 14:00. Log every night. Lift Tuesday and Friday for 25 minutes: squat or deadlift variant,
+**Work.** Teach week. Fixed wake 04:00, fixed bed 20:30, seven days. No naps longer than 20 minutes, none after 14:00, and never
+in a chair — there is not one in the house. Log every night. Lift Tuesday and Friday for 25 minutes: squat or deadlift variant,
 a press, a row, a carry — three sets each, RPE 6, form breaks the set.
 
 **Breath.** Step-locked breathing on the walk: four steps in, six out, twenty minutes.
@@ -391,10 +597,14 @@ a press, a row, a carry — three sets each, RPE 6, form breaks the set.
 
 **Verse.** *"The sleep of a labouring man is sweet."* Ecclesiastes 5:12.
 
+**Prep.** Look up before you come: sleep regularity index · zeitgeber · adenosine sleep pressure · caffeine half-life. Scripture: *matok* (sweet), Eccl 5:12.
+
 **Teaching.** For two weeks the only change is the anchor: same wake, same bed, no negotiation. Most
 sleep advice fails because it tries to fix six things at once and then cannot tell which one worked.
 A man who works with his hands and his mind sleeps like a labourer, provided he gives the night a
 fixed door to come in by. Log the hours even when they are bad, especially when they are bad.
+
+*Aside: the anchor is two minutes and a clock. If you can fail at two minutes, the rest of this document was always going to be a novel.*
 
 **Reminder.** Sit down this week and read the block after next. Anything you would not want to walk into, fix now — not in the doorway.
 
@@ -406,7 +616,7 @@ fixed door to come in by. Log the hours even when they are bad, especially when 
 
 **Work.** Repetition week. Same anchor. If any of the three questions was positive, run the honest
 two-week test that needs no gadget: log the hour you wake, whether the mouth is dry, whether the head
-is thick for the first hour, and whether you are asleep in the chair at 15:00. Two weeks of that is a
+is thick for the first hour, and whether you are asleep at 15:00. Two weeks of that is a
 better case file than a night of numbers, and it is the file a sleep clinic would want. Then the nose:
 nasal breathing all day, and the position fix — on the side, chin slightly tucked, nothing over the
 head — if you wake with a dry mouth.
@@ -416,6 +626,8 @@ head — if you wake with a dry mouth.
 **Concept.** A body that cannot breathe at night cannot repair.
 
 **Verse.** *"Let every thing that hath breath praise the LORD."* Psalm 150:6.
+
+**Prep.** Look up before you come: apnoea–hypopnoea index · mandibular advancement device · myofunctional therapy · positional OSA. Scripture: *neshamah* (breath, the living breath), Ps 150:6.
 
 **Teaching.** Snoring is a sound; apnea is a stoppage, and the stoppage is the one that costs memory.
 Two weeks of your own notes answer more about your cognitive future than a $400 supplement stack.
@@ -443,6 +655,8 @@ next week. Write both.
 
 **Verse.** *"Sufficient unto the day is the evil thereof."* Matthew 6:34.
 
+**Prep.** Look up before you come: total versus partial sleep restriction · psychomotor vigilance task · RPE drift. Scripture: *arketon* (sufficient), Matt 6:34.
+
 **Teaching.** A man who has never measured the cost of a short night will keep paying it, because the
 cost arrives a day late and looks like the weather. Once you have the number, the late night has to
 argue with data. The ceiling is a full sentence out loud; anything above that on six hours is
@@ -466,9 +680,11 @@ phone location, bed and wake, the nap rule. Put it where you will see it. Take t
 
 **Verse.** *"Thou shalt lie down, and thy sleep shall be sweet."* Proverbs 3:24.
 
+**Prep.** Look up before you come: sleep restriction therapy (CBT-I) · core temperature drop at sleep onset · implementation intentions. Scripture: *areb* (pleasant, sweet), Prov 3:24.
+
 **Teaching.** Decisions that are hard at 21:30 are easy at 10:00, so make them at 10:00 and write them
 down. A written protocol is not rigidity; it is the removal of a nightly negotiation with a tired man
-who always loses. Bring a friend this week, or take the week off — the protocol holds either way.
+who always loses. Bring somebody who did the reading this week, or take it off — the protocol holds either way.
 
 **Reminder.** Look far down the calendar, then come back and adjust. Revisions are cheap in March and impossible in July.
 
@@ -499,10 +715,14 @@ down. That is the whole intensity prescription.
 
 **Verse.** *"They that wait upon the LORD shall renew their strength."* Isaiah 40:31.
 
+**Prep.** Look up before you come: MAF method (180 minus age) · LT1 and zone 2 · talk test · nasal breathing (Buteyko lineage). Scripture: *qavah* (to wait, lit. to be bound together), Isa 40:31.
+
 **Teaching.** Most men your age train every walk as a test, and the result is a man who is tired and
 not fitter. The base is built below the point where it feels like training, which for you means a
 sentence out loud and a nose that stays shut. The brain gets its benefit from volume and perfusion, not
 from suffering, and the suffering version is the one that ends in a knee and a fortnight off.
+
+*Aside: the pace is meant to embarrass you. If you are not slightly ashamed of how slow this is, you are still racing somebody in your head.*
 
 **Reminder.** Read the whole year once, this week, badly. Then read the next two months properly, and amend them while there is still room.
 
@@ -523,6 +743,8 @@ the end.
 **Verse.** *"In returning and rest shall ye be saved; in quietness and in confidence shall be your
 strength."* Isaiah 30:15.
 
+**Prep.** Look up before you come: hill repeats · vertical gain · heart-rate recovery at 60 s · step test. Scripture: *shaqat* (to be quiet) and *bittachon* (confidence), Isa 30:15.
+
 **Teaching.** Thirty seconds of honest uphill is enough to raise the ceiling, and it is short enough
 that the joints do not get a vote. The recovery heart rate is the number to watch all year: if it comes
 down faster in April than in March, the engine grew. Nothing past what recovers by the morning, and
@@ -540,12 +762,14 @@ that includes an easy walk the day after hills.
 shortcut. Pace stays conversational. This is the week you learn whether the base is real.
 
 **Breath.** Step-locked 4-6 for the first half hour, then natural nasal. At the end, ten minutes of
-4-6 seated and a full breath count.
+4-6 on the floor and a full breath count.
 
 **Concept.** Distance is a decision about the route, not about the will.
 
 **Verse.** *"Let us lay aside every weight, and the sin which doth so easily beset us, and let us run
 with patience the race that is set before us."* Hebrews 12:1.
+
+**Prep.** Look up before you come: long slow distance · glycogen depletion · fat oxidation · bonking. Scripture: *onkos* (weight) and *hupomone* (patient endurance), Heb 12:1.
 
 **Teaching.** The long walk is the cheapest test of metabolic honesty available, because there is no
 way to fake the last twenty minutes. Choose the route in advance and tell someone where you are going.
@@ -567,6 +791,8 @@ find.
 **Concept.** Rest is part of the block, not the absence of it.
 
 **Verse.** *"Be still, and know that I am God."* Psalm 46:10.
+
+**Prep.** Look up before you come: supercompensation · taper · deload week · autonomic recovery. Scripture: *harpu* (cease, let go), Ps 46:10.
 
 **Teaching.** The adaptation happens in the light week, which is why the light week is written into the
 plan and not left to chance. Take the numbers on the same day of the week, at the same time, or they
@@ -603,10 +829,14 @@ nothing near failure. Learn the positions empty-bar first.
 **Verse.** *"I have fought a good fight, I have finished my course, I have kept the faith."* 2
 Timothy 4:7.
 
+**Prep.** Look up before you come: hip hinge · goblet squat · push-up progression · row · farmer's carry · RIR. Scripture: *agonizomai* (to strive, to contend), 2 Tim 4:7.
+
 **Teaching.** A dig is a hinge with a twist, so the hinge is the movement that pays for itself on these
 lots. Strength in old age is not vanity, it is the difference between a man who picks up his own
 grandchild and a man who watches. Learn the positions now at a weight that insults you, because the
 first heavy day is not the place to discover that your back does not like a cue.
+
+*Aside: five movements, and you will still look for the sixth because five feels like an insult to your equipment collection.*
 
 **Reminder.** Anticipate two blocks. The schedule you defend in the moment is the schedule you wrote long before.
 
@@ -625,6 +855,8 @@ instead of adding a session.
 **Concept.** The carry is the most honest strength test there is.
 
 **Verse.** *"Bear ye one another's burdens, and so fulfil the law of Christ."* Galatians 6:2.
+
+**Prep.** Look up before you come: suitcase and front-rack carries · grip endurance · trunk anti-rotation. Scripture: *baros* (weight, burden), Gal 6:2.
 
 **Teaching.** Grip and trunk fail together, and they are the two things that decide whether an older
 man stays independent. The carry also cannot be faked: the object either comes off the ground or it
@@ -648,6 +880,8 @@ moment the material stops looking like soil. Log it as a movement block.
 **Concept.** The work you already do is the training, if you count it and breathe through it.
 
 **Verse.** *"Whatsoever thy hand findeth to do, do it with thy might."* Ecclesiastes 9:10.
+
+**Prep.** Look up before you come: spade mechanics · spinal bracing · exhale on exertion · avoiding the Valsalva. Scripture: *koach* (strength, capacity), Eccl 9:10.
 
 **Teaching.** Digging is the only conditioning in this plan that also builds the soil project, which
 makes it the highest-value movement of the year per minute. It is also the one that injures a man who
@@ -673,9 +907,11 @@ accessory work.
 
 **Verse.** *"Iron sharpeneth iron; so a man sharpeneth the countenance of his friend."* Proverbs 27:17.
 
+**Prep.** Look up before you come: accessory work · weakest-link principle · unilateral training. Scripture: *chadad* (to sharpen), Prov 27:17.
+
 **Teaching.** The accessory work for the rest of the year is decided by which movement is weakest, not
 by which is most fun. A man tends to train what he is already good at and call it a program. Write the
-weak one on the Thursday sheet where you cannot avoid seeing it. Bring someone, or rest guiltlessly.
+weak one on the Thursday sheet where you cannot avoid seeing it. Bring somebody who did the reading, or take the week off.
 
 **Reminder.** Plan weeks ahead and hold it loosely. The only changes worth making are the ones made early.
 
@@ -707,11 +943,15 @@ of 4-6 afterwards.
 
 **Verse.** *"A merry heart doeth good like a medicine."* Proverbs 17:22.
 
+**Prep.** Look up before you come: isometric wall sit · isometric handgrip protocols · masked hypertension. Scripture: *gehah* (healing, medicine of the heart), Prov 17:22.
+
 **Teaching.** This is the block where the no-instruments rule costs you most, and pretending otherwise
 would be dishonest: pressure has no sensation until it is dangerous. What you can do is train the four
 inputs that move it — sleep, salt, the post-meal walk and the long exhale — and learn the five warning
 signs from the front of this document so the one-measurement trigger has something to fire on. Do not
 invent a felt sense of pressure; invent the habit and watch the signs.
+
+*Aside: the honest gap is that you cannot feel blood pressure. You also cannot feel your retirement account, and you check that every week.*
 
 **Reminder.** Read down the calendar to the far end, then back to the next thing. Far enough ahead that a decision is still cheap.
 
@@ -730,6 +970,8 @@ different in the food, and whether the head felt clear.
 **Concept.** Pressure follows salt, potassium, sleep and tension, in that order.
 
 **Verse.** *"Hast thou found honey? eat so much as is sufficient for thee."* Proverbs 25:16.
+
+**Prep.** Look up before you come: sodium–potassium ratio · DASH eating pattern · salt sensitivity. Scripture: Prov 25:16 on honey — the verse is about *portion*, not deprivation.
 
 **Teaching.** You are already ahead because you cook, you do not eat out, and your diet is not built
 from packets. The change that matters is the one you can see: less salt in, more potassium in, and the
@@ -755,6 +997,8 @@ Isometrics three days. Log the walk as a yes, and the head at 15:00 in one word.
 **Verse.** *"Whether therefore ye eat, or drink, or whatsoever ye do, do all to the glory of God."* 1
 Corinthians 10:31.
 
+**Prep.** Look up before you come: postprandial glucose excursion · glucose disposal · soleus push-up · walking after meals. Scripture: *doxa* (glory, weight), 1 Cor 10:31.
+
 **Teaching.** The post-meal walk does three jobs at once: it blunts the glucose rise, it lowers
 pressure, and it converts the sitting of the evening into movement. It costs ten minutes and no
 equipment, which under the no-instruments rule makes it the highest-value intervention of the block.
@@ -778,6 +1022,8 @@ attendance at your own habits.
 **Concept.** When you cannot measure the outcome, you measure the compliance.
 
 **Verse.** *"Let not your heart be troubled, neither let it be afraid."* John 14:27.
+
+**Prep.** Look up before you come: home blood-pressure protocol · white-coat and masked hypertension · weekly averaging. Scripture: *eirene* (peace, shalom), John 14:27.
 
 **Teaching.** With no cuff the only honest reading of this block is whether the inputs were done — and
 that is a real reading, because pressure responds to them and nothing else you own can move it. Write
@@ -812,19 +1058,24 @@ same walks, same isometrics. Note in the ledger the one meal a day where the rul
 
 **Verse.** *"Every man that striveth for the mastery is temperate in all things."* 1 Corinthians 9:25.
 
+**Prep.** Look up before you come: meal sequencing and preloading · gastric emptying · glycaemic index versus load · fibre. Scripture: *enkrateuomai* (to exercise self-control), 1 Cor 9:25.
+
 **Teaching.** The same food in a different order produces a different glucose curve, which is the
 cheapest metabolic trick available and needs no purchase. You are not counting anything; you are
 deciding what the fork touches first. Do not evangelize this at the Saturday group.
+
+*Aside: you are being asked to eat vegetables before bread. This is not a personality. It is a sequence, and sequences are all this year is made of.*
 
 **Reminder.** Plan three blocks out, at least. Anything closer than that is not planning, it is reacting with a calendar.
 
 ### Week 22 · 2027-05-31 · The window
 
-**Quip.** This week your eating window slams shut at four in the afternoon, which is either a spiritual discipline or the longest afternoon of your natural life. Report back at seven with a straight face. Your trousers will notice the change before your wife does, and your wife will notice before the doctor, which is the order of authority in this house.
+**Quip.** This week your eating window slams shut at four in the afternoon, which is either a spiritual discipline or the longest afternoon of your natural life. Report back at seven with a straight face. Your trousers will notice the change before anyone else does, and nobody in an office will notice at all, which is the order of authority in this house.
 
 **The point.** Time-restricted eating works mostly by making the evening stop, and the evening is where the excess lives. Keep protein high enough that the window does not cost muscle, because muscle is the one thing an old man cannot trade for leanness.
 
-**Work.** Repetition week. Keep the eating window to ten hours — for you, 06:00 to 16:00 — which is
+**Work.** Repetition week. The window is not new this week — the assumptions section already requires it —
+so this is the week you make it boring. Keep the eating window to ten hours — for you, 06:00 to 16:00 — which is
 mostly what the Rule already does. Two meals and a small third. Record hunger at 10:00 and 19:00 on a
 1–5 scale. If the score is 4 or 5 most days, the window is too tight and widens by an hour.
 
@@ -834,6 +1085,8 @@ mostly what the Rule already does. Two meals and a small third. Record hunger at
 
 **Verse.** *"Is not this the fast that I have chosen? to loose the bands of wickedness, to undo the
 heavy burdens."* Isaiah 58:6.
+
+**Prep.** Look up before you come: time-restricted eating (16:8) · protein sparing · autophagy (and what it does not do). Scripture: *mowtah* (yoke-bands), Isa 58:6.
 
 **Teaching.** Time-restricted eating works mostly by making the evening stop, which is where the
 excess lives, and it fits a man whose day already ends at 20:30. It is not magic and it is not
@@ -859,6 +1112,8 @@ no grazing. Then the ten-minute walk after eating, and the score of how you felt
 **Verse.** *"Man shall not live by bread alone, but by every word that proceedeth out of the mouth of
 God."* Matthew 4:4.
 
+**Prep.** Look up before you come: heat strain · work–rest cycles · sodium and hydration. Scripture: *rhema* (a spoken word), Matt 4:4.
+
 **Teaching.** A working day outdoors burns more and hides hunger worse, so the meal at midday has to
 carry the afternoon or the afternoon is paid for out of the evening. The 15:00 score is the data.
 Salt and water on a hot day are not a failure of the plan; they are the plan.
@@ -881,6 +1136,8 @@ glucose lever is read through the afternoon and the trousers, not through a numb
 
 **Verse.** *"Whether therefore ye eat, or drink, or whatsoever ye do, do all to the glory of God."* 1
 Corinthians 10:31.
+
+**Prep.** Look up before you come: HbA1c versus fasting glucose · HOMA-IR · postprandial testing. Scripture: *doxa*, 1 Cor 10:31 — the same verse as week 19, deliberately.
 
 **Teaching.** Most eating rules die in the third week because they were written for a different life
 than the one being lived. The ones that survive are the ones you can do while tired, which is why order
@@ -916,10 +1173,14 @@ checkmark, not a gram count.
 **Verse.** *"Who satisfieth thy mouth with good things; so that thy youth is renewed like the eagle's."*
 Psalm 103:5.
 
+**Prep.** Look up before you come: protein per meal · leucine threshold · anabolic resistance · palm sizing. Scripture: *chadash* (to renew), Ps 103:5.
+
 **Teaching.** Protein needs rise with age while appetite falls, which is the trap: a man eats less of
 the thing he needs more of. If the target is hard to hit in two meals, that is the argument for the
 third meal and not for a shake. Track it as a yes or no, because the moment it becomes arithmetic, it
 becomes an app, and then it becomes abandoned.
+
+*Aside: handfuls. The moment you buy a scale you will start negotiating with the scale, and the scale has no mercy and no sense of humour.*
 
 **Reminder.** Read the next six weeks and name the one you are dreading. Revise that one while it is still a sentence.
 
@@ -939,11 +1200,15 @@ daily, any time, no loading. Record nothing except that you took them.
 
 **Verse.** *"Behold, I have given you every herb bearing seed ... and every tree."* Genesis 1:29.
 
+**Prep.** Look up before you come: EPA and DHA · 25(OH)D · creatine monohydrate 5 g · tinned fish. Scripture: *eseb* (herb, green growth), Gen 1:29.
+
 **Teaching.** These three are on the list because they are cheap, safe and have the best support per
 dollar of anything you could add: DHA for the brain's own fat, D3 for a man who sees little sun at
 47°F, creatine for muscle and for the modest cognitive effect seen in older adults. They are food-grade
 inputs, not a protocol, and they do not get to grow into a shelf of bottles. If one of them is dropped
 in September, the year does not care.
+
+*Aside: three purchases, and one of them smells like a fishing dock. If your supplement shelf grows past a shoebox, something else in this plan is being avoided.*
 
 **Reminder.** Plan far, revise early. A schedule adjusted in week four is a gift to the man in week nine.
 
@@ -962,6 +1227,8 @@ the hours, and how the head felt at 15:00.
 **Concept.** Heat is a load, and the plan has an advance call for it.
 
 **Verse.** *"He giveth snow like wool: he scattereth the hoarfrost like ashes."* Psalm 147:16.
+
+**Prep.** Look up before you come: heat index and WBGT · acclimatisation · hyponatraemia. Scripture: *sheleg* (snow), Ps 147:16 — read it in July.
 
 **Teaching.** The rules you make in advance are the ones that hold, which is why the 103°F call was
 written before the summer and not during it. Heat dehydrates the head first and the mouth second, so
@@ -984,6 +1251,8 @@ still being taken, which one is invisible, and which one goes into the 2028 budg
 **Concept.** A supplement that is not taken is a subscription, not a benefit.
 
 **Verse.** *"But godliness with contentment is great gain."* 1 Timothy 6:6.
+
+**Prep.** Look up before you come: number needed to treat · effect size · evidence tiers for supplements. Scripture: *autarkeia* (contentment, self-sufficiency), 1 Tim 6:6.
 
 **Teaching.** Half of all supplements bought are never finished, which means the honest unit of
 judgment is the empty bottle, not the argument for the molecule. Three of these are cheap enough that
@@ -1018,11 +1287,13 @@ for the eyes: read at the distance you actually read, in the light you actually 
 whether you hold the page further away than a year ago. Take any free screening that comes along — a
 health fair, a clinic day — and treat it as a gift and not a plan.
 
-**Breath.** Extended exhale 4-6, ten minutes, seated, in silence with eyes closed — attention practice.
+**Breath.** Extended exhale 4-6, ten minutes, on the floor, in silence with eyes closed — attention practice.
 
 **Concept.** Hearing loss is a cognitive load, not an ear problem.
 
 **Verse.** *"The hearing ear, and the seeing eye, the LORD hath made even both of them."* Proverbs 20:12.
+
+**Prep.** Look up before you come: audiogram · presbycusis · speech-in-noise (QuickSIN) · tinnitus. Scripture: the *hearing ear* of Prov 20:12 — read the verse's parallelism, not just the ear.
 
 **Teaching.** A man who cannot hear spends attention on decoding and has none left for remembering,
 and then he withdraws from conversation, and the withdrawal is the part that costs cognition. If the
@@ -1049,10 +1320,14 @@ one system.
 **Verse.** *"The steps of a good man are ordered by the LORD: and he delighteth in his way."* Psalm
 37:23.
 
+**Prep.** Look up before you come: sit-to-stand five times · sharpened Romberg · Y-balance reach · floor-rise test. Scripture: *mits'ad* (steps, goings), Ps 37:23.
+
 **Teaching.** The floor test is the most useful thing an older man can practise and the least
 glamorous. Rising without hands requires hip, core and confidence at once, and the man who can do it
 five times has bought himself years of independence. Practise it where a fall is harmless, which is
 the mats and not the kitchen.
+
+*Aside: the floor is undefeated. Every man you know who fell and never got up thought he had time to practise.*
 
 **Reminder.** Plan in blocks, revise in blocks, and read a block beyond the one you are in. Never arrive at a week unannounced.
 
@@ -1073,6 +1348,8 @@ floss and the rinse are most of the benefit.
 **Concept.** The mouth is a vascular organ with a bacterial tenant.
 
 **Verse.** *"Out of the abundance of the heart the mouth speaketh."* Matthew 12:34.
+
+**Prep.** Look up before you come: periodontal disease · gingivitis · oral microbiome · flossing mechanics. Scripture: *perisseuma* (abundance of the heart), Matt 12:34.
 
 **Teaching.** Periodontal disease tracks with cognitive decline and with cardiovascular disease, and
 the association is strong enough to make a cleaning worth considering once and not strong enough to make it a miracle. Floss is free. The 15:00 sigh is included because the afternoon trough is where the day's
@@ -1097,6 +1374,8 @@ minutes.
 
 **Verse.** *"Mine eyes are ever toward the LORD."* Psalm 25:15.
 
+**Prep.** Look up before you come: screening versus diagnosis · sensitivity and specificity · test thresholds. Scripture: Ps 25:15 — the eyes of the LORD on the man who fears him; the net is not the point.
+
 **Teaching.** A reading you have been avoiding is information about you and not about the sense — note
 which one it is before you note its value. Four of these five senses of yourself cost nothing and will
 still be available in September, when the harvest is on and the money and the patience are gone. Bring
@@ -1120,7 +1399,7 @@ every problem.
 
 **The point.** The exhale is the only part of the breath you control that lowers arousal. Two sessions at the same time, because a practice that needs a mood is not a practice.
 
-**Work.** Teach week. Two ten-minute sessions daily: 4 in, 6 out, seated, spine tall, no strain. Plus
+**Work.** Teach week. Two ten-minute sessions daily: 4 in, 6 out, on the floor, spine tall, no strain. Plus
 the four-minute drill between blocks as always. Log breaths per minute at the end of each.
 
 **Breath.** Extended exhale, as above, and note whether the shoulders moved; if they did, the breath
@@ -1131,9 +1410,13 @@ was in the chest and not the belly.
 **Verse.** *"Be careful for nothing; but in every thing by prayer and supplication with thanksgiving
 let your requests be made known unto God."* Philippians 4:6.
 
+**Prep.** Look up before you come: extended exhale · resonance frequency (~5.5 breaths/min) · heart-rate variability · CO₂ tolerance (BOLT score). Scripture: *merimnao* (to be anxious, to be pulled apart), Phil 4:6.
+
 **Teaching.** Anxiety is a breathing pattern before it is a thought, which is why the drill works when
-the reasoning does not. Two sessions, same time, same chair, because a practice that needs a mood is
+the reasoning does not. Two sessions, same time, same spot on the floor, because a practice that needs a mood is
 not a practice. The number to watch is breaths per minute falling with the same counts.
+
+*Aside: two tens of breathing a day, and it will still feel like cheating because nothing hurt and nobody watched.*
 
 **Reminder.** Read a quarter ahead and ask what breaks. Fix it now, while it is a paragraph rather than a Tuesday.
 
@@ -1152,6 +1435,8 @@ happens in the first thirty seconds.
 **Concept.** Pressure is an assignment; the breath is how you carry it.
 
 **Verse.** *"A soft answer turneth away wrath: but grievous words stir up anger."* Proverbs 15:1.
+
+**Prep.** Look up before you come: box breathing · state versus trait anxiety · graded exposure. Scripture: *rak* (soft, tender), Prov 15:1.
 
 **Teaching.** Eustress and distress differ mainly in whether you have a plan and a breath. This is the
 week to test the practice in the only place it matters, which is not the cushion but the counter at the
@@ -1175,6 +1460,8 @@ sun after 16:00, no more, hydrated. Log both.
 
 **Verse.** *"He appointeth the moon for seasons: the sun knoweth his going down."* Psalm 104:19.
 
+**Prep.** Look up before you come: cold-water immersion · shivering thermogenesis · sauna protocols. Scripture: *moed* (appointed season), Ps 104:19.
+
 **Teaching.** Cold water raises alertness and mood for an hour and does not repair anything, so it is
 worth two minutes and not twenty. The house at 42°F is already a daily cold exposure and needs no
 elaboration. What matters for the brain is the sleep room, and the one rule from January still stands.
@@ -1196,6 +1483,8 @@ now, the voice in the hard conversation, and the one stress habit to keep.
 **Concept.** Skill is what you can do when you are not trying.
 
 **Verse.** *"In quietness and in confidence shall be your strength."* Isaiah 30:15.
+
+**Prep.** Look up before you come: breaths per minute · vagal brake · interoception. Scripture: *shaqat* and *bittachon* again, Isa 30:15 — the year returns to this verse on purpose.
 
 **Teaching.** The measure of a breath practice is not the practice, it is the Tuesday afternoon. Write
 what actually changed and delete the rest, because a man can collect techniques the way he collects
@@ -1230,6 +1519,8 @@ and as carrying.
 
 **Verse.** *"He that is faithful in that which is least is faithful also in much."* Luke 16:10.
 
+**Prep.** Look up before you come: minimum effective dose · habit floor · implementation intentions. Scripture: *pistos* (faithful in little), Luke 16:10.
+
 **Teaching.** Most good years die in the season when the work is real, because the plan was written for
 a man with time. The maintenance floor is deliberately small enough to do on the worst day of the leaf
 window: five minutes of breathing, a walk, a floor rise. If all three happen, the block succeeded.
@@ -1251,9 +1542,13 @@ counted in trips. Write the number of trips in the ledger as if it were a set.
 
 **Verse.** *"The husbandman that laboureth must be first partaker of the fruits."* 2 Timothy 2:6.
 
+**Prep.** Look up before you come: loaded carries · spinal loading · RPE spoken aloud. Scripture: *kopiao* (to labour to exhaustion), 2 Tim 2:6.
+
 **Teaching.** Carrying forty bags of leaves is a stronger stimulus than any session in the gym and it
 arrives free, provided the spine is long and the breath is not held. Count it, or the year's ledger will
 say you did nothing in the best month. Boots, gloves, and no lifting past a full sentence.
+
+*Aside: forty bags of leaves is a training session that happens to have a yard attached. Also, your neighbours now think you are strange, which is a kind of privacy.*
 
 **Reminder.** Skim the whole schedule monthly and revise it quarterly. The weekly reader is always late; the monthly reader is on time.
 
@@ -1271,6 +1566,8 @@ Leave the last row of the season for the morning.
 **Concept.** The work will take the morning; the night will not come back.
 
 **Verse.** *"It is vain for you to rise up early, to sit up late."* Psalm 127:2.
+
+**Prep.** Look up before you come: sleep debt · recovery · the cost of a delayed bedtime. Scripture: *yedid* again, Ps 127:2 — the same promise, tested in harvest.
 
 **Teaching.** The temptation in harvest is to steal from the night, and the night is where the memory of
 the harvest gets written down. A man who finishes the row and loses the sleep has traded soil data for
@@ -1292,6 +1589,8 @@ them. Thursday 40 minutes, and the long walk on Saturday after the group.
 **Concept.** Delete the metric that costs more than it tells you.
 
 **Verse.** *"Every purpose is established by counsel: and with good advice make war."* Proverbs 20:18.
+
+**Prep.** Look up before you come: metric pruning · Goodhart's law · tracking burden. Scripture: *etsah* (counsel, plan), Prov 20:18.
 
 **Teaching.** A number you resent taking will be the first thing abandoned, so the ledger this month is
 allowed to be three lines. Bring someone, or skip. Nothing is owed to the plan that the plan did not
@@ -1323,9 +1622,13 @@ Sleep 20:00 to 04:00 all week if you can.
 
 **Verse.** *"Come ye yourselves apart into a desert place, and rest a while."* Mark 6:31.
 
+**Prep.** Look up before you come: deload protocols · HRV-guided training · supercompensation. Scripture: *anapauo* (to rest, to cease from labour), Mark 6:31.
+
 **Teaching.** The body does not get stronger in the session, it gets stronger in the week after, and a
 man who never deloads is a man who has been training the same three weeks since March. Sleeping an
 extra half hour for one week is not indulgence; it is the only way to find out how much debt was there.
+
+*Aside: a deload week is where you find out whether you are training a body or managing a mood.*
 
 **Reminder.** Plan a fortnight out at the bare minimum, and a season out when you can bear it. Never let a week arrive uncorrected.
 
@@ -1344,6 +1647,8 @@ when it is grey, and the lamp on at 06:00 in the kitchen if the sky is no help. 
 
 **Verse.** *"While the earth remaineth, seedtime and harvest, and cold and heat, and summer and winter,
 and day and night shall not cease."* Genesis 8:22.
+
+**Prep.** Look up before you come: seasonal light exposure · lux · dawn simulation · 25(OH)D in winter. Scripture: *zera* (seed) and *qatsir* (harvest), Gen 8:22.
 
 **Teaching.** A man at 43°N in November gets almost no vitamin D from the sun and very little morning
 light, and both are cheap to fix with a bottle and a lamp. The walk in the grey is not a mood
@@ -1367,6 +1672,8 @@ then breath, then the teaching, in the cold. Note the hands and the attention.
 
 **Verse.** *"He giveth snow like wool."* Psalm 147:16.
 
+**Prep.** Look up before you come: manual dexterity in cold · wind chill · layering systems. Scripture: *sheleg* again, Ps 147:16 — read it in October.
+
 **Teaching.** The cold house is a training environment and this is the week to test what it costs,
 which is fine motor control first. Wear what you need for the hands and keep the rest cold. Nothing in
 this session is heroic; it is a rehearsal for the power being out.
@@ -1388,9 +1695,13 @@ what you would delete if you had to cut the plan in half.
 
 **Verse.** *"Let us search and try our ways, and turn again to the LORD."* Lamentations 3:40.
 
+**Prep.** Look up before you come: midpoint review · signal versus noise · regression to the mean. Scripture: *chaphas* (to search out), Lam 3:40.
+
 **Teaching.** Two numbers usually move and six do not, and the ones that move are the ones to defend
 next year. If nothing moved, the honest conclusion is that the plan was not run, not that it failed,
 and the January page will say which. Bring someone to read the two pages aloud.
+
+*Aside: half a year of judgement, delivered by the man least qualified to be gentle with himself and most qualified to be honest.*
 
 **Reminder.** Read far enough ahead to catch the weather, the harvest, the holidays. Then move the whole schedule to match.
 
@@ -1419,6 +1730,8 @@ boots. Write them beside January's in one table.
 
 **Verse.** *"Prove all things; hold fast that which is good."* 1 Thessalonians 5:21.
 
+**Prep.** Look up before you come: test–retest · measurement invariance · same protocol or no result. Scripture: *dokimazo* (to test, to prove by trial), 1 Thess 5:21.
+
 **Teaching.** Change the route or the boots and the comparison is worthless, which is why week 1
 insisted on the details. Do the tests before you have decided what you hope they say. A man who has
 already concluded will read the number as confirmation; the table does not care.
@@ -1431,7 +1744,7 @@ already concluded will read the number as confirmation; the table does not care.
 
 **The point.** Strength is the number that most reliably improves and the one that most reliably predicts independence. If it went backwards, the cause is almost always sleep, food or a missed block, in that order.
 
-**Work.** Repetition. Chair stands against January, the carry distance against April, and one
+**Work.** Repetition. Squats against January, the carry distance against April, and one
 five-movement session at the load that was hard in April. Note where the form broke.
 
 **Breath.** Exhale on the drive, no strain holds, ten minutes of 4-6 after.
@@ -1439,6 +1752,8 @@ five-movement session at the load that was hard in April. Note where the form br
 **Concept.** Strength is the number that most reliably improves and most reliably predicts independence.
 
 **Verse.** *"His eye was not dim, nor his natural force abated."* Deuteronomy 34:7.
+
+**Prep.** Look up before you come: five-repetition maximum · carry distance · grip dynamometry. Scripture: *leach* (freshness, vigour), Deut 34:7.
 
 **Teaching.** Moses at a hundred and twenty is the standard, not the promise, but it is the direction.
 If the carry went from 40 metres to 60 at the same weight, that is a year of independence bought. If it
@@ -1464,10 +1779,14 @@ a paragraph read and summarized aloud.
 **Verse.** *"Cast me not off in the time of old age; forsake me not when my strength faileth."* Psalm
 71:9.
 
+**Prep.** Look up before you come: subjective cognitive decline · avoidance behaviour · name retrieval. Scripture: Ps 71:9 — read the *petition*, not the diagnosis.
+
 **Teaching.** Ordinary forgetting is not decline; changing what you are willing to attempt is the
 signal worth acting on. Ask the questions in November, write the answers, and put the page where you
 will find it next year, because the comparison is the whole value. If something has changed, the answer
-is your own two-week log and a professional set of ears before it is a supplement.
+is your own two-week log and thirty years of not shouting over machines before it is a supplement.
+
+*Aside: three questions about your brain, answered by the brain in question. Yes, the witness is compromised. Write it down anyway.*
 
 **Reminder.** Plan weeks ahead so that the only surprises left are the ones nobody could have planned for.
 
@@ -1485,6 +1804,8 @@ else.
 **Concept.** One page of numbers outlives a year of feelings.
 
 **Verse.** *"So teach us to number our days."* Psalm 90:12.
+
+**Prep.** Look up before you come: small multiples · honest axes · the table as an argument. Scripture: *manah* again, Ps 90:12.
 
 **Teaching.** The table is the deliverable of the entire year. If it is honest, it is also the only
 thing that will make January's plan better than this one. Bring someone to look at it with you; a
@@ -1517,6 +1838,8 @@ limit, because three is what survives a bad month.
 
 **Verse.** *"Let your yea be yea; and your nay, nay."* James 5:12.
 
+**Prep.** Look up before you come: habit stacking · implementation intentions · friction design. Scripture: *nai* (yes, so be it), James 5:12.
+
 **Teaching.** The plan that survives is the one small enough to run in a bad week, so the year-end work
 is subtraction and not addition. Name the three in the imperative and put them where the day will meet
 them. Anything else is planning to feel good in December.
@@ -1538,6 +1861,8 @@ half-used bottles, and write a short note on each abandoned item saying why. Emp
 
 **Verse.** *"Let us lay aside every weight."* Hebrews 12:1.
 
+**Prep.** Look up before you come: sunk cost · inventory review · cost–benefit pruning. Scripture: *onkos* again, Heb 12:1.
+
 **Teaching.** Every abandoned habit has a reason, and the reason is the most useful sentence you will
 write all year, because it prevents the same purchase in 2028. Archive the note. Honest readings only.
 
@@ -1558,9 +1883,13 @@ eat, pray, dig nothing, write nothing.
 
 **Verse.** *"Be still, and know that I am God."* Psalm 46:10.
 
+**Prep.** Look up before you come: orthosomnia · obsessive tracking · deliberate non-measurement. Scripture: *harpu* again, Ps 46:10.
+
 **Teaching.** The discipline has to be able to rest or it becomes an idol with a spreadsheet. One week
 with no numbers proves the year was about the body and not about the record. If the week feels like
 loss, that is the finding, and it is worth writing down.
+
+*Aside: a week with no measuring. If this feels like loss, that is the finding, and it cost nothing to learn.*
 
 **Reminder.** Plan the next month before Monday. Adjust the schedule while it is still a plan, not while it is a rescue.
 
@@ -1568,7 +1897,7 @@ loss, that is the finding, and it is worth writing down.
 
 **Quip.** This week you write next year in a paragraph and then take the nine readings one last time, so the year ends with a coordinate instead of an opinion and a vague feeling of having tried.
 
-**The point.** A year ends usefully when it hands the next one a page and no guilt. If only two things moved, the year was a success and the plan should look almost the same. Be glad about the six that did not; they were never the point.
+**The point.** A year ends usefully when it hands the next one a page and no excuses. If only two things moved, the year was a success and the plan should look almost the same. Be glad about the six that did not; they were never the point.
 
 **Work.** Flow. One page: the three carried habits, the two readings that moved, the one that did not,
 the warning signs you have learned by heart, and the single experiment for 2028. Nothing else. Then take
@@ -1576,14 +1905,18 @@ the nine readings one last time so the year ends with a coordinate.
 
 **Breath.** Extended exhale, ten minutes, twice, and the breath count beside January's.
 
-**Concept.** A year ends usefully when it hands the next year one page and no guilt.
+**Concept.** A year ends usefully when it hands the next year one page and no excuses.
 
 **Verse.** *"Hope thou in God: for I shall yet praise him."* Psalm 42:11.
+
+**Prep.** Look up before you come: annual review · forecast versus outcome · one experiment for next year. Scripture: *yachal* (to hope, to wait), Ps 42:11.
 
 **Teaching.** The next year's plan is written in a paragraph, and it starts from the table and not from
 ambition. If only two things moved, the year was a success and the plan should look almost the same. Be
 glad-hearted about the six that did not; they were not the point, and the six that did are the reason
 you will still be digging at seventy.
+
+*Aside: one page for the year. It will be less impressive than you hoped and more useful than anything you were going to write instead.*
 
 **Reminder.** Read ahead, revise early, and leave the far weeks slightly empty — the only part of a plan that will still be true in December.
 
@@ -1594,7 +1927,7 @@ you will still be digging at seventy.
 ## A. The ledger, one page
 
 A plain Markdown file, one row a week, nothing else. Columns: date, waking pulse (beats/30 s), breath
-rate, chair stands, single-leg (L/R seconds), floor rise (word), usual walk (stove clock), talk test at
+rate, squats, single-leg (L/R seconds), floor rise (word), usual walk (stove clock), talk test at
 the hill (words), recovery breaths, belt notch (phrase), sleep (hours, wakings, one word), sessions
 done, protein hit (Y/N), one sentence. Fourteen columns and fifty-two rows, all of them countable on
 your fingers. An agent can read it and summarize the month; no app can lock it, and nothing in it needs
@@ -1602,7 +1935,7 @@ a battery.
 
 ## B. The one-page card, for the wall
 
-1. Up 04:00, bed 20:30. Room 60–64°F. Phone in the kitchen.
+1. Up 04:00, bed 20:30. No heat. Layers, hat, quilt. Phone in the kitchen.
 2. Holy Hour first, then count the pulse.
 3. Thursday 75 minutes. Sunday nothing.
 4. Four minutes of movement every thirty minutes.
@@ -1623,8 +1956,8 @@ and every one of these is taken with the body and a stove clock.
 | Reading | How you take it | The direction that matters |
 |---|---|---|
 | Waking pulse | Count beats for 30 s at the wrist, three mornings | Down slowly, and steady |
-| Breaths per minute at rest | Count for a minute, seated, after ten minutes of nothing | Down |
-| Chair stands in 30 s | Count, one hand on the counter for safety only | Up |
+| Breaths per minute at rest | Count for a minute, on the floor, after ten minutes of nothing | Down |
+| Squats in 30 s | Count, to a box, no chair in the house | Up |
 | Single-leg stand, eyes closed | Count seconds, best of three each side | Up toward 30 s each side |
 | Floor rise | Word, not number: "no hands", "one hand", "a knee" | Fewer supports |
 | Usual walk, timed | The stove clock on the same route | Same route, less time |
@@ -1650,7 +1983,7 @@ a rotation, not a ladder.
 The Rule of Bruno for the shape of the day (04:00, thirty-minute blocks, four minutes of movement,
 Sunday Sabbath, victory log, examen). `mzb-body-temple` for the training principles — breath as the
 hinge, RPE spoken in full, form breaks the set, the four dimensions in every session, and the explicit
-refusal to put effort into doctor visits and pharma instead of into movement. `mzb-ascetic-homestead`
+MZB's refusal to put effort into doctor visits and pharma instead of into movement. `mzb-ascetic-homestead`
 for the $10-a-day budget and the cold house. `mzb-soil-quality-lab/references/2027-soil-roadmap.md` for
 the seasonal calendar, the 103°F call and the digging block. The six levers are the order I would put
 them in after reading the sleep-regularity, cardiorespiratory-fitness, resistance-training,
