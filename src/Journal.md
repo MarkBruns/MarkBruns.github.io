@@ -1,3 +1,5 @@
+# [2026-12-07](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-07.md) ... American Culture of PRETENTIOUSLY Ignoring The REQUIREMENT For Capability In Self-Defense
+
 # [2026-11-30](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-30.md) ... Persecution comes with the territory: a lyric, ingested
 
 **What this is.** A song lyric, handed to the agent in full on 2026-11-30 and captured here verbatim, not improved. Written to be sung, not read, so the line breaks are the music's, not the page's.
