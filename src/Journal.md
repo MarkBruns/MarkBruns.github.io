@@ -1,3 +1,5 @@
+# [2026-12-08](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-08.md) ... discovery stack for finding the best AI and best ***"professional"**** (*not really!*) grade engineering tools for the hobbyist
+
 # [2026-12-07](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-07.md) ... American Culture of PRETENTIOUSLY Ignoring The REQUIREMENT For Capability In Self-Defense
 
 # [2026-11-30](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-30.md) ... Persecution comes with the territory: a lyric, ingested
