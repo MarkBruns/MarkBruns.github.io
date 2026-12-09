@@ -1,3 +1,5 @@
+# [2026-12-09](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-09.md) ... Metacogniton, Thinking About Thinking, Operationalizing It Through Daily Journaling and What We Learn From AI Process Engineering
+
 # [2026-12-08](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-08.md) ... discovery stack for finding the best AI and best ***"professional"**** (*not really!*) grade engineering tools for the hobbyist
 
 # [2026-12-07](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-07.md) ... American Culture of PRETENTIOUSLY Ignoring The REQUIREMENT For Capability In Self-Defense
