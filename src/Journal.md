@@ -1,4 +1,4 @@
-# [2026-12-09](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-09.md) ... Metacogniton, Thinking About Thinking, Operationalizing It Through Daily Journaling and What We Learn From AI Process Engineering
+# [2026-12-09](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-09.md) ... Metacognition, Thinking About Thinking, Operationalizing It Through Daily Journaling and What We Learn From AI Performance Engineering
 
 # [2026-12-08](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-08.md) ... discovery stack for finding the best AI and best ***"professional"**** (*not really!*) grade engineering tools for the hobbyist
 
