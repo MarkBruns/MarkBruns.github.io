@@ -1,5 +1,7 @@
 # [2026-12-09](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-09.md) ... Metacognition, Thinking About Thinking, Operationalizing It Through Daily Journaling and What We Learn From AI Performance Engineering
 
+This topic will spawn many future journal topics such as [the following topics we already have in the list here](../plans/metacognition-ai-journal-topics.md).
+
 # [2026-12-08](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-08.md) ... discovery stack for finding the best AI and best ***"professional"**** (*not really!*) grade engineering tools for the hobbyist
 
 # [2026-12-07](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-07.md) ... American Culture of PRETENTIOUSLY Ignoring The REQUIREMENT For Capability In Self-Defense
