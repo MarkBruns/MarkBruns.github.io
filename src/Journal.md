@@ -1,3 +1,17 @@
+# [2026-12-10](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-10.md) ... personal metacognition research protocol for music and AI music *creation*
+
+**Keywords:** generative music, n-of-1, budgeted search, groove, entrainment, silence, musical turning, sacred music, mere exposure
+
+I strongly prefer **slow tempo (68–92 BPM), audible silence, changes of direction mid-song, and intelligible lyrics**. It is not really about music — it is about neuroplasticity, and about how AI music affords new realms of personal programming. It is not about whether one tune is *better* than another.
+
+Commercial AI generators under-produce certain kinds of songs, and not by accident. The engagement signals such systems are tuned against — completion, skips, thumbs, shares — reward the best initial shot at a hit, so compute is spent maximizing what most humans find listenable, and oddities get winnowed out, though not as aggressively as top-40 radio once did. It simply costs too much to serve a unique perspective, and a listener who is not being fed tends to leave. But this is still orders of magnitude better than the choice a listener had before services like Suno: the new listener can be exceptionally specific about things like the operational definition of silence and of the turn, with metrics that can be counted from the waveform and a stopwatch — whether the gaps fall before the payoff, and whether the material that returns is the same material.
+
+The point is that a listener can now run **n-of-1** quasi-scientific experimentation on music with what would previously have taken an entire record store of vinyl or CD and an unlimited budget. In this paper we [my agent and I] explore different hypotheses about why I am moved by the music that I am moved by. I am the measurement instrument, used to study these hypotheses, each with a prediction, a null, a cheap test and a credit cost, plus a 48-cell grid and a dated 30-day playbook that fits inside one renewal cycle, in which the cycle's credits are spent deliberately on exploration rather than hoarded. Nothing here claims to generalise. Everything here claims to be checkable — and since the four preferences are ordinary human preferences, only unusually weighted, there are almost certainly other listeners whose ear behaves like this one.
+
+The renewal on the 26th does not end the research, it re-bases it: the same protocol runs through every monthly cycle for the rest of the year, and at the annual renewal I may drop to a lower-credit plan, or a better deal may appear. Until then, credits are for exploring alternatives faster, not for saving.
+
+---
+
 # [2026-12-09](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-09.md) ... Metacognition, Thinking About Thinking, Operationalizing It Through Daily Journaling and What We Learn From AI Performance Engineering
 
 This topic will spawn many future journal topics such as [the following topics we already have in the list here](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/plans/metacognition-ai-journal-topics.md).
