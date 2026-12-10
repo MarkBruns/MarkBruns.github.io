@@ -1,4 +1,4 @@
-# [2026-12-11](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-11.md) ... Speed, Variety, Conditioning and OTHER Thoughts on the Heavy Bag
+# [2026-12-11](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-11.md) ... Muay Thai Bag as an Instrument: Full-Body Conditioning Through Muay Thai, and What/How the Heavy Bag Can Actually Verify Training Progress
 
 
 # [2026-12-10](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-10.md) ... personal metacognition research protocol for music and AI music *creation*
