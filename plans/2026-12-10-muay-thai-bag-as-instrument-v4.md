@@ -811,6 +811,25 @@ Nothing in the literature resolves this cleanly, and the honest position is that
 
 ---
 
+---
+
+## 15b. What this day asks of the other five
+
+**Every paper in this series is a semi-orthogonal test of the other five**, and this section is where that stops being a claim and becomes four dated questions. A day is not only a measurement of the week; it is a *commission* to the week. Each row below is a thing Monday bag cannot fix about itself and must ask another day to fix.
+
+| The capacity Monday bag lacks | Which day owns it | The dated question to ask that day | The answer that would change Monday bag |
+|---|---|---|---|
+| Grip endurance under a round, at 30-second holds | **Thu** (grip) | Thu's 20 kg hold: is it 30 s yet? | if Thursday's hold falls, Monday's clinch volume drops before Monday's force does |
+| Base and posture in the clinch | **Wed** (mat) | Wed's posture hold under 50%: 60 s, back flat? | if Wednesday's posture fails, Monday's clinch is a back problem wearing a striking costume |
+| Breath recovery between rounds | **Sat** (breath) | Sat's breaths/min at rest: down 2 or more? | Saturday is where Monday's recovery breaths are bought, not where they are spent |
+| Hours and kit the Monday session needs | **Fri** (money) | Fri's calendar: are the 36 minutes actually assigned? | a Monday that Friday has not costed is a wish that will end in March |
+
+**How to use it, in four minutes a month.** Immediately after the calibration set, before the card is closed, pick the row whose signal actually fired and write one line: *"Asked Thu's paper for ______, by ______."* Then read that other paper's §9 (what it verifies) the following week. **The series is designed so that a man can be improving on Tuesday because of something he noticed on Saturday, and this section is the only mechanism that makes it happen on purpose.**
+
+**And the discipline that keeps it honest:** the commission is always *to the other day*, never to a new protocol. A Wednesday problem is not solved by adding a Thursday drill; it is solved by fixing Wednesday and telling Thursday what to measure. **Six days that each measure the others are a system; six days that each optimise themselves are six hobbies.**
+
+---
+
 ## 15. Conclusion
 
 **The bag is a measuring instrument, and the thing it measures is a man's ability to notice himself.** Six of its dials are mechanical — pivot, balance, recovery, grip, breath, effort — and every one of them is honest, because a 45 kg bag has no opinion and no manners. It reports exactly what it was given.

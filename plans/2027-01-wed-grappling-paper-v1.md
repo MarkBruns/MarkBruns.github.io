@@ -655,6 +655,25 @@ Nothing in the literature isolates grappling from general strength-and-balance t
 
 ---
 
+---
+
+## 15b. What this day asks of the other five
+
+**Every paper in this series is a semi-orthogonal test of the other five**, and this section is where that stops being a claim and becomes four dated questions. A day is not only a measurement of the week; it is a *commission* to the week. Each row below is a thing Wednesday mat cannot fix about itself and must ask another day to fix.
+
+| The capacity Wednesday mat lacks | Which day owns it | The dated question to ask that day | The answer that would change Wednesday mat |
+|---|---|---|---|
+| Hip rotation and hip extension | **Mon** (bag) | Mon's pivot and hip-thrust kicks, both sides | a shrimp that will not move is a hip that will not turn |
+| Grip and frame endurance | **Thu** (grip) | Thu's 20 kg hold and bring-your-own grip | a frame that fails at 20 s is a Thursday number |
+| Calm while being compressed | **Sat** (breath) | Sat's breath rate, and the exhale length | panic on the floor is a Saturday number arriving late |
+| Class fee, travel hours, and the reserve | **Fri** (money) | Fri's exchange rate: $ and hours per class | the mat survives the year only if the calendar does |
+
+**How to use it, in four minutes a month.** Immediately after the calibration set, before the card is closed, pick the row whose signal actually fired and write one line: *"Asked Mon's paper for ______, by ______."* Then read that other paper's §9 (what it verifies) the following week. **The series is designed so that a man can be improving on Tuesday because of something he noticed on Saturday, and this section is the only mechanism that makes it happen on purpose.**
+
+**And the discipline that keeps it honest:** the commission is always *to the other day*, never to a new protocol. A Wednesday problem is not solved by adding a Thursday drill; it is solved by fixing Wednesday and telling Thursday what to measure. **Six days that each measure the others are a system; six days that each optimise themselves are six hobbies.**
+
+---
+
 ## 15. Conclusion
 
 **Wednesday is the day that decides whether the other five matter.** A man can have a beautiful jab, a fast draw, a strong grip and a clean ledger, and lose all of it in one fall on a driveway in February — and the loss will not be a training injury, it will be a failure to have trained the one geometry that the accident happens in.
