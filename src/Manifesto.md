@@ -1,6 +1,6 @@
 # PREAMBLE to MZB.me.
 
-***MZB.me is about the future me -- the better Christian me that I want to become.***
+***MZB.me is about the future me*** -- *which I am working to transform into the better Christian me that my Creator wanted me to become.*
 
 *From now on, I resolve to do a better job of [gratitude journaling](Journal.md) as I work through my plan on a daily basis. That journal will describe how the MZB.me plan is continuously evolving *through gratitude* but also detailing my shortcomings as I keep working the plan and refactoring the plan against whatever is actually in front of me ... but a man still needs a starting roadmap ... so THIS, especially the schedules below, is the best estimate of what that plan needs to become.*
 
