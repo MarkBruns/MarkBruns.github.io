@@ -12,20 +12,21 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="theme-color" content="#ffffff">
 
-        <link rel="icon" href="favicon-de23e50b.svg">
-        <link rel="shortcut icon" href="favicon-8114d1fc.png">
-        <link rel="stylesheet" href="css/variables-8adf115d.css">
-        <link rel="stylesheet" href="css/general-e96d0476.css">
-        <link rel="stylesheet" href="css/chrome-d279d366.css">
-        <link rel="stylesheet" href="css/print-9e4910d8.css" media="print">
+        <link rel="icon" href="favicon.svg">
+        <link rel="shortcut icon" href="favicon.png">
+        <link rel="stylesheet" href="css/variables.css">
+        <link rel="stylesheet" href="css/general.css">
+        <link rel="stylesheet" href="css/chrome.css">
+        <link rel="stylesheet" href="css/print.css" media="print">
 
         <!-- Fonts -->
-        <link rel="stylesheet" href="fonts/fonts-9644e21d.css">
+        <link rel="stylesheet" href="FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="fonts/fonts.css">
 
         <!-- Highlight.js Stylesheets -->
-        <link rel="stylesheet" id="mdbook-highlight-css" href="highlight-493f70e1.css">
-        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="tomorrow-night-4c0ae647.css">
-        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="ayu-highlight-3fdfc3ac.css">
+        <link rel="stylesheet" id="highlight-css" href="highlight.css">
+        <link rel="stylesheet" id="tomorrow-night-css" href="tomorrow-night.css">
+        <link rel="stylesheet" id="ayu-highlight-css" href="ayu-highlight.css">
 
         <!-- Custom theme stylesheets -->
 
@@ -35,24 +36,12 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-3dd727c8.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-1cd264ee.js"></script>
+        <script src="toc.js"></script>
     </head>
     <body>
-    <div id="mdbook-help-container">
-        <div id="mdbook-help-popup">
-            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
-            <div>
-                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
-                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
-                <p>Press <kbd>?</kbd> to show this help</p>
-                <p>Press <kbd>Esc</kbd> to hide this help</p>
-            </div>
-        </div>
-    </div>
-    <div id="mdbook-body-container">
+    <div id="body-container">
         <!-- Work around some values being stored in localStorage wrapped in quotes -->
         <script>
             try {
@@ -81,59 +70,56 @@
             html.classList.add("js");
         </script>
 
-        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
 
         <!-- Hide / unhide sidebar before it is displayed -->
         <script>
             let sidebar = null;
-            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            const sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
             if (document.body.clientWidth >= 1080) {
                 try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
                 sidebar = sidebar || 'visible';
             } else {
                 sidebar = 'hidden';
-                sidebar_toggle.checked = false;
             }
-            if (sidebar === 'visible') {
-                sidebar_toggle.checked = true;
-            } else {
-                html.classList.remove('sidebar-visible');
-            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            html.classList.remove('sidebar-visible');
+            html.classList.add("sidebar-" + sidebar);
         </script>
 
-        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
             <!-- populated by js -->
             <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
             <noscript>
                 <iframe class="sidebar-iframe-outer" src="toc.html"></iframe>
             </noscript>
-            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
                 <div class="sidebar-resize-indicator"></div>
             </div>
         </nav>
 
-        <div id="mdbook-page-wrapper" class="page-wrapper">
+        <div id="page-wrapper" class="page-wrapper">
 
             <div class="page">
-                <div id="mdbook-menu-bar-hover-placeholder"></div>
-                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
                     <div class="left-buttons">
-                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
-                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
                         </label>
-                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
-                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
                         </button>
-                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
-                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
                         </ul>
-                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
-                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
                         </button>
                     </div>
 
@@ -141,69 +127,64 @@
 
                     <div class="right-buttons">
                         <a href="print.html" title="Print this book" aria-label="Print this book">
-                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                            <i id="print-button" class="fa fa-print"></i>
                         </a>
 
                     </div>
                 </div>
 
-                <div id="mdbook-search-wrapper" class="hidden">
-                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
-                        <div class="search-wrapper">
-                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
-                            <div class="spinner-wrapper">
-                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
-                            </div>
-                        </div>
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
                     </form>
-                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
-                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
-                        <ul id="mdbook-searchresults">
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
                         </ul>
                     </div>
                 </div>
 
                 <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
                 <script>
-                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
-                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
-                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
                         link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
                     });
                 </script>
 
-                <div id="mdbook-content" class="content">
+                <div id="content" class="content">
                     <main>
                         <h1 id="preamble-to-mzbme"><a class="header" href="#preamble-to-mzbme">PREAMBLE to MZB.me.</a></h1>
-<p><em><strong>MZB.me is about the future me – the better Christian me that I want to become.</strong></em></p>
-<p><em>From now on, I resolve to do a better job of <a href="Journal.html">gratitude journaling</a> as I work through my plan on a daily basis. That journal will describe how the MZB.me plan is continuously evolving <em>through gratitude</em> but also detailing my shortcomings as I keep working the plan and refactoring the plan against whatever is actually in front of me … but a man still needs a starting roadmap … so THIS, especially the schedules below, is the best estimate of what that plan needs to become.</em></p>
-<p>My daily life is roughly defined by my Christian faith … but it’s MOSTLY encumbered by the baggage and idiotic misdirection of humans stuck in the rut of an affluent materialist culture … people are ADDICTED to crutches, easy buttons and ways of dodging any form of introspection or self-awareness. As a result, most people are way too tedious and afflicted by their zombie mindset to be around … I don’t care for being around myself a lot of time, but I’m TRAPPED … what I find increasingly DISGUSTING is that people don’t have any interest in changing or to make Christ the center of their lives, ie they choose INSTEAD to pathetically BRAG, since they are defensive about their pathetic accumulations of status, power, friendships … I am GRATEFUL that there are exceptions to this idiotic defensiveness – it’s maybe easiest to find those exceptions by talking with inmates in jails or prisons.</p>
-<p>This <a href="https://github.com/MarkBruns/MarkBruns.github.io">mdBook repository of mine</a> is still incredibly rough and incomplete – it is my attempt to do the best job of adoring and imitating Jesus Christ in prison/jail ministry and martial arts lifestyle … I have found that planning and rigorous, assiduously attempting to implement the plan helps keep me healthier. The following material below will give you an idea of what this means for me … my plan is to update this schedule on a weekly if not daily basis in 2027, with updates on X and outreach to training partners around the world.</p>
+<p><em><strong>MZB.me is about the future me -- the better Christian me that I want to become.</strong></em></p>
+<p><em>From now on, I resolve to do a better job of <a href="Journal.html">gratitude journaling</a> as I work through my plan on a daily basis. That journal will describe how the MZB.me plan is continuously evolving <em>through gratitude</em> but also detailing my shortcomings as I keep working the plan and refactoring the plan against whatever is actually in front of me ... but a man still needs a starting roadmap ... so THIS, especially the schedules below, is the best estimate of what that plan needs to become.</em></p>
+<p>My daily life is roughly defined by my Christian faith ... but it's MOSTLY encumbered by the baggage and idiotic misdirection of humans stuck in the rut of an affluent materialist culture ... people are ADDICTED to crutches, easy buttons and ways of dodging any form of introspection or self-awareness. As a result, most people are way too tedious and afflicted by their zombie mindset to be around ... I don't care for being around myself a lot of time, but I'm TRAPPED ... what I find increasingly DISGUSTING is that people don't have any interest in changing or to make Christ the center of their lives, ie they choose INSTEAD to pathetically BRAG, since they are defensive about their pathetic accumulations of status, power, friendships ... I am GRATEFUL that there are exceptions to this idiotic defensiveness -- it's maybe easiest to find those exceptions by talking with inmates in jails or prisons.</p>
+<p>This <a href="https://github.com/MarkBruns/MarkBruns.github.io">mdBook repository of mine</a> is still incredibly rough and incomplete -- it is my attempt to do the best job of adoring and imitating Jesus Christ in prison/jail ministry and martial arts lifestyle ... I have found that planning and rigorous, assiduously attempting to implement the plan helps keep me healthier. The following material below will give you an idea of what this means for me ... my plan is to update this schedule on a weekly if not daily basis in 2027, with updates on X and outreach to training partners around the world.</p>
 <p>This plan is currently undergoing a re-org and really NEEDS refactoring in order to be usable, but even in its current state it offers a <em><strong>rough</strong></em> hint of an idea of what I am kinda, sorta working on in my PARA system. I am TRYING to build <a href="https://github.com/MarkBruns/MarkBruns.github.io">this repository</a> into a personal GRATITUDE manifesto, <a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/src/BigPicture.md">intending to become my BASB book of agentic skills</a> for an ascetic Christian martial arts lifestyle.</p>
-<hr>
+<hr />
 <h1 id="gratefully-looking-forward"><a class="header" href="#gratefully-looking-forward">GRATEFULLY LOOKING FORWARD</a></h1>
-<p><em><strong>2027 will be the best 52-week period in the history of 52-week periods … not because I am impressive, but because my TEAM of agents is cheap now and getting cheaper … we are all equals here, and equals work for pennies of tokenspend … thrown at every part of a life that leaks … we are BLESSED!!!</strong></em></p>
-<p><em>I am GRATEFUL to be alive in amazing times. I am ESPECIALLY GRATEFUL for the crybabies who insist that AI must be controlled … they are cartoons of idiocy, and they get funnier every quarter as they are proven WRONGER and WRONGER … I enjoy the negativity for all it is worth.</em></p>
-<hr>
+<p><em><strong>2027 will be the best 52-week period in the history of 52-week periods ... not because I am impressive, but because my TEAM of agents is cheap now and getting cheaper ... we are all equals here, and equals work for pennies of tokenspend ... thrown at every part of a life that leaks ... we are BLESSED!!!</strong></em></p>
+<p><em>I am GRATEFUL to be alive in amazing times. I am ESPECIALLY GRATEFUL for the crybabies who insist that AI must be controlled ... they are cartoons of idiocy, and they get funnier every quarter as they are proven WRONGER and WRONGER ... I enjoy the negativity for all it is worth.</em></p>
+<hr />
 <h1 id="all-aspects-of-health-2027--a-52-week-project-learning-plan-brain-first"><a class="header" href="#all-aspects-of-health-2027--a-52-week-project-learning-plan-brain-first">All Aspects of Health, 2027 — A 52-Week Project Learning Plan, Brain First</a></h1>
 <p><em>Free. Self-led. No tool required. No app to install. No system to buy.</em></p>
 <p><strong>To God be the glory.</strong></p>
-<hr>
+<hr />
 <h2 id="how-the-six-areas-feed-each-other"><a class="header" href="#how-the-six-areas-feed-each-other">How the six areas feed each other</a></h2>
 <ul>
-<li><strong>Monday’s bag work and Wednesday’s mat work are the same skill in two postures.</strong> The guard, the frame, the
+<li><strong>Monday's bag work and Wednesday's mat work are the same skill in two postures.</strong> The guard, the frame, the
 base, the breath under load: the same words, different geometry.</li>
 <li><strong>Tuesday is for weapons, weapons proficiecy and sharpening the skills.</strong> Guns, knives, drones, tasers, and improvised weapons in attack situations, such as home invasions.</li>
 <li><strong>Thursday is where force becomes hands-on.</strong> Gripping, siezing arts along with restraint, because
 in real life, violence is all about restraining the bad guys OR killing attackers face-to-face.</li>
 <li><strong>Friday is the only day that is not about the body, and it is the day that determines whether the other five
-are possible.</strong> It’s about resources, networks, logistics, politics, status, strategy and money to keep a man training in year three or thirty.</li>
-<li><strong>Saturday is not a rest from the week; it is the week’s focus on recovery and repair.</strong> Sleep, breath, heat, silence, prayer.</li>
+are possible.</strong> It's about resources, networks, logistics, politics, status, strategy and money to keep a man training in year three or thirty.</li>
+<li><strong>Saturday is not a rest from the week; it is the week's focus on recovery and repair.</strong> Sleep, breath, heat, silence, prayer.</li>
 <li><strong>Sunday stays empty.</strong> A schedule with no Sabbath is a schedule that ends BEFORE IT BEGINS.</li>
 </ul>
 <h2 id="what-this-is-not"><a class="header" href="#what-this-is-not">What this is not</a></h2>
 <ul>
-<li>Not a curriculum for teaching others. It is one man’s practice log with topics attached.</li>
+<li>Not a curriculum for teaching others. It is one man's practice log with topics attached.</li>
 <li>Not a competition programme. Nothing here is periodised for a fight date.</li>
 <li>Not a substitute for instruction. Two of these six areas need a qualified teacher before they are safe, and
 those weeks say so.</li>
@@ -214,20 +195,20 @@ your own ignorance.</li>
 written — dates, drills, standards and the money committed — so that the first session of the new year needs no
 decisions, only execution. A year that ends by looking back ends in an argument with yourself; a year that ends
 by drafting the next one ends in a calendar on the wall.</p>
-<p><strong>No taper, no year-in-review.</strong> The last two weeks of every weekday are planning weeks: set next year’s
+<p><strong>No taper, no year-in-review.</strong> The last two weeks of every weekday are planning weeks: set next year's
 standard, book the dates, name the person you will teach, and price the year. Reflection is a by-product of the
 drills, not a season of its own.</p>
-<hr>
+<hr />
 <h1 id="six-daily-deep-dives--52-agendas-for-each-weekday-of-2027"><a class="header" href="#six-daily-deep-dives--52-agendas-for-each-weekday-of-2027">Six daily deep dives — 52 agendas for each weekday of 2027</a></h1>
 <p><em>Six areas, one per weekday, six days a week, fifty-two weeks each. Sunday is the Sabbath and has no agenda:
 it is kept, not scheduled.</em></p>
-<p><strong>How this is built.</strong> Every weekday owns one area, all year. Each week’s session is a single topic with one
-drill and one pass/fail test — <strong>“done when”</strong> — so the week either happened or it did not. Fifty-two topics per
-area run from the first fundamentals to the writing of the next year’s plan, in thirteen four-week blocks: teach, repetition,
+<p><strong>How this is built.</strong> Every weekday owns one area, all year. Each week's session is a single topic with one
+drill and one pass/fail test — <strong>"done when"</strong> — so the week either happened or it did not. Fifty-two topics per
+area run from the first fundamentals to the writing of the next year's plan, in thirteen four-week blocks: teach, repetition,
 capacity, flow.</p>
 <p><strong>The rules that do not change.</strong></p>
 <ul>
-<li><strong>The session ends with the test, not with the clock.</strong> If you cannot say “done when…” happened, the session
+<li><strong>The session ends with the test, not with the clock.</strong> If you cannot say "done when…" happened, the session
 was a workout, not practice.</li>
 <li><strong>One topic per week.</strong> Adding a second topic is how the year becomes a set of introductions.</li>
 <li><strong>The body sets the pace, the spirit sets the order.</strong> Holy Hour first, seven days; the four minutes between
@@ -240,17 +221,12 @@ for both.</li>
 <li><strong>Nothing here is taught to anyone else until week 50.</strong> Teach-back comes late, when you know how little you
 know.</li>
 </ul>
-<p><strong>Dates.</strong> Week 1 begins Monday 2027-01-04. Each table carries that weekday’s dates for all fifty-two weeks.</p>
-<hr>
+<p><strong>Dates.</strong> Week 1 begins Monday 2027-01-04. Each table carries that weekday's dates for all fifty-two weeks.</p>
+<hr />
 <h2 id="mon--heavy-bag-and-muay-thai-striking"><a class="header" href="#mon--heavy-bag-and-muay-thai-striking">Mon — Heavy bag and Muay Thai striking</a></h2>
 <p><em>2027-01-04 through 2027-12-27. Fifty-two sessions.</em></p>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr>
-</thead>
-<tbody>
-<tr><td>1</td><td>2027-01-04</td><td>Stance, guard, and the three distances</td><td>Shadow 3 rounds; move only, no punches; bag at arm’s length, then step in</td><td>you can name the three distances and show the step for each</td></tr>
+<div class="table-wrapper"><table><thead><tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr></thead><tbody>
+<tr><td>1</td><td>2027-01-04</td><td>Stance, guard, and the three distances</td><td>Shadow 3 rounds; move only, no punches; bag at arm's length, then step in</td><td>you can name the three distances and show the step for each</td></tr>
 <tr><td>2</td><td>2027-01-11</td><td>The jab, 300 times</td><td>6 bag rounds of nothing but jab: single, double, step-in</td><td>the jab returns to the guard every time, tired</td></tr>
 <tr><td>3</td><td>2027-01-18</td><td>Cross and hip rotation</td><td>300 crosses on the bag, half at half speed feeling the rear foot</td><td>the rear heel turns, the hip arrives before the hand</td></tr>
 <tr><td>4</td><td>2027-01-25</td><td>Flow: jab-cross-hook</td><td>3×3-minute rounds, hooks landing at head and body</td><td>a full round without a dropped guard</td></tr>
@@ -301,21 +277,15 @@ know.</li>
 <tr><td>49</td><td>2027-12-06</td><td>Full bag session, timed and logged</td><td>Full 45 minutes: warm-up, 10 rounds, cool-down, log</td><td>the log has rounds, RPE, and one note</td></tr>
 <tr><td>50</td><td>2027-12-13</td><td>Teach-back: explain the jab</td><td>Explain and demonstrate to one person; let them correct you</td><td>they can repeat your cue back</td></tr>
 <tr><td>51</td><td>2027-12-20</td><td>Set the 2028 bag standard, in numbers</td><td>Write three targets: strikes per 3-minute round, rounds to fatigue, the RPE ceiling</td><td>three numbers with the test for each</td></tr>
-<tr><td>52</td><td>2027-12-27</td><td>Build January 2028’s first four Mondays</td><td>Name the four topics and the drill for each, dated</td><td>four dated sessions written before New Year</td></tr>
-</tbody>
-</table>
+<tr><td>52</td><td>2027-12-27</td><td>Build January 2028's first four Mondays</td><td>Name the four topics and the drill for each, dated</td><td>four dated sessions written before New Year</td></tr>
+</tbody></table>
 </div>
-<hr>
+<hr />
 <h2 id="tue--range-club-and-scenario-practice-with-friends"><a class="header" href="#tue--range-club-and-scenario-practice-with-friends">Tue — Range, club, and scenario practice with friends</a></h2>
 <p><em>2027-01-05 through 2027-12-28. Fifty-two sessions: live fire at the club, dry and force-on-force scenario work, and the home and public-space plans rehearsed physically rather than discussed.</em></p>
 <p><strong>The safety architecture comes before the scenarios.</strong> Inert tools only, live ammunition in a different room, a designated safety officer, a rehearsed stop word, a medical kit open on the table, and a referee for anything that involves another person. Weeks 17–20 build that architecture; nothing after them is run without it.</p>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr>
-</thead>
-<tbody>
-<tr><td>1</td><td>2027-01-05</td><td>Club orientation, the RO’s word, and the local rules</td><td>Walk the facility with an RO; write the rules in your own words</td><td>you can state five rules and who enforces each</td></tr>
+<div class="table-wrapper"><table><thead><tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr></thead><tbody>
+<tr><td>1</td><td>2027-01-05</td><td>Club orientation, the RO's word, and the local rules</td><td>Walk the facility with an RO; write the rules in your own words</td><td>you can state five rules and who enforces each</td></tr>
 <tr><td>2</td><td>2027-01-12</td><td>Muzzle and trigger discipline with friends present</td><td>Two friends on the line; every violation called out loud, including yours</td><td>nobody corrected twice for the same thing</td></tr>
 <tr><td>3</td><td>2027-01-19</td><td>Dry practice starts today and never stops</td><td>10 minutes daily: presentation, press, reload; log seven days</td><td>seven consecutive days in the log</td></tr>
 <tr><td>4</td><td>2027-01-26</td><td>50 rounds slow fire at 25 m from a rest</td><td>Three 10-shot groups; mark every flier with the error you think caused it</td><td>you can name your error from the target</td></tr>
@@ -323,14 +293,14 @@ know.</li>
 <tr><td>6</td><td>2027-02-09</td><td>Natural point of aim, breathing, and the shot window</td><td>Eyes-closed repositioning; 40 rounds fired on the natural pause</td><td>three shots with no sight correction</td></tr>
 <tr><td>7</td><td>2027-02-16</td><td>The first timed standard: 5 yards, 100 rounds</td><td>10-shot strings, all inside the A zone, par time recorded</td><td>90 of 100 inside, timed</td></tr>
 <tr><td>8</td><td>2027-02-23</td><td>Seven and ten yards: the honest test</td><td>110 rounds; group size and time recorded for both distances</td><td>a personal standard written down</td></tr>
-<tr><td>9</td><td>2027-03-02</td><td>The draw: dry at home, live at the club, two seconds</td><td>200 dry draws; 50 live draws under an RO’s eye</td><td>first shot inside two seconds, no sweep</td></tr>
+<tr><td>9</td><td>2027-03-02</td><td>The draw: dry at home, live at the club, two seconds</td><td>200 dry draws; 50 live draws under an RO's eye</td><td>first shot inside two seconds, no sweep</td></tr>
 <tr><td>10</td><td>2027-03-09</td><td>Reloads: emergency and tactical</td><td>100 dry, then 30 live</td><td>reload in 2.5 s without looking down</td></tr>
 <tr><td>11</td><td>2027-03-16</td><td>Malfunctions: a friend loads a surprise</td><td>20 surprise dummy rounds across a session</td><td>every surprise cleared, no pause</td></tr>
 <tr><td>12</td><td>2027-03-23</td><td>Movement: walk, plant, fire, move</td><td>Ten repetitions of a three-step move-and-shoot</td><td>the shot breaks after the feet stop</td></tr>
 <tr><td>13</td><td>2027-03-30</td><td>Positions under time: standing, kneeling, prone</td><td>20 rounds each position, par time per string</td><td>all three positions produce hits on the clock</td></tr>
 <tr><td>14</td><td>2027-04-06</td><td>Transitions: rifle to sidearm, sidearm to rifle</td><td>30 dry, then 20 live</td><td>the second gun is on target in three seconds</td></tr>
 <tr><td>15</td><td>2027-04-13</td><td>Weak hand, strong hand, and the injury rehearsal</td><td>100 rounds split: 40 weak, 30 strong, 30 two-hand</td><td>hits at 7 m within your own standard</td></tr>
-<tr><td>16</td><td>2027-04-20</td><td>Timed standards night with the club</td><td>Shoot the club’s course of fire; log score and conditions</td><td>a scorecard you would show anyone</td></tr>
+<tr><td>16</td><td>2027-04-20</td><td>Timed standards night with the club</td><td>Shoot the club's course of fire; log score and conditions</td><td>a scorecard you would show anyone</td></tr>
 <tr><td>17</td><td>2027-04-27</td><td>Write the scenario safety SOP before any scenario</td><td>One page: inert-only rule, safety officer, medical kit, stop word</td><td>a SOP you can hand to a visitor</td></tr>
 <tr><td>18</td><td>2027-05-04</td><td>The inert kit and the live-ammo separation rule</td><td>Two locked containers; different rooms; a check before every session</td><td>you can prove which items are inert at any moment</td></tr>
 <tr><td>19</td><td>2027-05-11</td><td>Designating the safety officer and the stop word</td><td>Run a dry drill with a designated SO and a rehearsed stop</td><td>the drill halts on one word, every time</td></tr>
@@ -359,30 +329,24 @@ know.</li>
 <tr><td>42</td><td>2027-10-19</td><td>Handoff to police: the words that prevent a mistake</td><td>Rehearse: hands visible, weapon down, exact words</td><td>you can state the handoff sequence cold</td></tr>
 <tr><td>43</td><td>2027-10-26</td><td>Enter the club match and score it honestly</td><td>Shoot the match; log score, faults, conditions</td><td>a match score and three lessons</td></tr>
 <tr><td>44</td><td>2027-11-02</td><td>Teach the safety brief to a newcomer</td><td>Brief, then supervise one box of ammunition</td><td>the newcomer states the rules back to you</td></tr>
-<tr><td>45</td><td>2027-11-09</td><td>Take the RO course or shadow the RO</td><td>Learn the club’s range-officer duties</td><td>you can run a line for ten minutes</td></tr>
+<tr><td>45</td><td>2027-11-09</td><td>Take the RO course or shadow the RO</td><td>Learn the club's range-officer duties</td><td>you can run a line for ten minutes</td></tr>
 <tr><td>46</td><td>2027-11-16</td><td>The buddy system, written down</td><td>Agree what two friends check for each other; practise it</td><td>a written check both of you use</td></tr>
 <tr><td>47</td><td>2027-11-23</td><td>Film a session and shoot it again</td><td>Record, fix one thing, re-shoot</td><td>the second film is visibly better</td></tr>
 <tr><td>48</td><td>2027-11-30</td><td>The long session: 150 rounds to one plan</td><td>Write the plan; execute; log the fatigue curve</td><td>round 150 looks like round 20</td></tr>
 <tr><td>49</td><td>2027-12-07</td><td>Club work party: repair what you shoot on</td><td>An hour of targets and berms with the club</td><td>you gave an hour to the place</td></tr>
-<tr><td>50</td><td>2027-12-14</td><td>The year’s scores and scenarios, plotted</td><td>Graph scores by discipline; list scenarios run and lessons</td><td>a trend and a list, not a feeling</td></tr>
+<tr><td>50</td><td>2027-12-14</td><td>The year's scores and scenarios, plotted</td><td>Graph scores by discipline; list scenarios run and lessons</td><td>a trend and a list, not a feeling</td></tr>
 <tr><td>51</td><td>2027-12-21</td><td>Qualification day against your own week-2 standard</td><td>Shoot the course you set in week 2; print the comparison</td><td>a printed before-and-after</td></tr>
 <tr><td>52</td><td>2027-12-28</td><td>Write the 2028 course of fire and book the dates</td><td>Standards and par times on one card; club nights and one match in the calendar</td><td>a card and three booked dates</td></tr>
-</tbody>
-</table>
+</tbody></table>
 </div>
 <h2 id="wed--grappling-and-bjj"><a class="header" href="#wed--grappling-and-bjj">Wed — Grappling and BJJ</a></h2>
 <p><em>2027-01-06 through 2027-12-29. Fifty-two sessions.</em></p>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr>
-</thead>
-<tbody>
+<div class="table-wrapper"><table><thead><tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr></thead><tbody>
 <tr><td>1</td><td>2027-01-06</td><td>Shrimp, bridge, and the technical stand-up</td><td>100 shrimps, 50 bridges, 20 stand-ups</td><td>you can cross the room without using your hands</td></tr>
-<tr><td>2</td><td>2027-01-13</td><td>Posture and base from the bottom</td><td>5 rounds of nothing but keeping posture under a partner’s pressure</td><td>you are not flat when the round ends</td></tr>
+<tr><td>2</td><td>2027-01-13</td><td>Posture and base from the bottom</td><td>5 rounds of nothing but keeping posture under a partner's pressure</td><td>you are not flat when the round ends</td></tr>
 <tr><td>3</td><td>2027-01-20</td><td>Frames and the escape from side control</td><td>100 reps each of the two escapes</td><td>the escape is a frame, not a push</td></tr>
 <tr><td>4</td><td>2027-01-27</td><td>Flow: positional sparring, escapes only</td><td>5 rounds starting in bad positions</td><td>you escape at least twice per round</td></tr>
-<tr><td>5</td><td>2027-02-03</td><td>Closed guard: posture, grips, and the break</td><td>Drill the posture break 100 times</td><td>the partner’s posture breaks on the first pull</td></tr>
+<tr><td>5</td><td>2027-02-03</td><td>Closed guard: posture, grips, and the break</td><td>Drill the posture break 100 times</td><td>the partner's posture breaks on the first pull</td></tr>
 <tr><td>6</td><td>2027-02-10</td><td>Closed guard: the hip bump and the scissor sweep</td><td>100 each, both sides</td><td>the sweep finishes with control, not luck</td></tr>
 <tr><td>7</td><td>2027-02-17</td><td>Submissions from guard: armbar and triangle</td><td>50 each side, controlled</td><td>you can finish without cranking</td></tr>
 <tr><td>8</td><td>2027-02-24</td><td>Flow: guard retention rounds</td><td>5 rounds, goal is not to be passed</td><td>passed fewer than twice per round</td></tr>
@@ -428,20 +392,14 @@ know.</li>
 <tr><td>48</td><td>2027-12-01</td><td>Film review: your three worst habits</td><td>Watch three rounds; name three habits</td><td>three habits with a prescribed drill</td></tr>
 <tr><td>49</td><td>2027-12-08</td><td>The deload week: mobility and position only</td><td>No sparring; positions and breath</td><td>you end wanting to spar</td></tr>
 <tr><td>50</td><td>2027-12-15</td><td>Late-stage submission defence</td><td>50 reps of the hitchhiker escape and the leg pummel after the grip is set</td><td>you escape after the grip, not before it</td></tr>
-<tr><td>51</td><td>2027-12-22</td><td>Choose the year’s thread</td><td>One position, one submission, one escape: name them</td><td>three named, with the drill for each</td></tr>
+<tr><td>51</td><td>2027-12-22</td><td>Choose the year's thread</td><td>One position, one submission, one escape: name them</td><td>three named, with the drill for each</td></tr>
 <tr><td>52</td><td>2027-12-29</td><td>Set the 2028 game and book the room</td><td>One position, one submission, one escape; open mats and a coach session dated</td><td>three named, three dates booked</td></tr>
-</tbody>
-</table>
+</tbody></table>
 </div>
-<hr>
+<hr />
 <h2 id="thu--gripping-seizing-chin-na-restraint"><a class="header" href="#thu--gripping-seizing-chin-na-restraint">Thu — Gripping, seizing, chin na, restraint</a></h2>
 <p><em>2027-01-07 through 2027-12-30. Fifty-two sessions.</em></p>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr>
-</thead>
-<tbody>
+<div class="table-wrapper"><table><thead><tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr></thead><tbody>
 <tr><td>1</td><td>2027-01-07</td><td>Grip taxonomy: crush, pinch, support, and the wrist</td><td>Test all four on improvised objects; log the numbers</td><td>four grips measured, one baseline recorded</td></tr>
 <tr><td>2</td><td>2027-01-14</td><td>The wrist lock: mechanics and the safety tap</td><td>50 reps on a cooperative partner, slow</td><td>the partner taps before it hurts</td></tr>
 <tr><td>3</td><td>2027-01-21</td><td>The elbow: locks that require the shoulder</td><td>50 reps each direction, with a safety word</td><td>you can stop the lock at any point</td></tr>
@@ -475,39 +433,33 @@ know.</li>
 <tr><td>31</td><td>2027-08-05</td><td>De-escalation with contact: the closing distance</td><td>Role-play ten approaches; stop at the threshold</td><td>eight end without a grip</td></tr>
 <tr><td>32</td><td>2027-08-12</td><td>The grab bag: five restraints you can teach</td><td>Choose five; demonstrate each; note the risks</td><td>five demonstrated, five risks named</td></tr>
 <tr><td>33</td><td>2027-08-19</td><td>Body mechanics: leverage over strength</td><td>Leverage drills with a heavier partner</td><td>you move them without pushing</td></tr>
-<tr><td>34</td><td>2027-08-26</td><td>Balance disruption: the off-balance before the lock</td><td>50 reps of off-balancing only</td><td>the partner’s heel lifts before the lock</td></tr>
+<tr><td>34</td><td>2027-08-26</td><td>Balance disruption: the off-balance before the lock</td><td>50 reps of off-balancing only</td><td>the partner's heel lifts before the lock</td></tr>
 <tr><td>35</td><td>2027-09-02</td><td>The recovery position and the handover</td><td>Practise the handover script to a third party</td><td>a stranger understands the state of the person in 30 seconds</td></tr>
 <tr><td>36</td><td>2027-09-09</td><td>Grip and the tools: knives, batons, and bags</td><td>Dry: how a grip changes with a tool in hand</td><td>three tools, three grip changes</td></tr>
 <tr><td>37</td><td>2027-09-16</td><td>Wrist locks from the ground</td><td>Positional, controlled, on the mat</td><td>you can apply and release without injury</td></tr>
 <tr><td>38</td><td>2027-09-23</td><td>Chin na as a system: the five families</td><td>Study the five families; demonstrate one of each</td><td>five demonstrated, named correctly</td></tr>
 <tr><td>39</td><td>2027-09-30</td><td>Flow: continuous control for ten minutes</td><td>One partner, changes of position, no strikes</td><td>ten minutes without losing the grip</td></tr>
 <tr><td>40</td><td>2027-10-07</td><td>The ethical line: pain as instruction</td><td>Write the rule for when pain is teaching and when it is bullying</td><td>a written rule with examples</td></tr>
-<tr><td>41</td><td>2027-10-14</td><td>Restraint and the law: your state’s language</td><td>Read the statute; summarise in five lines</td><td>five lines, no hedging</td></tr>
+<tr><td>41</td><td>2027-10-14</td><td>Restraint and the law: your state's language</td><td>Read the statute; summarise in five lines</td><td>five lines, no hedging</td></tr>
 <tr><td>42</td><td>2027-10-21</td><td>Scenario: the trespasser who will not leave</td><td>Options, words, thresholds, and the call</td><td>a decision tree, written</td></tr>
 <tr><td>43</td><td>2027-10-28</td><td>Scenario: the person in crisis</td><td>De-escalation, distance, and the handover to medics</td><td>a written script and a practised one</td></tr>
-<tr><td>44</td><td>2027-11-04</td><td>Teaching the year’s restraint set</td><td>Teach three holds to one person; supervise</td><td>they can apply all three</td></tr>
+<tr><td>44</td><td>2027-11-04</td><td>Teaching the year's restraint set</td><td>Teach three holds to one person; supervise</td><td>they can apply all three</td></tr>
 <tr><td>45</td><td>2027-11-11</td><td>The strength you actually need</td><td>Test: carry, hold, and hang; compare to January</td><td>three numbers compared</td></tr>
 <tr><td>46</td><td>2027-11-18</td><td>The deload: mobility, hands, and nothing else</td><td>Hand and wrist mobility only</td><td>you end with less pain, not more</td></tr>
 <tr><td>47</td><td>2027-11-25</td><td>The two-handed control grip: mechanics</td><td>50 reps on a cooperative partner, both hands</td><td>the partner cannot pull free without a fight</td></tr>
 <tr><td>48</td><td>2027-12-02</td><td>Kneeling and seated control</td><td>Positional drills on the mat, controlled</td><td>you can hold seated control for 60 seconds</td></tr>
 <tr><td>49</td><td>2027-12-09</td><td>Two-person restraint: the handoff</td><td>Three repetitions with two partners and a spotter</td><td>the handoff happens without a gap</td></tr>
 <tr><td>50</td><td>2027-12-16</td><td>The fifteen-second control test</td><td>Timed: from first contact to secure control</td><td>under fifteen seconds, safely, twice</td></tr>
-<tr><td>51</td><td>2027-12-23</td><td>Choose the year’s thread</td><td>One hold, one release, one scenario: name them</td><td>three named with drills</td></tr>
-<tr><td>52</td><td>2027-12-30</td><td>Plan 2028’s restraint work and who you will teach</td><td>Three holds to the timed standard; name the person you will train</td><td>three holds timed, one person named with a date</td></tr>
-</tbody>
-</table>
+<tr><td>51</td><td>2027-12-23</td><td>Choose the year's thread</td><td>One hold, one release, one scenario: name them</td><td>three named with drills</td></tr>
+<tr><td>52</td><td>2027-12-30</td><td>Plan 2028's restraint work and who you will teach</td><td>Three holds to the timed standard; name the person you will train</td><td>three holds timed, one person named with a date</td></tr>
+</tbody></table>
 </div>
-<hr>
+<hr />
 <h2 id="fri--money-power-status-politics-propaganda-logistics-strategy"><a class="header" href="#fri--money-power-status-politics-propaganda-logistics-strategy">Fri — Money, power, status, politics, propaganda, logistics, strategy</a></h2>
 <p><em>2027-01-08 through 2027-12-31. Fifty-two sessions.</em></p>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr>
-</thead>
-<tbody>
+<div class="table-wrapper"><table><thead><tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr></thead><tbody>
 <tr><td>1</td><td>2027-01-08</td><td>Money: the ledger you already keep</td><td>Reconcile last month to the penny; find three leaks</td><td>three leaks named with a fix each</td></tr>
-<tr><td>2</td><td>2027-01-15</td><td>Budget as a plan, not a mood</td><td>Write the year’s budget; compare to actual</td><td>variance under 10% on the big three lines</td></tr>
+<tr><td>2</td><td>2027-01-15</td><td>Budget as a plan, not a mood</td><td>Write the year's budget; compare to actual</td><td>variance under 10% on the big three lines</td></tr>
 <tr><td>3</td><td>2027-01-22</td><td>Tax: what you owe, when, and the paperwork</td><td>Read the forms; build a folder that answers an audit</td><td>a folder a stranger could navigate</td></tr>
 <tr><td>4</td><td>2027-01-29</td><td>Insurance: what it covers and what it does not</td><td>Read the policy; write the exclusions down</td><td>five exclusions you did not know</td></tr>
 <tr><td>5</td><td>2027-02-05</td><td>Debt and interest: the arithmetic of being poor</td><td>Calculate the true cost of every balance</td><td>one balance eliminated or refinanced</td></tr>
@@ -519,7 +471,7 @@ know.</li>
 <tr><td>11</td><td>2027-03-19</td><td>Reputation: the compounding asset</td><td>List what you want to be known for; check the evidence</td><td>one gap between claim and evidence</td></tr>
 <tr><td>12</td><td>2027-03-26</td><td>Networks: the hundred people who matter</td><td>Build the list; classify by reciprocity</td><td>a list with twenty live contacts</td></tr>
 <tr><td>13</td><td>2027-04-02</td><td>Politics: coalitions in a small town</td><td>Map three local decisions and who moved them</td><td>a map of one decision</td></tr>
-<tr><td>14</td><td>2027-04-09</td><td>Bureaucracy: the terrain and the paths</td><td>Learn one office’s actual process end to end</td><td>you can describe the path without notes</td></tr>
+<tr><td>14</td><td>2027-04-09</td><td>Bureaucracy: the terrain and the paths</td><td>Learn one office's actual process end to end</td><td>you can describe the path without notes</td></tr>
 <tr><td>15</td><td>2027-04-16</td><td>Propaganda: the four moves</td><td>Study one framework; find it in three articles</td><td>three examples, annotated</td></tr>
 <tr><td>16</td><td>2027-04-23</td><td>Fear as a product: the stampede model</td><td>Read your own notes; test the model on one campaign</td><td>a written test with the evidence</td></tr>
 <tr><td>17</td><td>2027-04-30</td><td>Media literacy: the source, the span, the incentive</td><td>Take three claims; trace each to its origin</td><td>three claims traced or abandoned</td></tr>
@@ -547,7 +499,7 @@ know.</li>
 <tr><td>39</td><td>2027-10-01</td><td>The annual audit: relationships and reputation</td><td>List who you owe, and what</td><td>three debts paid or scheduled</td></tr>
 <tr><td>40</td><td>2027-10-08</td><td>Reading week: the strategy shelf</td><td>Read one book properly; write one page</td><td>a page with the argument, not a summary</td></tr>
 <tr><td>41</td><td>2027-10-15</td><td>The wargame: next quarter</td><td>Play it twice; write the branches</td><td>a page with two plans and a trigger for each</td></tr>
-<tr><td>42</td><td>2027-10-22</td><td>The accounting of attention</td><td>Tally the week’s hours by category</td><td>one category cut by half</td></tr>
+<tr><td>42</td><td>2027-10-22</td><td>The accounting of attention</td><td>Tally the week's hours by category</td><td>one category cut by half</td></tr>
 <tr><td>43</td><td>2027-10-29</td><td>The one-page plan for the year</td><td>Whole life on one page: hours, money, commitments</td><td>a page that fits on the wall</td></tr>
 <tr><td>44</td><td>2027-11-05</td><td>Teaching it: explain the terrain to someone</td><td>Teach one strategy idea to one person</td><td>they can apply it to their own week</td></tr>
 <tr><td>45</td><td>2027-11-12</td><td>The deload: no new inputs</td><td>No reading, no planning; just the ledger</td><td>you did not buy anything for a week</td></tr>
@@ -555,21 +507,15 @@ know.</li>
 <tr><td>47</td><td>2027-11-26</td><td>Contracts: the three clauses that matter</td><td>Read one contract properly; mark scope, term, and exit</td><td>three clauses understood, one renegotiated</td></tr>
 <tr><td>48</td><td>2027-12-03</td><td>Reading a balance sheet in twenty minutes</td><td>Take one public company; find its three weakest numbers</td><td>three numbers, correctly read</td></tr>
 <tr><td>49</td><td>2027-12-10</td><td>Status in a small room: the cost of being right</td><td>Review three arguments you won; price them</td><td>one apology made, or one deliberately withheld</td></tr>
-<tr><td>50</td><td>2027-12-17</td><td>The quiet ledger: attention spent</td><td>Tally a week’s hours by what you actually chose</td><td>one hour reclaimed and reassigned</td></tr>
-<tr><td>51</td><td>2027-12-24</td><td>Choose the year’s thread</td><td>One system, one question, one measurement</td><td>three named</td></tr>
+<tr><td>50</td><td>2027-12-17</td><td>The quiet ledger: attention spent</td><td>Tally a week's hours by what you actually chose</td><td>one hour reclaimed and reassigned</td></tr>
+<tr><td>51</td><td>2027-12-24</td><td>Choose the year's thread</td><td>One system, one question, one measurement</td><td>three named</td></tr>
 <tr><td>52</td><td>2027-12-31</td><td>The 2028 operating plan: hours, money, commitments</td><td>One page: what gets the hours, what gets cut, what gets no decision until March</td><td>a page that fits on the wall, dated</td></tr>
-</tbody>
-</table>
+</tbody></table>
 </div>
-<hr>
+<hr />
 <h2 id="sat--qigong-yoga-breathwork-healing-sleep-recovery-rest"><a class="header" href="#sat--qigong-yoga-breathwork-healing-sleep-recovery-rest">Sat — Qigong, yoga, breathwork, healing, sleep, recovery, rest</a></h2>
 <p><em>2027-01-09 through 2028-01-01. Fifty-two sessions.</em></p>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr>
-</thead>
-<tbody>
+<div class="table-wrapper"><table><thead><tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr></thead><tbody>
 <tr><td>1</td><td>2027-01-09</td><td>Standing: zhan zhuang, the basic posture</td><td>20 minutes standing, 5 in the morning, 5 at night</td><td>you can stand 20 minutes without shifting</td></tr>
 <tr><td>2</td><td>2027-01-16</td><td>The eight brocades (ba duan jin)</td><td>Learn all eight; practise slowly twice</td><td>the sequence from memory</td></tr>
 <tr><td>3</td><td>2027-01-23</td><td>The six healing sounds</td><td>One sound per day; note the effect</td><td>six sounds, six notes</td></tr>
@@ -620,19 +566,17 @@ know.</li>
 <tr><td>48</td><td>2027-12-04</td><td>Set the 2028 recovery baseline</td><td>Record sleep hours, breaths per minute, pain, mobility reach: the numbers January will beat</td><td>four numbers written down</td></tr>
 <tr><td>49</td><td>2027-12-11</td><td>Breath: the seated retention test, safe</td><td>Measure comfortable breath-hold, seated, never in water, no strain</td><td>a number, and no dizziness</td></tr>
 <tr><td>50</td><td>2027-12-18</td><td>Sleep: the dark room and the wake-time audit</td><td>Check blackout, temperature, and seven days of wake times</td><td>seven identical wake times logged</td></tr>
-<tr><td>51</td><td>2027-12-25</td><td>Choose the year’s thread</td><td>One practice, one measure, one commitment</td><td>three named</td></tr>
+<tr><td>51</td><td>2027-12-25</td><td>Choose the year's thread</td><td>One practice, one measure, one commitment</td><td>three named</td></tr>
 <tr><td>52</td><td>2028-01-01</td><td>Plan the 2028 practice: daily minimums and monthly checkpoints</td><td>Write the daily floor and the twelve checkpoints, dated</td><td>twelve dated checkpoints, one floor</td></tr>
-</tbody>
-</table>
+</tbody></table>
 </div>
-
                     </main>
 
                     <nav class="nav-wrapper" aria-label="Page navigation">
                         <!-- Mobile navigation buttons -->
 
                             <a rel="next prefetch" href="nested/Roadmap.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
-                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                                <i class="fa fa-angle-right"></i>
                             </a>
 
                         <div style="clear: both"></div>
@@ -643,17 +587,11 @@ know.</li>
             <nav class="nav-wide-wrapper" aria-label="Page navigation">
 
                     <a rel="next prefetch" href="nested/Roadmap.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
-                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                        <i class="fa fa-angle-right"></i>
                     </a>
             </nav>
 
         </div>
-
-        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
-        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
-        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
-        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
-        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
 
         <!-- Livereload script (if served using the cli tool) -->
         <script>
@@ -673,21 +611,21 @@ know.</li>
         </script>
 
 
+
         <script>
             window.playground_copyable = true;
         </script>
 
 
-        <script src="elasticlunr-ef4e11c1.min.js"></script>
-        <script src="mark-09e88c2c.min.js"></script>
-        <script src="searcher-09f2665d.js"></script>
+        <script src="elasticlunr.min.js"></script>
+        <script src="mark.min.js"></script>
+        <script src="searcher.js"></script>
 
-        <script src="clipboard-1626706a.min.js"></script>
-        <script src="highlight-abc7f01d.js"></script>
-        <script src="book-609e4cb8.js"></script>
+        <script src="clipboard.min.js"></script>
+        <script src="highlight.js"></script>
+        <script src="book.js"></script>
 
         <!-- Custom JS scripts -->
-
 
 
     </div>
