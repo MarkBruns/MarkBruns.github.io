@@ -37,7 +37,19 @@ That claim needs to be stated plainly, because the folklore of bag work points t
 
 **Structure of the paper:** the instrument (§2–§4), the eight limbs and how each one measures something (§5–§9), the measurement and calibration system including what the bag verifies about the other five days (§10), the programme (§11–§13), the cautions (§14), the research (§14), and the conclusion (§15).
 
-### 1.2 The empty bar: the doctrine the rest of this paper obeys
+### 1.1b The three refusals
+
+**This is not a competition programme, and there is never an excuse for punching, kicking or hurting anyone.**
+
+| The refusal | What it forbids | What replaces it |
+|---|---|---|
+| **We do not compete** | no fight, no bout, no opponent, no "sparring hard to see"; the bag has no opinion and cannot be beaten | a card of six numbers, once a month |
+| **Never an excuse to hurt anyone** | not in a round, not with a partner, not "to see if it works", not because the drill is hard; a bag is not a person and does not license a habit | the tap, the stop word, the release |
+| **We measure first, as we train** | no session without a number; no increase in force without a gate | the calibration set (§10.2) and the governor (§10.4) |
+
+**Stated at the head of every section and drilled like any technique**, because a rule stated once is read as decoration, and a rule a man has said out loud nine times is one he can hear in a tired round.
+
+### 1.3 The empty bar: the doctrine the rest of this paper obeys
 
 **Nobody starts a barbell programme with a working weight. You put the empty bar in your hands and you learn the movement.** Force can always be added later; so can reps; nothing that has been built into a habit can be subtracted later. Every strike in this paper is trained the same way, and the order is not negotiable:
 
@@ -98,6 +110,8 @@ A hanging bag is a pendulum with a compressible surface. Mass determines what a 
 | Clinch back | the bag is a heavy body that never grips, never pummels, never sweeps |
 
 **The honest claim:** the bag is the best instrument for **strike mechanics, speed, combination fluency, kick-and-knee conditioning and rhythm**, and a poor instrument for **defence, distance and the clinch exchange**. Everything below respects that line.
+> **Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.**
+
 
 ### 2.4 Shadow work: the first instrument, and it is not a warm-up
 
@@ -328,6 +342,8 @@ A roundhouse is a **rotation of the support foot, hips and shoulders**, delivere
 | Balance under fatigue | moderate | **high** |
 
 **This is the argument for the whole article.** A bag round built of kicks and knees is a full-body conditioning set that also trains balance, and balance is the quality that decides whether an old man breaks a hip.
+> **Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.**
+
 
 ### 6.4 Kickboxing: three schools, three rhythms
 

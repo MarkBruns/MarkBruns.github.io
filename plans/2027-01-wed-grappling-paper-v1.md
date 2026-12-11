@@ -32,6 +32,19 @@ That sentence governs everything below. It means:
 
 **And one honest admission, up front:** at 67 the risk calculus of live grappling is real. The paper does not pretend otherwise. It manages that risk with a partner rule (§10), a tap rule (§9), an exclusion list (§10.4) and a stage gate that no bad week can argue with (§4). What it does not do is pretend that the safest option is the one that leaves a man unable to get off the floor — because that man's fall is not a training risk, it is a certainty with a date.
 
+**This is not a competition programme, and there is never an excuse for hurting anyone.**
+
+That sentence is repeated in this paper on purpose — at the start of every section, in the margin of every drill, in the mouth of the coach, in the head of the practitioner. It is not a disclaimer appended to keep a reader comfortable. It is the operating rule, and it has three parts:
+
+| The refusal | What it forbids | What it replaces |
+|---|---|---|
+| **We do not compete** | no tournament, no belt as a goal, no rank as a measure, no opponent | a card of six numbers, once a month |
+| **There is never an excuse for punching, kicking or hurting anyone** | not in training, not with a partner, not in a scenario, not "just to see", not because the drill is hard | the tap, the stop word, the release |
+| **We measure first, as we train** | no session without a number, no increase without a gate, no story about "how it felt" | the calibration set (§5) and the governor (§8) |
+
+**Why the repetition is deliberate.** A paper states a rule once and a man reads it as decoration. A rule that appears at the head of every section is a rule that a man cannot get past, and by week six it is the sentence he hears when he is tired and a partner's arm is in his hands. **The repetition is the training.**
+
+
 ### 1.1 Why Wednesday cannot be replaced by anything else in the week
 
 | Capacity | Bag (Mon) | Mat (Wed) | Why the mat is the only teacher |
@@ -84,6 +97,9 @@ Wednesday's instrument is not the mat. It is **another person's weight, time, an
 | **Measure from a video** | it can, but the video lies about pressure; only the partner knows |
 | **Replace a teacher** | this is one of the two areas of the week that needs instruction before it is safe — the paper says so and means it |
 
+> **Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.**
+
+
 ---
 
 ## 3. The eight channels
@@ -102,6 +118,9 @@ The Monday paper's first version failed because it trained the hands and called 
 | 8 | **Falls** | breakfall quality, 10 reps, no head contact | untrained falling is how hips break |
 
 **Why the order matters:** channels 1, 2 and 8 can all be trained alone, at 04:30, in a cold room, with no partner and no class. Channels 3–6 need a body. Channel 7 needs a body and a clock. **A paper that only has the last four is a paper that stops when the class stops.**
+
+> **Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.**
+
 
 ---
 
@@ -135,6 +154,9 @@ Same doctrine as Monday's bag paper, because it is not a bag doctrine but a trai
 | **The fix** | a 20-minute solo floor session that cannot be skipped | the partner rule (§10.3) and the stage gate (§4) |
 
 **And the specific Wednesday version of Mr. Tough Guy:** choosing the partner who will make you look good. The paper's rule is the reverse — **the partner is chosen by the drill, not by the ego** — and it is written here because that single sentence prevents more injuries at 67 than the entire technique section.
+
+> **Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.**
+
 
 ---
 
@@ -185,6 +207,9 @@ A class is organised for the average student, and the average student is 28. Tha
 
 **The ratio to aim for:** one class a week, one calibration set a month, and **four minutes a day of solo floor work** — every day, including Thursday and Friday, because the skill being trained is the one that has to be there on the day of the fall.
 
+> **Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.**
+
+
 ---
 
 ## 6. Body awareness: what the floor makes you feel
@@ -230,6 +255,9 @@ This is the argument for doing mat work at all, and it is the same argument the 
 | Everything fine, Monday's RPE 8 | **the week's load is wrong at source** | not that recovery failed |
 
 **The cross-link that closes the loop:** Sunday's Sabbath, Saturday's sleep and Saturday's standing are what make Monday's rounds and Wednesday's rounds survivable. **A Wednesday paper that does not cite Saturday is measuring a debt it did not take out.**
+
+> **Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.**
+
 
 ---
 
@@ -281,6 +309,9 @@ Every submission taught on this day is subordinate to one skill: **the ability t
 
 **For a 67-year-old this is not etiquette, it is risk management.** Joints at this age have less margin between "uncomfortable" and "six weeks off", and the tap is the only instrument that measures that margin in real time.
 
+> **Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.**
+
+
 ---
 
 ## 10. Cautions at 67
@@ -321,6 +352,9 @@ Written as a rule because it prevents more injuries than every technique in the 
 4. **A partner who does not tap, does not get locked.** A man who will not tap is a man who will not be told; train around him.
 5. **One partner per session for the calibration, many for the class.** Variety is good for skill and fatal for measurement.
 
+> **Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.**
+
+
 ### 10.4 The exclusion list
 
 Not "advanced", not "later" — **excluded from this paper for a 67-year-old:** neck cranks, heel hooks, inverted guards, flying submissions, throws onto a hard surface, standing up while entangled, and any live round in the first four weeks of a cycle. The list is short, it is absolute, and it is the price of doing this into the eighties.
@@ -340,6 +374,19 @@ A class is not a negotiation, but the first conversation sets the whole year. Fi
 5. **"Tell me when my posture is bad. I would rather be corrected than complimented."**
 
 **Why the script exists:** most injuries in a class at 67 come from an unstated mismatch of goals — the coach is preparing athletes, and the older student is buying independence, and neither has said so. Five sentences prevents six months of misalignment, and it costs a man nothing but the appearance of humility, which he needs anyway.
+
+### 10.7 What to say when a partner escalates
+
+Written out because the rule needs words, and the words need practice. Four sentences, in order, no shouting, no drama:
+
+| Situation | What to say | What to do |
+|---|---|---|
+| Someone is going too hard | **"We're not competing here. Let's slow down."** | reduce to 50% and stay there |
+| A submission is being forced | **"I'm tapping. That's a tap."** | stop, reset, no discussion mid-round |
+| A partner does not tap | **"I'm letting go. This one isn't happening."** | release, disengage, choose another partner next time |
+| Someone wants to "see if it works" | **"Not with me. There's no excuse for hurting anyone in this room."** | sit out the drill |
+
+**These four sentences are part of the training, and they are drilled like any technique** — said out loud, in practice, until they are available under load. A man who can only say them afterwards has learned them too late.
 
 ---
 
@@ -427,6 +474,9 @@ Two deloads, one hard mat day a week, four minutes daily. The pattern is Monday'
 | **Injured knee** | solo upper-body frames, seated guard movement, breath work | the vocabulary, without the load |
 
 **The point of the table:** the day never has zero. A man who trains Wednesday for fifty weeks and skips the four weeks when life intervened has trained forty-six weeks; a man who requires a class has trained thirty.
+
+> **Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.**
+
 
 ---
 
@@ -519,6 +569,9 @@ Numbered by channel so that a session can be assembled by calling numbers, which
 
 **P5 is the drill the whole paper exists to produce:** a man on the ground, unhurt, standing up in under ten seconds.
 
+> **Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.**
+
+
 ---
 
 ## 13. The technique spine, kept short on purpose
@@ -551,6 +604,9 @@ Because a fall does not happen in one position, the paper teaches five ways up a
 ### 13.3 What the technique sections deliberately do not include
 
 Sweeps at speed, leg locks, inverted positions, standing throws, and any sequence longer than three movements. **Every one of them is a stage-4 activity with a partner who has been told what is happening, and none of them buys the thing this paper is buying.** The omission is the paper's discipline, not its ignorance.
+
+> **Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.**
+
 
 ---
 
@@ -594,6 +650,7 @@ Some of it is. The ground is where an untrained man is most dangerous to himself
 
 ### 14.8 Uncertain: whether mat work slows the loss of get-up capacity beyond general training
 
+
 Nothing in the literature isolates grappling from general strength-and-balance training in older adults, and the honest position is that it is open. The prediction this paper makes is narrow and testable: **twelve weeks of the programme in §11.2 should reduce stand-up time by 15% and increase posture-hold time by 20%, and should not change maximal grip strength** (which is Thursday's channel). If grip also improves, Wednesday is leaking into Thursday's measurement and the calibration needs tightening.
 
 ---
@@ -605,6 +662,10 @@ Nothing in the literature isolates grappling from general strength-and-balance t
 The paper's claim is narrow, and it is the same claim Monday's paper makes about the bag: **the mat is an instrument, and what it measures is capacity that cannot be faked.** Stand-up time. Room-cross time. Escapes under resistance. Breaths per minute while compressed. A posture held for a minute. A breakfall with no head contact. Six numbers, once a month, on the same mat, with the same partner where possible.
 
 And the doctrine is the empty bar, for the same reason it is the empty bar on Monday: **the mechanics are bought slowly or they are not bought at all.** Solo first, then a cooperative partner, then resistance, then live rounds — with the tap drilled before the lock, the release drilled as seriously as the hold, and the partner chosen by the drill rather than by the ego.
+
+> **Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.**
+
+That is the whole doctrine, and it is repeated in this paper nine times because a rule stated once is read as decoration. **We do not compete.** There is no tournament on the calendar, no bracket, no opponent, no belt that would make this paper successful. **There is never an excuse for punching, kicking or hurting anyone** — not in a drill, not in a round, not in a scenario, not because the partner is heavier, not because the man is tired, not because someone's pride is on the line. And **we measure first, as we train**: the network of numbers in §5 is not an audit after the fact, it is the method itself.
 
 **The purpose, one last time, so the paper cannot be mistaken for a sport:** twenty more years of getting up — from the floor, from a chair, from a fall, from the ground in a wet yard in February — without a hand from anyone, and without fear. A blue belt is a certificate. A seven-second stand-up is a life.
 

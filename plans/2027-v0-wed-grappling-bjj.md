@@ -25,6 +25,9 @@ The bag paper could say, honestly, that the bag is not where a man becomes dange
 | **1. What this instrument is for** | not a competition career, not a belt, not a fantasy of dominance; it is fall survival plus the base that makes Monday and Thursday work |
 | **2. The instrument** | a partner's weight, a mat, a wall, a timer — and the partner's cooperation is a measurement artifact to be controlled |
 | **3. The eight channels** | §3 below |
+
+**Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.** This is stated at the head of every section of the paper and drilled like a technique — a rule stated once is read as decoration.
+
 | **4. Doctrine** | the empty bar: shrimp before sweep, stand-up before submission |
 | **5. Calibration set** | §5 |
 | **6. Body awareness** | spine position, breath under load, the moment panic starts |

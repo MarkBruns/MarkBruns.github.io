@@ -26,6 +26,9 @@ Two things make this day dangerous to write about, and both are named here so th
 | **1. What this instrument is for** | repair, not transcendence; sleep, breath, tissue, silence |
 | **2. The instrument** | the floor, the clock, the nose, the bed — and a notebook |
 | **3. The eight channels** | §3 |
+
+**Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.** This is stated at the head of every section of the paper and drilled like a technique — a rule stated once is read as decoration.
+
 | **4. Doctrine** | empty bar: five minutes of standing, one sound, one breath count |
 | **5. Calibration set** | §5 |
 | **6. Body awareness** | interoception is the whole subject; this day's version of §3.5 |

@@ -25,6 +25,9 @@ Thursday is the day the word **restraint** does its work. It is not a locks coll
 | **1. What this instrument is for** | grip capacity, restraint, release, and the law — not locks |
 | **2. The instrument** | a dynamometer (cheap), a hanging bar, a partner, a log |
 | **3. The eight channels** | §3 |
+
+**Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.** This is stated at the head of every section of the paper and drilled like a technique — a rule stated once is read as decoration.
+
 | **4. Doctrine** | empty bar: measure before you manipulate; cooperate before you resist |
 | **5. Calibration set** | §5 |
 | **6. Body awareness** | hand and forearm sensation, the moment of over-tightening |

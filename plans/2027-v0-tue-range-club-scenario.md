@@ -26,6 +26,9 @@ Monday's paper worked because a bag is a passive instrument that cannot lie and 
 | **1. What this instrument is for** | names the day's job, and the three things it is not | not a tactical fantasy, not a competition, not a substitute for instruction |
 | **2. The instrument** | physics/limits, set-up in numbers | target, timer, berm, safety architecture |
 | **3. The eight channels** | enumerates what is measured | see §3 below; this is where v1 fails |
+
+**Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.** This is stated at the head of every section of the paper and drilled like a technique — a rule stated once is read as decoration.
+
 | **4. Doctrine** | the "empty bar" for this day | dry, slow, inert, one variable at a time |
 | **5. Calibration set** | fixed monthly protocol with numbers | see §5 |
 | **6. Body awareness** | what the day makes you feel | muzzle discipline, trigger feel, sympathetic arousal |

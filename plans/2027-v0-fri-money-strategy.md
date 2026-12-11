@@ -23,6 +23,9 @@ Friday's job is not to make him richer. **Friday decides whether the other five 
 | **1. What this instrument is for** | affordability, allocation, decision quality — not wealth, not status |
 | **2. The instrument** | the ledger, the decision journal, the calendar, the price list |
 | **3. The eight channels** | §3 |
+
+**Not a competition programme. Never an excuse for hurting anyone. We measure first, as we train.** This is stated at the head of every section of the paper and drilled like a technique — a rule stated once is read as decoration.
+
 | **4. Doctrine** | empty bar: reconcile to the penny before any strategy |
 | **5. Calibration set** | §5 |
 | **6. Body awareness** | the felt sense of a decision: urgency, envy, boredom, fear |
