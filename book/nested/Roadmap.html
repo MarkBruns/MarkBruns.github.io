@@ -12,21 +12,20 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="theme-color" content="#ffffff">
 
-        <link rel="icon" href="../favicon.svg">
-        <link rel="shortcut icon" href="../favicon.png">
-        <link rel="stylesheet" href="../css/variables.css">
-        <link rel="stylesheet" href="../css/general.css">
-        <link rel="stylesheet" href="../css/chrome.css">
-        <link rel="stylesheet" href="../css/print.css" media="print">
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
 
         <!-- Fonts -->
-        <link rel="stylesheet" href="../FontAwesome/css/font-awesome.css">
-        <link rel="stylesheet" href="../fonts/fonts.css">
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
 
         <!-- Highlight.js Stylesheets -->
-        <link rel="stylesheet" id="highlight-css" href="../highlight.css">
-        <link rel="stylesheet" id="tomorrow-night-css" href="../tomorrow-night.css">
-        <link rel="stylesheet" id="ayu-highlight-css" href="../ayu-highlight.css">
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
 
         <!-- Custom theme stylesheets -->
 
@@ -36,12 +35,24 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-8555180a.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc.js"></script>
+        <script src="../toc-1cd264ee.js"></script>
     </head>
     <body>
-    <div id="body-container">
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
         <!-- Work around some values being stored in localStorage wrapped in quotes -->
         <script>
             try {
@@ -70,56 +81,59 @@
             html.classList.add("js");
         </script>
 
-        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
 
         <!-- Hide / unhide sidebar before it is displayed -->
         <script>
             let sidebar = null;
-            const sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
             if (document.body.clientWidth >= 1080) {
                 try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
                 sidebar = sidebar || 'visible';
             } else {
                 sidebar = 'hidden';
+                sidebar_toggle.checked = false;
             }
-            sidebar_toggle.checked = sidebar === 'visible';
-            html.classList.remove('sidebar-visible');
-            html.classList.add("sidebar-" + sidebar);
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
         </script>
 
-        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
             <!-- populated by js -->
             <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
             <noscript>
                 <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
             </noscript>
-            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
                 <div class="sidebar-resize-indicator"></div>
             </div>
         </nav>
 
-        <div id="page-wrapper" class="page-wrapper">
+        <div id="mdbook-page-wrapper" class="page-wrapper">
 
             <div class="page">
-                <div id="menu-bar-hover-placeholder"></div>
-                <div id="menu-bar" class="menu-bar sticky">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
                     <div class="left-buttons">
-                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
-                            <i class="fa fa-bars"></i>
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
                         </label>
-                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
-                            <i class="fa fa-paint-brush"></i>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
                         </button>
-                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
-                            <li role="none"><button role="menuitem" class="theme" id="default_theme">Auto</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
                         </ul>
-                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
-                            <i class="fa fa-search"></i>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
                         </button>
                     </div>
 
@@ -127,62 +141,73 @@
 
                     <div class="right-buttons">
                         <a href="../print.html" title="Print this book" aria-label="Print this book">
-                            <i id="print-button" class="fa fa-print"></i>
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
                         </a>
 
                     </div>
                 </div>
 
-                <div id="search-wrapper" class="hidden">
-                    <form id="searchbar-outer" class="searchbar-outer">
-                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
                     </form>
-                    <div id="searchresults-outer" class="searchresults-outer hidden">
-                        <div id="searchresults-header" class="searchresults-header"></div>
-                        <ul id="searchresults">
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
                         </ul>
                     </div>
                 </div>
 
                 <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
                 <script>
-                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
-                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
-                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
                         link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
                     });
                 </script>
 
-                <div id="content" class="content">
+                <div id="mdbook-content" class="content">
                     <main>
                         <h1 id="roadmap"><a class="header" href="#roadmap">Roadmap</a></h1>
 <h1 id="the-agentic-basb-architect-a-100-day-plan-for-ai-driven-personal-knowledge-management"><a class="header" href="#the-agentic-basb-architect-a-100-day-plan-for-ai-driven-personal-knowledge-management"><strong>The Agentic BASB Architect: A 100-Day Plan for AI-Driven Personal Knowledge Management</strong></a></h1>
 <h2 id="introduction-the-shift-to-agentic-development"><a class="header" href="#introduction-the-shift-to-agentic-development"><strong>Introduction: The Shift to Agentic Development</strong></a></h2>
-<p>This 100-day plan outlines a comprehensive journey to overhaul a Personal Knowledge Management (PKM) system, leveraging the power of agentic AI. This endeavor is framed not as a traditional software project but as a practical immersion into a new paradigm: agentic software development.1 The traditional, imperative model of programming, where a developer explicitly defines every instruction, is giving way to an autonomous model. In this new approach, the developer's role evolves from that of a programmer to an</p>
+<p>This 100-day plan outlines a comprehensive journey to overhaul a Personal Knowledge Management (PKM) system, leveraging the power of agentic AI. This endeavor is framed not as a traditional software project but as a practical immersion into a new paradigm: agentic software development.1 The traditional, imperative model of programming, where a developer explicitly defines every instruction, is giving way to an autonomous model. In this new approach, the developer’s role evolves from that of a programmer to an</p>
 <p><strong>AI Conductor</strong> or <strong>System Architect</strong>. The primary task becomes defining high-level goals, establishing objectives, and setting appropriate boundaries within which an intelligent agent can operate autonomously to determine the specific implementation path.3</p>
 <p>The success of this 100-day project is contingent upon mastering the art of high-level task decomposition and fostering effective human-AI collaboration. This plan serves as a curriculum for that mastery, using the construction of a world-class PKM system as the practical application. The agentic assistant, exemplified by the open-source Cline extension for VS Code, will not merely assist with code completion but will function as an active development partner, capable of creating files, running terminal commands, and executing complex, multi-step tasks with a degree of autonomy.2</p>
-<p>The technology stack has been selected to create a cohesive, integrated ecosystem where each component serves a distinct strategic purpose. Cline acts as the agentic engine, VS Code provides the integrated development environment (IDE), and GitHub serves as the platform for version control, continuous integration/continuous deployment (CI/CD), and project management. The PKM itself will be built upon mdBook, a static site generator implemented in Rust, with the FOAM extension's conventions providing the framework for creating a networked knowledge graph.6 Extensibility will be achieved through Rust for high-performance</p>
+<p>The technology stack has been selected to create a cohesive, integrated ecosystem where each component serves a distinct strategic purpose. Cline acts as the agentic engine, VS Code provides the integrated development environment (IDE), and GitHub serves as the platform for version control, continuous integration/continuous deployment (CI/CD), and project management. The PKM itself will be built upon mdBook, a static site generator implemented in Rust, with the FOAM extension’s conventions providing the framework for creating a networked knowledge graph.6 Extensibility will be achieved through Rust for high-performance</p>
 <p>mdBook preprocessors and Python for its rich ecosystem of data science and AI libraries. This strategic alignment of technologies is detailed in the table below.</p>
-<div class="table-wrapper"><table><thead><tr><th style="text-align: left">Component</th><th style="text-align: left">Category</th><th style="text-align: left">Strategic Role in Project</th></tr></thead><tbody>
-<tr><td style="text-align: left"><strong>Cline</strong></td><td style="text-align: left">Agentic Coding Assistant</td><td style="text-align: left">The core "builder" that autonomously executes development tasks based on high-level prompts.4</td></tr>
-<tr><td style="text-align: left"><strong>VS Code</strong></td><td style="text-align: left">Integrated Development Environment</td><td style="text-align: left">The central "workshop" where all development, agent interaction, and debugging occurs.5</td></tr>
-<tr><td style="text-align: left"><strong>GitHub</strong></td><td style="text-align: left">Collaboration &amp; CI/CD Platform</td><td style="text-align: left">The "scaffolding" for version control (Repo), automated deployment (Pages, Actions), and task management (Projects).11</td></tr>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th style="text-align: left">Component</th><th style="text-align: left">Category</th><th style="text-align: left">Strategic Role in Project</th></tr>
+</thead>
+<tbody>
+<tr><td style="text-align: left"><strong>Cline</strong></td><td style="text-align: left">Agentic Coding Assistant</td><td style="text-align: left">The core “builder” that autonomously executes development tasks based on high-level prompts.4</td></tr>
+<tr><td style="text-align: left"><strong>VS Code</strong></td><td style="text-align: left">Integrated Development Environment</td><td style="text-align: left">The central “workshop” where all development, agent interaction, and debugging occurs.5</td></tr>
+<tr><td style="text-align: left"><strong>GitHub</strong></td><td style="text-align: left">Collaboration &amp; CI/CD Platform</td><td style="text-align: left">The “scaffolding” for version control (Repo), automated deployment (Pages, Actions), and task management (Projects).11</td></tr>
 <tr><td style="text-align: left"><strong>mdBook</strong></td><td style="text-align: left">Static Knowledge Base Generator</td><td style="text-align: left">The foundational technology for creating a modern, searchable, and web-accessible book from Markdown files.6</td></tr>
 <tr><td style="text-align: left"><strong>FOAM</strong></td><td style="text-align: left">Note-Linking Framework</td><td style="text-align: left">The conceptual model and syntax ([[wikilinks]]) for creating a networked, Zettelkasten-style knowledge graph.7</td></tr>
-<tr><td style="text-align: left"><strong>Rust</strong></td><td style="text-align: left">Systems Programming Language</td><td style="text-align: left">The language for building high-performance, custom mdBook preprocessors to extend the PKM's core functionality.13</td></tr>
-<tr><td style="text-align: left"><strong>Python</strong></td><td style="text-align: left">Data Science &amp; Scripting Language</td><td style="text-align: left">The language for advanced features like Natural Language Processing (NLP), search indexing, and extending Cline's capabilities via MCP.16</td></tr>
+<tr><td style="text-align: left"><strong>Rust</strong></td><td style="text-align: left">Systems Programming Language</td><td style="text-align: left">The language for building high-performance, custom mdBook preprocessors to extend the PKM’s core functionality.13</td></tr>
+<tr><td style="text-align: left"><strong>Python</strong></td><td style="text-align: left">Data Science &amp; Scripting Language</td><td style="text-align: left">The language for advanced features like Natural Language Processing (NLP), search indexing, and extending Cline’s capabilities via MCP.16</td></tr>
 <tr><td style="text-align: left"><strong>OpenRouter</strong></td><td style="text-align: left">LLM API Gateway</td><td style="text-align: left">A unified interface to access a wide variety of Large Language Models (LLMs), enabling flexibility and cost management.5</td></tr>
 <tr><td style="text-align: left"><strong>Docker</strong></td><td style="text-align: left">Containerization Platform</td><td style="text-align: left">A tool to create a reproducible development and build environment, ensuring consistency and simplifying setup.20</td></tr>
 <tr><td style="text-align: left"><strong>Google Jules</strong></td><td style="text-align: left">Comparative Agentic Platform</td><td style="text-align: left">An alternative agentic system for a comparative analysis of different development workflows and architectures.22</td></tr>
 <tr><td style="text-align: left"><strong>Modular Platform</strong></td><td style="text-align: left">High-Performance AI Platform</td><td style="text-align: left">An exploratory platform (including Mammoth, Mojo, MAX) for investigating future performance optimizations for AI/ML tasks.24</td></tr>
-</tbody></table>
+</tbody>
+</table>
 </div>
 <h2 id="phase-i-foundations-and-environment-setup-days-1-20"><a class="header" href="#phase-i-foundations-and-environment-setup-days-1-20"><strong>Phase I: Foundations and Environment Setup (Days 1-20)</strong></a></h2>
-<p>This initial phase is dedicated to constructing a robust "mission control" for the entire 100-day project. The objective is to establish a fully automated, version-controlled, and meticulously structured environment before commencing any significant feature development. This front-loading of infrastructure work is a critical investment that ensures stability and efficiency over the long term. A key principle of this phase is to apply the tools of the project <em>to</em> the project itself, creating a virtuous cycle of learning and practical application from the very first day.</p>
+<p>This initial phase is dedicated to constructing a robust “mission control” for the entire 100-day project. The objective is to establish a fully automated, version-controlled, and meticulously structured environment before commencing any significant feature development. This front-loading of infrastructure work is a critical investment that ensures stability and efficiency over the long term. A key principle of this phase is to apply the tools of the project <em>to</em> the project itself, creating a virtuous cycle of learning and practical application from the very first day.</p>
 <h3 id="week-1-project-scaffolding-modules-1-7"><a class="header" href="#week-1-project-scaffolding-modules-1-7"><strong>Week 1: Project Scaffolding (Modules 1-7)</strong></a></h3>
 <p>The first week focuses on creating the digital skeleton of the project. This involves initializing the code repository, setting up the project management tools, and performing an initial manual deployment to understand the end-to-end process.</p>
 <h4 id="modules-1-2-github-repository-and-project-initialization"><a class="header" href="#modules-1-2-github-repository-and-project-initialization"><strong>Modules 1-2: GitHub Repository and Project Initialization</strong></a></h4>
-<p>The foundation begins with a new GitHub repository. To accelerate the setup of the PKM's structure, the project will be bootstrapped using the foam-template.7 This template provides a pre-configured VS Code workspace with recommended extensions (</p>
+<p>The foundation begins with a new GitHub repository. To accelerate the setup of the PKM’s structure, the project will be bootstrapped using the foam-template.7 This template provides a pre-configured VS Code workspace with recommended extensions (</p>
 <p>.vscode/extensions.json) and settings (.vscode/settings.json) optimized for knowledge management tasks, such as Markdown All In One and Prettier.28 Within this repository, a new</p>
 <p>mdBook project will be initialized in a dedicated /book subdirectory, creating the initial src directory and SUMMARY.md file that will house the PKM content.6</p>
 <h4 id="modules-3-5-mission-control-with-github-projects"><a class="header" href="#modules-3-5-mission-control-with-github-projects"><strong>Modules 3-5: Mission Control with GitHub Projects</strong></a></h4>
@@ -194,86 +219,86 @@
 <h4 id="modules-8-10-installing-and-configuring-cline"><a class="header" href="#modules-8-10-installing-and-configuring-cline"><strong>Modules 8-10: Installing and Configuring Cline</strong></a></h4>
 <p>The primary tool for this project, the Cline VS Code extension, will be installed from the marketplace.4 Configuration is the next critical step. An API key from OpenRouter will be generated and added to the Cline settings.5 OpenRouter serves as a powerful API gateway, providing access to a multitude of LLMs from various providers like Anthropic, Google, and OpenAI.18 Initial experiments will be conducted using different models, such as the powerful</p>
 <p>anthropic/claude-3.5-sonnet for complex tasks and the free-tier google/gemini-2.0-flash-exp:free for simpler operations, to gain an intuitive understanding of the cost-performance trade-offs inherent in different models.5</p>
-<h4 id="modules-11-14-mastering-clines-core-interactions"><a class="header" href="#modules-11-14-mastering-clines-core-interactions"><strong>Modules 11-14: Mastering Cline's Core Interactions</strong></a></h4>
-<p>Effective use of an agentic assistant requires learning its interaction patterns. This period will be spent practicing fundamental tasks. Simple, declarative prompts will be used, such as: "Create a new file named TODO.md and add three items," or "Read the README.md file and provide a one-paragraph summary." A crucial distinction to master is the difference between Cline's two primary modes: "Plan" mode, which allows for read-only exploration and task decomposition, and "Act" mode, which executes the proposed changes.33 The "Auto-approve" settings will be explored to understand the balance between the rapid, fluid experience of "vibe coding" and the safety and control of manually approving each step.33 Finally, Cline's ability to interact with the integrated terminal will be tested by instructing it to run commands like</p>
-<p>ls -R to recursively list the project's file structure, confirming its ability to observe and interact with its environment.4</p>
+<h4 id="modules-11-14-mastering-clines-core-interactions"><a class="header" href="#modules-11-14-mastering-clines-core-interactions"><strong>Modules 11-14: Mastering Cline’s Core Interactions</strong></a></h4>
+<p>Effective use of an agentic assistant requires learning its interaction patterns. This period will be spent practicing fundamental tasks. Simple, declarative prompts will be used, such as: “Create a new file named TODO.md and add three items,” or “Read the README.md file and provide a one-paragraph summary.” A crucial distinction to master is the difference between Cline’s two primary modes: “Plan” mode, which allows for read-only exploration and task decomposition, and “Act” mode, which executes the proposed changes.33 The “Auto-approve” settings will be explored to understand the balance between the rapid, fluid experience of “vibe coding” and the safety and control of manually approving each step.33 Finally, Cline’s ability to interact with the integrated terminal will be tested by instructing it to run commands like</p>
+<p>ls -R to recursively list the project’s file structure, confirming its ability to observe and interact with its environment.4</p>
 <h3 id="week-3-full-automation-with-github-actions-modules-15-20"><a class="header" href="#week-3-full-automation-with-github-actions-modules-15-20"><strong>Week 3: Full Automation with GitHub Actions (Modules 15-20)</strong></a></h3>
 <p>The final week of the foundational phase focuses on automating the entire build and deployment pipeline, transitioning from the manual process established in Week 1 to a fully autonomous CI/CD workflow. This task itself will be delegated to the agent, serving as a perfect, self-contained test of its capabilities.</p>
 <h4 id="modules-15-20-building-the-cicd-pipeline"><a class="header" href="#modules-15-20-building-the-cicd-pipeline"><strong>Modules 15-20: Building the CI/CD Pipeline</strong></a></h4>
-<p>Instead of manually authoring a YAML configuration file, a high-level, declarative prompt will be given to Cline. For example: "Create a GitHub Actions workflow file at .github/workflows/deploy.yml. This workflow must trigger on every push to the main branch. It should set up a Rust environment, install a specific version of mdBook, execute the mdbook build command, and then use the peaceiris/actions-gh-pages action to deploy the contents of the ./book/book output directory to the gh-pages branch."</p>
+<p>Instead of manually authoring a YAML configuration file, a high-level, declarative prompt will be given to Cline. For example: “Create a GitHub Actions workflow file at .github/workflows/deploy.yml. This workflow must trigger on every push to the main branch. It should set up a Rust environment, install a specific version of mdBook, execute the mdbook build command, and then use the peaceiris/actions-gh-pages action to deploy the contents of the ./book/book output directory to the gh-pages branch.”</p>
 <p>This approach forces a shift in thinking from syntactic detail to strategic intent. Cline will generate a plan and the corresponding YAML file for review and approval.12 Once the generated workflow file is committed and pushed to the</p>
-<p>main branch, the GitHub Actions runner will be triggered. The successful execution of this workflow will confirm that the site is now being built and deployed automatically. Any errors encountered in the runner's logs will be fed back to Cline for troubleshooting, further simulating a real-world human-AI collaborative debugging session. As a final step, the output.html.site-url setting in book.toml will be configured to ensure that the auto-generated 404 page links correctly within the GitHub Pages environment.11</p>
+<p>main branch, the GitHub Actions runner will be triggered. The successful execution of this workflow will confirm that the site is now being built and deployed automatically. Any errors encountered in the runner’s logs will be fed back to Cline for troubleshooting, further simulating a real-world human-AI collaborative debugging session. As a final step, the output.html.site-url setting in book.toml will be configured to ensure that the auto-generated 404 page links correctly within the GitHub Pages environment.11</p>
 <h2 id="phase-ii-core-pkm-enhancements-via-agentic-rust-development-days-21-50"><a class="header" href="#phase-ii-core-pkm-enhancements-via-agentic-rust-development-days-21-50"><strong>Phase II: Core PKM Enhancements via Agentic Rust Development (Days 21-50)</strong></a></h2>
-<p>This phase represents the core of the project, where the PKM system is actively built out with custom features. The primary method will be directing Cline to develop mdBook preprocessors in Rust. The mdBook preprocessor architecture provides an ideal "bounded decision space" for an agent to operate within.3 It has a clearly defined interface—receiving a JSON representation of the book on</p>
+<p>This phase represents the core of the project, where the PKM system is actively built out with custom features. The primary method will be directing Cline to develop mdBook preprocessors in Rust. The mdBook preprocessor architecture provides an ideal “bounded decision space” for an agent to operate within.3 It has a clearly defined interface—receiving a JSON representation of the book on</p>
 <p>stdin and returning a modified version on stdout—a specific language (Rust), and a clear build/test cycle (cargo build). This structure transforms the complex task of software engineering into a series of discrete, measurable, and agent-friendly modules, mitigating risk and making progress verifiable.13</p>
 <h3 id="week-4-introduction-to-rust-and-preprocessors-modules-21-27"><a class="header" href="#week-4-introduction-to-rust-and-preprocessors-modules-21-27"><strong>Week 4: Introduction to Rust and Preprocessors (Modules 21-27)</strong></a></h3>
 <p>Before building complex features, a foundational understanding of Rust and the preprocessor mechanism is necessary. This will be achieved by having Cline act as both a coder and a tutor.</p>
 <h4 id="modules-21-24-rust-fundamentals-through-cline"><a class="header" href="#modules-21-24-rust-fundamentals-through-cline"><strong>Modules 21-24: Rust Fundamentals through Cline</strong></a></h4>
-<p>The initial foray into Rust will be guided by the agent. A /scratch directory will be created for experimentation. Prompts will be structured to elicit both code and explanation, such as: "Create a new Rust project in /scratch named rust_basics. Write a 'Hello, World!' program. Now, modify it to read a line of text from the user and print it back. In your response, explain the concepts of let, mut, String, and the :: operator." Cline's terminal integration will be used to compile and run the code with cargo run, providing immediate feedback.</p>
-<h4 id="modules-25-27-the-preprocessor-hello-world"><a class="header" href="#modules-25-27-the-preprocessor-hello-world"><strong>Modules 25-27: The Preprocessor "Hello, World!"</strong></a></h4>
-<p>The next step is to have Cline create a skeleton mdBook preprocessor. The prompt will be specific and reference the official documentation: "Following the mdBook preprocessor development guide, create a new Rust binary crate named mdbook-nop. Implement the Preprocessor trait to create a no-op preprocessor. This program should parse the book JSON from stdin and write the unmodified book JSON back to stdout. Finally, add the necessary configuration to the project's book.toml file to enable this preprocessor".13 This establishes a working baseline for all subsequent preprocessor development.</p>
+<p>The initial foray into Rust will be guided by the agent. A /scratch directory will be created for experimentation. Prompts will be structured to elicit both code and explanation, such as: “Create a new Rust project in /scratch named rust_basics. Write a ‘Hello, World!’ program. Now, modify it to read a line of text from the user and print it back. In your response, explain the concepts of let, mut, String, and the :: operator.” Cline’s terminal integration will be used to compile and run the code with cargo run, providing immediate feedback.</p>
+<h4 id="modules-25-27-the-preprocessor-hello-world"><a class="header" href="#modules-25-27-the-preprocessor-hello-world"><strong>Modules 25-27: The Preprocessor “Hello, World!”</strong></a></h4>
+<p>The next step is to have Cline create a skeleton mdBook preprocessor. The prompt will be specific and reference the official documentation: “Following the mdBook preprocessor development guide, create a new Rust binary crate named mdbook-nop. Implement the Preprocessor trait to create a no-op preprocessor. This program should parse the book JSON from stdin and write the unmodified book JSON back to stdout. Finally, add the necessary configuration to the project’s book.toml file to enable this preprocessor”.13 This establishes a working baseline for all subsequent preprocessor development.</p>
 <h3 id="week-5-6-agentic-solution-to-the-wikilink-problem-modules-28-41"><a class="header" href="#week-5-6-agentic-solution-to-the-wikilink-problem-modules-28-41"><strong>Week 5-6: Agentic Solution to the Wikilink Problem (Modules 28-41)</strong></a></h3>
 <p>The first major feature to be implemented is support for [[wikilinks]], a cornerstone of modern networked note-taking tools like Foam and Roam Research.7</p>
 <h4 id="modules-28-35-building-the-wikilink-preprocessor"><a class="header" href="#modules-28-35-building-the-wikilink-preprocessor"><strong>Modules 28-35: Building the Wikilink Preprocessor</strong></a></h4>
-<p>This multi-step task will require iterative guidance. The initial prompt will be: "Modify the mdbook-nop preprocessor, renaming the crate to mdbook-wikilink. The goal is to parse the content of each book chapter. Use the regex crate to find all occurrences of the pattern ]. For each match, convert it into a standard Markdown link in the format (./some-note-title.md). The link destination must be a 'slugified' version of the note title (lowercase, with spaces replaced by hyphens)."</p>
+<p>This multi-step task will require iterative guidance. The initial prompt will be: “Modify the mdbook-nop preprocessor, renaming the crate to mdbook-wikilink. The goal is to parse the content of each book chapter. Use the regex crate to find all occurrences of the pattern ]. For each match, convert it into a standard Markdown link in the format (./some-note-title.md). The link destination must be a ‘slugified’ version of the note title (lowercase, with spaces replaced by hyphens).”</p>
 <p>Cline will propose a plan, which will include adding the regex crate to Cargo.toml. The user will review the generated Rust code (presented as a diff) and provide feedback. The logic will be implemented within the run method of the Preprocessor trait. The user will test the functionality by adding sample wikilinks to their markdown files and running mdbook build, inspecting the generated HTML to verify the transformation. Edge cases, such as aliased links like ], will be addressed in subsequent prompts.</p>
 <h4 id="modules-36-41-refining-and-testing-the-preprocessor"><a class="header" href="#modules-36-41-refining-and-testing-the-preprocessor"><strong>Modules 36-41: Refining and Testing the Preprocessor</strong></a></h4>
-<p>With the basic functionality working, the focus shifts to robustness and quality. A follow-up prompt will be: "The mdbook-wikilink preprocessor is functional but fragile. Enhance it with logic to check if the target file (e.g., some-note-title.md) actually exists within the src directory. If the target file is missing, the generated link should be given a specific CSS class, such as class='broken-link', to allow for distinct visual styling. Additionally, write unit tests using Rust's #[test] attribute to verify the slugification logic for various inputs." This task requires the agent to interact with the filesystem using Rust's std::path::Path module, demonstrating a more advanced capability.</p>
+<p>With the basic functionality working, the focus shifts to robustness and quality. A follow-up prompt will be: “The mdbook-wikilink preprocessor is functional but fragile. Enhance it with logic to check if the target file (e.g., some-note-title.md) actually exists within the src directory. If the target file is missing, the generated link should be given a specific CSS class, such as class=‘broken-link’, to allow for distinct visual styling. Additionally, write unit tests using Rust’s #[test] attribute to verify the slugification logic for various inputs.” This task requires the agent to interact with the filesystem using Rust’s std::path::Path module, demonstrating a more advanced capability.</p>
 <h3 id="week-7-generating-a-knowledge-graph-modules-42-50"><a class="header" href="#week-7-generating-a-knowledge-graph-modules-42-50"><strong>Week 7: Generating a Knowledge Graph (Modules 42-50)</strong></a></h3>
 <p>This week focuses on implementing two advanced PKM features: automatic backlink generation and tag indexing.14 Generating backlinks presents a unique challenge that requires a more sophisticated architecture than a single-pass preprocessor. To inject a list of backlinks into a page, the system must first have a complete map of all links across the entire book. A standard preprocessor, which processes chapters sequentially, cannot know about links from chapters it has not yet seen. The solution is a two-pass system, a classic compiler design pattern that can be orchestrated agentically.</p>
 <h4 id="modules-42-47-the-backlink-generator-two-pass-system"><a class="header" href="#modules-42-47-the-backlink-generator-two-pass-system"><strong>Modules 42-47: The Backlink Generator (Two-Pass System)</strong></a></h4>
 <p>The problem is decomposed into two distinct, agent-driven tasks:</p>
 <ol>
-<li><strong>Pass 1 (Collection):</strong> A prompt will be given to create the first preprocessor: "Create a new Rust preprocessor named mdbook-link-collector. In its run method, it must iterate through every chapter and parse the content to find all wikilinks. It should build an in-memory data structure, like a HashMap&lt;String, Vec&lt;String&gt;&gt;, that maps each link target to a list of the source file paths that link to it. After processing all chapters, this preprocessor must serialize the data structure to a JSON file named link_graph.json in the book's root directory. Crucially, this preprocessor should not modify the book's content."</li>
-<li><strong>Pass 2 (Injection):</strong> A second prompt will define the next stage: "Create a second preprocessor, mdbook-backlink-injector. In the book.toml file, ensure it is configured to run <em>after</em> the mdbook-link-collector. In its run method, it must first read and deserialize the link_graph.json file. Then, for each chapter it processes, it should look up its own path in the loaded link graph. If any backlinks are found, it must append a 'Backlinks' section to the end of the chapter's content, formatted as a Markdown list of links to the source pages."</li>
+<li><strong>Pass 1 (Collection):</strong> A prompt will be given to create the first preprocessor: “Create a new Rust preprocessor named mdbook-link-collector. In its run method, it must iterate through every chapter and parse the content to find all wikilinks. It should build an in-memory data structure, like a HashMap&lt;String, Vec&lt;String&gt;&gt;, that maps each link target to a list of the source file paths that link to it. After processing all chapters, this preprocessor must serialize the data structure to a JSON file named link_graph.json in the book’s root directory. Crucially, this preprocessor should not modify the book’s content.”</li>
+<li><strong>Pass 2 (Injection):</strong> A second prompt will define the next stage: “Create a second preprocessor, mdbook-backlink-injector. In the book.toml file, ensure it is configured to run <em>after</em> the mdbook-link-collector. In its run method, it must first read and deserialize the link_graph.json file. Then, for each chapter it processes, it should look up its own path in the loaded link graph. If any backlinks are found, it must append a ‘Backlinks’ section to the end of the chapter’s content, formatted as a Markdown list of links to the source pages.”</li>
 </ol>
 <h4 id="modules-48-50-the-tag-indexer"><a class="header" href="#modules-48-50-the-tag-indexer"><strong>Modules 48-50: The Tag Indexer</strong></a></h4>
-<p>The final feature of this phase is a tag index. The agentic task will be: "Create a new preprocessor named mdbook-tag-indexer. It must scan all markdown files for tags, which can be denoted by hashtags (e.g., #project-management) or defined in YAML frontmatter. After collecting all tags and the pages they appear on, it should generate a new virtual chapter, tags.md, and add it to the book. This new chapter should contain an alphabetized index of all tags, with each tag followed by a list of links to the corresponding pages."</p>
+<p>The final feature of this phase is a tag index. The agentic task will be: “Create a new preprocessor named mdbook-tag-indexer. It must scan all markdown files for tags, which can be denoted by hashtags (e.g., #project-management) or defined in YAML frontmatter. After collecting all tags and the pages they appear on, it should generate a new virtual chapter, tags.md, and add it to the book. This new chapter should contain an alphabetized index of all tags, with each tag followed by a list of links to the corresponding pages.”</p>
 <h2 id="phase-iii-advanced-ai-and-python-ecosystem-integration-days-51-80"><a class="header" href="#phase-iii-advanced-ai-and-python-ecosystem-integration-days-51-80"><strong>Phase III: Advanced AI and Python Ecosystem Integration (Days 51-80)</strong></a></h2>
 <p>This phase shifts focus from the Rust-based structural enhancements to integrating the intelligence and analytical power of the Python ecosystem. A key capability of an advanced agent like Cline is its ability to operate as a polyglot programmer, orchestrating interactions between different languages. This phase will leverage that skill by directing Cline to write Python for high-level logic (e.g., search indexing, NLP) and Rust for the low-level integration needed to connect these Python scripts into the mdBook build process. This mirrors sophisticated, real-world software architectures and provides a strenuous test of the agentic workflow.</p>
 <h3 id="week-8-building-a-full-text-search-engine-modules-51-60"><a class="header" href="#week-8-building-a-full-text-search-engine-modules-51-60"><strong>Week 8: Building a Full-Text Search Engine (Modules 51-60)</strong></a></h3>
 <p>While mdBook has built-in search, a custom solution offers greater flexibility and serves as an excellent integration project. The Python library Whoosh is a fast, pure-Python search library ideal for this purpose.39 The integration will be a two-part process, bridged by a Rust preprocessor.</p>
 <h4 id="modules-51-55-agentic-python-scripting-with-whoosh"><a class="header" href="#modules-51-55-agentic-python-scripting-with-whoosh"><strong>Modules 51-55: Agentic Python Scripting with Whoosh</strong></a></h4>
-<p>The first task is to have Cline write the core indexing logic in Python. The prompt will be: "Create a new Python script at scripts/indexer.py. This script must use the Whoosh library. It needs to define a search schema with fields for path, title, and content, where content is the main searchable text. The script should be able to walk the book/src directory, read the content of each .md file, and add it as a document to a Whoosh index that it creates in a new book/search_index directory".39</p>
+<p>The first task is to have Cline write the core indexing logic in Python. The prompt will be: “Create a new Python script at scripts/indexer.py. This script must use the Whoosh library. It needs to define a search schema with fields for path, title, and content, where content is the main searchable text. The script should be able to walk the book/src directory, read the content of each .md file, and add it as a document to a Whoosh index that it creates in a new book/search_index directory”.39</p>
 <h4 id="modules-56-60-integrating-python-and-rust"><a class="header" href="#modules-56-60-integrating-python-and-rust"><strong>Modules 56-60: Integrating Python and Rust</strong></a></h4>
-<p>With the Python indexer script complete, the next step is to integrate it into the mdBook build lifecycle. This requires a Rust preprocessor to act as an orchestrator. The agentic task is: "Create a new Rust preprocessor crate named mdbook-search-indexer. The sole purpose of this preprocessor is to execute the python scripts/indexer.py command during the mdbook build process. Use Rust's std::process::Command module to run the script. Ensure that the preprocessor correctly handles the working directory and that any errors or non-zero exit codes from the Python script are propagated, causing the mdBook build to fail." The final part of this module would involve having Cline write the necessary client-side JavaScript for the mdBook theme to query this new search index.</p>
+<p>With the Python indexer script complete, the next step is to integrate it into the mdBook build lifecycle. This requires a Rust preprocessor to act as an orchestrator. The agentic task is: “Create a new Rust preprocessor crate named mdbook-search-indexer. The sole purpose of this preprocessor is to execute the python scripts/indexer.py command during the mdbook build process. Use Rust’s std::process::Command module to run the script. Ensure that the preprocessor correctly handles the working directory and that any errors or non-zero exit codes from the Python script are propagated, causing the mdBook build to fail.” The final part of this module would involve having Cline write the necessary client-side JavaScript for the mdBook theme to query this new search index.</p>
 <h3 id="week-9-10-nlp-powered-knowledge-discovery-modules-61-75"><a class="header" href="#week-9-10-nlp-powered-knowledge-discovery-modules-61-75"><strong>Week 9-10: NLP-Powered Knowledge Discovery (Modules 61-75)</strong></a></h3>
-<p>This section leverages Python's powerful NLP libraries, particularly spaCy, to automatically extract metadata and generate insights from the raw text of the PKM notes.43 This adds a layer of intelligence that can surface connections and categorize information without manual effort.</p>
+<p>This section leverages Python’s powerful NLP libraries, particularly spaCy, to automatically extract metadata and generate insights from the raw text of the PKM notes.43 This adds a layer of intelligence that can surface connections and categorize information without manual effort.</p>
 <h4 id="modules-61-68-named-entity-recognition-and-auto-tagging"><a class="header" href="#modules-61-68-named-entity-recognition-and-auto-tagging"><strong>Modules 61-68: Named-Entity Recognition and Auto-Tagging</strong></a></h4>
-<p>The goal is to automatically identify and tag key entities within notes. The agentic task will be: "Create a Python script scripts/nlp_processor.py that uses the spaCy library. The script must accept a markdown file path as a command-line argument. It should load the file, extract the plain text, and process it with one of spaCy's pre-trained models (e.g., en_core_web_sm) to perform Named-Entity Recognition (NER). For each entity recognized (such as PERSON, ORG, GPE), it should generate a corresponding tag. The script should output a JSON object containing a list of these discovered tags".43 A subsequent task will direct Cline to create another Rust preprocessor that runs this script for each file during the build and injects the discovered tags into the file's YAML frontmatter.</p>
+<p>The goal is to automatically identify and tag key entities within notes. The agentic task will be: “Create a Python script scripts/nlp_processor.py that uses the spaCy library. The script must accept a markdown file path as a command-line argument. It should load the file, extract the plain text, and process it with one of spaCy’s pre-trained models (e.g., en_core_web_sm) to perform Named-Entity Recognition (NER). For each entity recognized (such as PERSON, ORG, GPE), it should generate a corresponding tag. The script should output a JSON object containing a list of these discovered tags”.43 A subsequent task will direct Cline to create another Rust preprocessor that runs this script for each file during the build and injects the discovered tags into the file’s YAML frontmatter.</p>
 <h4 id="modules-69-75-automatic-summarization-and-keyword-extraction"><a class="header" href="#modules-69-75-automatic-summarization-and-keyword-extraction"><strong>Modules 69-75: Automatic Summarization and Keyword Extraction</strong></a></h4>
-<p>Building on the NLP processor, more advanced features will be added. The prompt will be: "Enhance scripts/nlp_processor.py. Add a function that generates a concise, one-paragraph summary of the input text. Add another function that extracts the top 5 most relevant keywords using a method like TF-IDF or by analyzing noun chunks. The script's JSON output should be updated to include these new fields: summary and keywords." This will likely involve exploring more of the spaCy or Scikit-learn ecosystems.16 The results can then be integrated via a preprocessor to create index pages that display summaries for quick topic overviews, significantly improving the discoverability of knowledge within the system.</p>
+<p>Building on the NLP processor, more advanced features will be added. The prompt will be: “Enhance scripts/nlp_processor.py. Add a function that generates a concise, one-paragraph summary of the input text. Add another function that extracts the top 5 most relevant keywords using a method like TF-IDF or by analyzing noun chunks. The script’s JSON output should be updated to include these new fields: summary and keywords.” This will likely involve exploring more of the spaCy or Scikit-learn ecosystems.16 The results can then be integrated via a preprocessor to create index pages that display summaries for quick topic overviews, significantly improving the discoverability of knowledge within the system.</p>
 <h3 id="week-11-extending-the-agent-itself-with-mcp-modules-76-80"><a class="header" href="#week-11-extending-the-agent-itself-with-mcp-modules-76-80"><strong>Week 11: Extending the Agent Itself with MCP (Modules 76-80)</strong></a></h3>
-<p>This week marks a pivotal transition: moving from being a <em>user</em> of the agent's tools to a <em>creator</em> of new tools for the agent. The Model Context Protocol (MCP) allows developers to extend an agent's capabilities by exposing new functions it can call.4 This is the ultimate form of customization, graduating from prompting in natural language to programming the agent's core abilities. The ultimate test of the agentic workflow is to have the agent build an extension for itself.</p>
+<p>This week marks a pivotal transition: moving from being a <em>user</em> of the agent’s tools to a <em>creator</em> of new tools for the agent. The Model Context Protocol (MCP) allows developers to extend an agent’s capabilities by exposing new functions it can call.4 This is the ultimate form of customization, graduating from prompting in natural language to programming the agent’s core abilities. The ultimate test of the agentic workflow is to have the agent build an extension for itself.</p>
 <h4 id="modules-76-80-building-a-custom-pkm-search-tool-for-cline"><a class="header" href="#modules-76-80-building-a-custom-pkm-search-tool-for-cline"><strong>Modules 76-80: Building a Custom PKM Search Tool for Cline</strong></a></h4>
-<p>The prompt for this capstone task will be: "Add a tool that allows you to directly query my PKM's Whoosh search index from our chat. To achieve this, create a Python MCP server using the fastmcp library, as described in its documentation.17 This server must expose a tool named</p>
-<p>search_pkm that accepts a query_string as an argument. When called, this tool should use the Whoosh library to search the index located at book/search_index and return the top three search results as a formatted string."</p>
-<p>Once Cline has built and the user has launched this MCP server, the interaction model changes. The user can now issue commands like: "Use your search_pkm tool to find notes related to 'agentic frameworks' and then write a summary of your findings." This closes the loop: the agent is now actively using the very systems and tools that it helped to build, creating a powerful, self-referential development environment.</p>
+<p>The prompt for this capstone task will be: “Add a tool that allows you to directly query my PKM’s Whoosh search index from our chat. To achieve this, create a Python MCP server using the fastmcp library, as described in its documentation.17 This server must expose a tool named</p>
+<p>search_pkm that accepts a query_string as an argument. When called, this tool should use the Whoosh library to search the index located at book/search_index and return the top three search results as a formatted string.“</p>
+<p>Once Cline has built and the user has launched this MCP server, the interaction model changes. The user can now issue commands like: “Use your search_pkm tool to find notes related to ‘agentic frameworks’ and then write a summary of your findings.” This closes the loop: the agent is now actively using the very systems and tools that it helped to build, creating a powerful, self-referential development environment.</p>
 <h2 id="phase-iv-exploration-optimization-and-synthesis-days-81-100"><a class="header" href="#phase-iv-exploration-optimization-and-synthesis-days-81-100"><strong>Phase IV: Exploration, Optimization, and Synthesis (Days 81-100)</strong></a></h2>
-<p>The final phase of this 100-day journey is dedicated to advanced topics, ensuring the project's long-term viability, and, most importantly, synthesizing the lessons learned about the agentic development process. The focus shifts from feature creation to system hardening, comparative analysis, and future planning.</p>
+<p>The final phase of this 100-day journey is dedicated to advanced topics, ensuring the project’s long-term viability, and, most importantly, synthesizing the lessons learned about the agentic development process. The focus shifts from feature creation to system hardening, comparative analysis, and future planning.</p>
 <h3 id="week-12-reproducibility-and-comparative-analysis-modules-81-90"><a class="header" href="#week-12-reproducibility-and-comparative-analysis-modules-81-90"><strong>Week 12: Reproducibility and Comparative Analysis (Modules 81-90)</strong></a></h3>
 <p>This week focuses on making the project robust and portable while also broadening the understanding of the agentic landscape by experimenting with a different tool.</p>
 <h4 id="modules-81-85-containerizing-the-environment-with-docker"><a class="header" href="#modules-81-85-containerizing-the-environment-with-docker"><strong>Modules 81-85: Containerizing the Environment with Docker</strong></a></h4>
-<p>To ensure the entire development and build environment is perfectly reproducible, it will be packaged into a Docker container. The docker init command, which automates the creation of Docker assets, is an ideal starting point for an agent.20 The agentic task will be: "Use</p>
-<p>docker init to generate a Dockerfile for our project. Modify the generated file to use a multi-stage build.21 The initial 'builder' stage should install the full Rust toolchain and Python with all dependencies. The final, production-ready image should be minimal, containing only the compiled Rust preprocessors, the Python scripts, their dependencies, and the</p>
-<p>mdBook binary. Also, create a compose.yaml file that defines a service to run the mdbook serve command and maps the necessary ports for local development."</p>
+<p>To ensure the entire development and build environment is perfectly reproducible, it will be packaged into a Docker container. The docker init command, which automates the creation of Docker assets, is an ideal starting point for an agent.20 The agentic task will be: “Use</p>
+<p>docker init to generate a Dockerfile for our project. Modify the generated file to use a multi-stage build.21 The initial ‘builder’ stage should install the full Rust toolchain and Python with all dependencies. The final, production-ready image should be minimal, containing only the compiled Rust preprocessors, the Python scripts, their dependencies, and the</p>
+<p>mdBook binary. Also, create a compose.yaml file that defines a service to run the mdbook serve command and maps the necessary ports for local development.“</p>
 <h4 id="modules-86-90-a-comparative-experiment-with-google-jules"><a class="header" href="#modules-86-90-a-comparative-experiment-with-google-jules"><strong>Modules 86-90: A Comparative Experiment with Google Jules</strong></a></h4>
-<p>To gain a broader perspective on agentic architectures, a comparative analysis will be conducted using Google Jules. Jules represents a different approach: it is an asynchronous, cloud-based agent that interacts with repositories primarily through pull requests.22 The GitHub repository for the PKM project will be connected to Jules. A well-defined, self-contained task previously completed by Cline (e.g., "Add unit tests for the wikilink slugification logic") will be assigned to Jules. The experience will be documented in a new PKM note, comparing and contrasting the two workflows: Jules' asynchronous, PR-driven model versus Cline's synchronous, local, in-editor interaction model. This provides invaluable firsthand experience with the strengths and weaknesses of different agentic systems.</p>
+<p>To gain a broader perspective on agentic architectures, a comparative analysis will be conducted using Google Jules. Jules represents a different approach: it is an asynchronous, cloud-based agent that interacts with repositories primarily through pull requests.22 The GitHub repository for the PKM project will be connected to Jules. A well-defined, self-contained task previously completed by Cline (e.g., “Add unit tests for the wikilink slugification logic”) will be assigned to Jules. The experience will be documented in a new PKM note, comparing and contrasting the two workflows: Jules’ asynchronous, PR-driven model versus Cline’s synchronous, local, in-editor interaction model. This provides invaluable firsthand experience with the strengths and weaknesses of different agentic systems.</p>
 <h3 id="week-13-future-proofing-and-exploration-modules-91-100"><a class="header" href="#week-13-future-proofing-and-exploration-modules-91-100"><strong>Week 13: Future-Proofing and Exploration (Modules 91-100)</strong></a></h3>
 <p>The final week is about looking ahead, finalizing the project, and reflecting on the journey.</p>
 <h4 id="modules-91-95-exploring-high-performance-ai-with-modular--mojo"><a class="header" href="#modules-91-95-exploring-high-performance-ai-with-modular--mojo"><strong>Modules 91-95: Exploring High-Performance AI with Modular &amp; Mojo</strong></a></h4>
-<p>This is an exploratory module designed to provide a forward-looking perspective on the future of AI programming. The Modular SDK will be installed, and a "Hello, World!" program will be written in Mojo, a language designed to combine Python's usability with systems-level performance.26 A prompt will be given to Cline: "Explain the key differences between Python and Mojo, focusing on why Mojo is designed to be significantly faster for AI and machine learning workloads.52" The goal is not to build a new feature but to understand the landscape of high-performance AI computing, which could inform future optimizations of the PKM's NLP and search capabilities.</p>
+<p>This is an exploratory module designed to provide a forward-looking perspective on the future of AI programming. The Modular SDK will be installed, and a “Hello, World!” program will be written in Mojo, a language designed to combine Python’s usability with systems-level performance.26 A prompt will be given to Cline: “Explain the key differences between Python and Mojo, focusing on why Mojo is designed to be significantly faster for AI and machine learning workloads.52” The goal is not to build a new feature but to understand the landscape of high-performance AI computing, which could inform future optimizations of the PKM’s NLP and search capabilities.</p>
 <h4 id="modules-96-98-system-hardening-and-documentation"><a class="header" href="#modules-96-98-system-hardening-and-documentation"><strong>Modules 96-98: System Hardening and Documentation</strong></a></h4>
-<p>A project is not complete without proper documentation. This task will be delegated to the agent that built the system. The prompt will be: "Perform a comprehensive review of the entire project. Identify any functions in the Rust and Python code that lack documentation comments and add them. Create a new CONTRIBUTING.md file that explains the project's architecture, how to set up the development environment using the Docker container, and the process for building the book. Finally, generate a comprehensive README.md for the root of the repository, detailing the project's purpose, its key features, and how to use them."</p>
+<p>A project is not complete without proper documentation. This task will be delegated to the agent that built the system. The prompt will be: “Perform a comprehensive review of the entire project. Identify any functions in the Rust and Python code that lack documentation comments and add them. Create a new CONTRIBUTING.md file that explains the project’s architecture, how to set up the development environment using the Docker container, and the process for building the book. Finally, generate a comprehensive README.md for the root of the repository, detailing the project’s purpose, its key features, and how to use them.”</p>
 <h4 id="modules-99-100-synthesis-and-future-roadmap"><a class="header" href="#modules-99-100-synthesis-and-future-roadmap"><strong>Modules 99-100: Synthesis and Future Roadmap</strong></a></h4>
-<p>The final two days are for reflection and planning. A meta-note will be created within the newly built PKM titled "Reflections on 100 Days of Agentic Development." This document will synthesize the key learnings from the journey, including the paradigm shift from programmer to AI conductor, the practical strengths and weaknesses of the Cline-based workflow, and the most effective strategies for decomposing complex problems for an AI agent. To conclude the project, a new board in GitHub Projects titled "PKM v2.0 Roadmap" will be created. This board will be populated with future ideas that emerged during the 100 days, such as integrating a vector database for semantic search, creating a new agentic tool for automatic knowledge graph visualization, or exploring a Mojo-based preprocessor for ultra-fast NLP tasks. This final step ensures the project does not end but rather establishes a clear path for its continued, agent-assisted evolution.</p>
+<p>The final two days are for reflection and planning. A meta-note will be created within the newly built PKM titled “Reflections on 100 Days of Agentic Development.” This document will synthesize the key learnings from the journey, including the paradigm shift from programmer to AI conductor, the practical strengths and weaknesses of the Cline-based workflow, and the most effective strategies for decomposing complex problems for an AI agent. To conclude the project, a new board in GitHub Projects titled “PKM v2.0 Roadmap” will be created. This board will be populated with future ideas that emerged during the 100 days, such as integrating a vector database for semantic search, creating a new agentic tool for automatic knowledge graph visualization, or exploring a Mojo-based preprocessor for ultra-fast NLP tasks. This final step ensures the project does not end but rather establishes a clear path for its continued, agent-assisted evolution.</p>
 <h2 id="conclusion"><a class="header" href="#conclusion"><strong>Conclusion</strong></a></h2>
-<p>This 100-day plan presents a structured methodology for not only building a highly customized, AI-enhanced Personal Knowledge Management system but also for acquiring deep, practical expertise in the emergent field of agentic software development. The journey is designed to systematically transition the developer's role from a direct implementer of code to a high-level architect and conductor of an autonomous AI agent.</p>
+<p>This 100-day plan presents a structured methodology for not only building a highly customized, AI-enhanced Personal Knowledge Management system but also for acquiring deep, practical expertise in the emergent field of agentic software development. The journey is designed to systematically transition the developer’s role from a direct implementer of code to a high-level architect and conductor of an autonomous AI agent.</p>
 <p>The key takeaways from this proposed plan are threefold:</p>
 <ol>
-<li><strong>Decomposition is the Master Skill:</strong> The effectiveness of an agentic workflow is directly proportional to the developer's ability to decompose large, ambiguous goals into a series of clear, verifiable, and self-contained tasks. The modular nature of mdBook preprocessors and the distinct phases of the plan are designed to cultivate this skill.</li>
-<li><strong>The Environment is the Contract:</strong> Establishing a robust, automated, and observable environment (via GitHub, CI/CD, and Docker) is paramount. This environment serves as the "contract" between the human and the AI, providing the necessary guardrails, feedback loops, and verification mechanisms that make autonomous operation both possible and safe.</li>
-<li><strong>Human-AI Collaboration is Iterative:</strong> The process is not a "fire-and-forget" delegation. It is a continuous, iterative dialogue. The developer provides the strategic intent, the agent proposes a tactical plan and implementation, and the developer reviews, refines, and guides the process. Mastering this collaborative loop—knowing when to give precise instructions versus when to allow for more autonomy—is the central learning objective.</li>
+<li><strong>Decomposition is the Master Skill:</strong> The effectiveness of an agentic workflow is directly proportional to the developer’s ability to decompose large, ambiguous goals into a series of clear, verifiable, and self-contained tasks. The modular nature of mdBook preprocessors and the distinct phases of the plan are designed to cultivate this skill.</li>
+<li><strong>The Environment is the Contract:</strong> Establishing a robust, automated, and observable environment (via GitHub, CI/CD, and Docker) is paramount. This environment serves as the “contract” between the human and the AI, providing the necessary guardrails, feedback loops, and verification mechanisms that make autonomous operation both possible and safe.</li>
+<li><strong>Human-AI Collaboration is Iterative:</strong> The process is not a “fire-and-forget” delegation. It is a continuous, iterative dialogue. The developer provides the strategic intent, the agent proposes a tactical plan and implementation, and the developer reviews, refines, and guides the process. Mastering this collaborative loop—knowing when to give precise instructions versus when to allow for more autonomy—is the central learning objective.</li>
 </ol>
 <p>By completing this 100-module plan, the end result is not merely a piece of software, but a powerful, self-evolving knowledge system and, more importantly, a profound shift in the mental model of how software is created. The developer emerges not just with a new tool, but with a new, more leveraged, and future-proof way of building. The PKM becomes the first artifact of a new practice, setting the stage for tackling increasingly complex projects through the paradigm of human-AI partnership.</p>
 <h4 id="works-cited"><a class="header" href="#works-cited"><strong>Works cited</strong></a></h4>
@@ -284,7 +309,7 @@
 <li>Cline - Visual Studio Marketplace, accessed September 5, 2025, <a href="https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev">https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev</a></li>
 <li>Getting Started with Cline in VS Code | Egirna Technologies, accessed September 5, 2025, <a href="https://www.egirna.com/blog/news-2/getting-started-with-cline-in-vs-code-22">https://www.egirna.com/blog/news-2/getting-started-with-cline-in-vs-code-22</a></li>
 <li>rust-lang/mdBook: Create book from markdown files. Like Gitbook but implemented in Rust, accessed September 5, 2025, <a href="https://github.com/rust-lang/mdBook">https://github.com/rust-lang/mdBook</a></li>
-<li>A personal knowledge management and sharing system for ... - Foam, accessed September 5, 2025, <a href="https://foambubble.github.io/foam/">https://foambubble.github.io/foam/</a></li>
+<li>A personal knowledge management and sharing system for … - Foam, accessed September 5, 2025, <a href="https://foambubble.github.io/foam/">https://foambubble.github.io/foam/</a></li>
 <li>cline/cline: Autonomous coding agent right in your IDE, capable of creating/editing files, executing commands, using the browser, and more with your permission every step of the way. - GitHub, accessed September 5, 2025, <a href="https://github.com/cline/cline">https://github.com/cline/cline</a></li>
 <li>What Makes a Coding Agent? - Cline Blog, accessed September 5, 2025, <a href="https://cline.bot/blog/what-makes-a-coding-agent">https://cline.bot/blog/what-makes-a-coding-agent</a></li>
 <li>Home · cline/cline Wiki - GitHub, accessed September 5, 2025, <a href="https://github.com/cline/cline/wiki">https://github.com/cline/cline/wiki</a></li>
@@ -299,8 +324,8 @@
 <li>llms.txt - OpenRouter, accessed September 5, 2025, <a href="https://openrouter.ai/docs/llms.txt">https://openrouter.ai/docs/llms.txt</a></li>
 <li>Develop your Rust application - Docker Docs, accessed September 5, 2025, <a href="https://docs.docker.com/guides/rust/develop/">https://docs.docker.com/guides/rust/develop/</a></li>
 <li>A Practical Guide To Containerize Your Rust Application With Docker - ITNEXT, accessed September 5, 2025, <a href="https://itnext.io/a-practical-guide-to-containerize-your-rust-application-with-docker-77e8a391b4a8">https://itnext.io/a-practical-guide-to-containerize-your-rust-application-with-docker-77e8a391b4a8</a></li>
-<li>Google Jules: The Complete Guide to Google's AI Coding Agent | Entelligence Blog, accessed September 5, 2025, <a href="https://www.entelligence.ai/blogs/google-jules-free-async-ai-for-debugging-code">https://www.entelligence.ai/blogs/google-jules-free-async-ai-for-debugging-code</a></li>
-<li>Jules: Google's autonomous AI coding agent - The Keyword, accessed September 5, 2025, <a href="https://blog.google/technology/google-labs/jules/">https://blog.google/technology/google-labs/jules/</a></li>
+<li>Google Jules: The Complete Guide to Google’s AI Coding Agent | Entelligence Blog, accessed September 5, 2025, <a href="https://www.entelligence.ai/blogs/google-jules-free-async-ai-for-debugging-code">https://www.entelligence.ai/blogs/google-jules-free-async-ai-for-debugging-code</a></li>
+<li>Jules: Google’s autonomous AI coding agent - The Keyword, accessed September 5, 2025, <a href="https://blog.google/technology/google-labs/jules/">https://blog.google/technology/google-labs/jules/</a></li>
 <li>Intro to Mammoth - Modular docs, accessed September 5, 2025, <a href="https://docs.modular.com/mammoth/">https://docs.modular.com/mammoth/</a></li>
 <li>Modular Documentation | Modular, accessed September 5, 2025, <a href="https://docs.modular.com/">https://docs.modular.com/</a></li>
 <li>The Modular Platform (includes MAX &amp; Mojo) - GitHub, accessed September 5, 2025, <a href="https://github.com/modular/modular">https://github.com/modular/modular</a></li>
@@ -325,7 +350,7 @@
 <li>NLTK vs spaCy - Python based NLP libraries and their functions - Seaflux Technologies, accessed September 5, 2025, <a href="https://www.seaflux.tech/blogs/NLP-libraries-spaCy-NLTK-differences/">https://www.seaflux.tech/blogs/NLP-libraries-spaCy-NLTK-differences/</a></li>
 <li>9 Best Python Natural Language Processing (NLP) Libraries - Sunscrapers, accessed September 5, 2025, <a href="https://sunscrapers.com/blog/9-best-python-natural-language-processing-nlp/">https://sunscrapers.com/blog/9-best-python-natural-language-processing-nlp/</a></li>
 <li>Containerize Rust Application in 2 Minutes using Docker Init - DEV Community, accessed September 5, 2025, <a href="https://dev.to/ajeetraina/containerize-rust-application-in-2-minutes-using-docker-init-1ohh">https://dev.to/ajeetraina/containerize-rust-application-in-2-minutes-using-docker-init-1ohh</a></li>
-<li>Jules, Google's asynchronous AI coding agent, is out of public beta - The Keyword, accessed September 5, 2025, <a href="https://blog.google/technology/google-labs/jules-now-available/">https://blog.google/technology/google-labs/jules-now-available/</a></li>
+<li>Jules, Google’s asynchronous AI coding agent, is out of public beta - The Keyword, accessed September 5, 2025, <a href="https://blog.google/technology/google-labs/jules-now-available/">https://blog.google/technology/google-labs/jules-now-available/</a></li>
 <li>Get started with Mojo - Modular docs, accessed September 5, 2025, <a href="https://docs.modular.com/mojo/manual/get-started/">https://docs.modular.com/mojo/manual/get-started/</a></li>
 <li>Mojo : Powerful CPU+GPU Programming - Modular AI, accessed September 5, 2025, <a href="https://www.modular.com/mojo">https://www.modular.com/mojo</a></li>
 <li>Learn to Program in Mojo Tutorial for Beginners - YouTube, accessed September 5, 2025, <a href="https://www.youtube.com/watch?v=EosPHW2ic9U">https://www.youtube.com/watch?v=EosPHW2ic9U</a></li>
@@ -338,11 +363,11 @@
                     <nav class="nav-wrapper" aria-label="Page navigation">
                         <!-- Mobile navigation buttons -->
                             <a rel="prev" href="../Manifesto.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
-                                <i class="fa fa-angle-left"></i>
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
                             </a>
 
                             <a rel="next prefetch" href="../nested/Architecture.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
-                                <i class="fa fa-angle-right"></i>
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
                             </a>
 
                         <div style="clear: both"></div>
@@ -352,15 +377,21 @@
 
             <nav class="nav-wide-wrapper" aria-label="Page navigation">
                     <a rel="prev" href="../Manifesto.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
-                        <i class="fa fa-angle-left"></i>
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
                     </a>
 
                     <a rel="next prefetch" href="../nested/Architecture.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
-                        <i class="fa fa-angle-right"></i>
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
                     </a>
             </nav>
 
         </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
 
         <!-- Livereload script (if served using the cli tool) -->
         <script>
@@ -380,21 +411,21 @@
         </script>
 
 
-
         <script>
             window.playground_copyable = true;
         </script>
 
 
-        <script src="../elasticlunr.min.js"></script>
-        <script src="../mark.min.js"></script>
-        <script src="../searcher.js"></script>
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
 
-        <script src="../clipboard.min.js"></script>
-        <script src="../highlight.js"></script>
-        <script src="../book.js"></script>
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
 
         <!-- Custom JS scripts -->
+
 
 
     </div>

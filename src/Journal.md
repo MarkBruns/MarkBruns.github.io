@@ -1,5 +1,8 @@
-# [2026-12-11](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-11.md) ... Muay Thai Bag as an Instrument: Full-Body Conditioning Through Muay Thai, and What/How the Heavy Bag Can Actually Verify Training Progress
+# [2026-12-13](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-13.md) Multi-plexing facets of thinking and developing great proficiency in herdr best practices
 
+# [2026-12-12](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-12.md) ... measuring, calibrating, reflecting upon other days ... v2 of all six exercise days, exercise as a measurement or calibration discipline
+
+# [2026-12-11](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-11.md) ... Muay Thai Bag as an Instrument: Full-Body Conditioning Through Muay Thai, and What/How the Heavy Bag Can Actually Verify Training Progress
 
 # [2026-12-10](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-10.md) ... personal metacognition research protocol for music and AI music *creation*
 
