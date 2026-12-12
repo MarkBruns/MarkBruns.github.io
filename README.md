@@ -4,13 +4,35 @@ BUILD TOOLS using knowledgework toolbuilding toolchains ... stop wasting time lo
 
 *A repository for my knowledgework of priorities of an imperfect Christian ... first up, an intent compiler that turns a stated need into a buildable artifact, a branch-parallel way of exploring the alternatives, a survey of the holes that stand between the two, and one rule about whose weights do the work.*
 
+> **The objective, shared by every document in this repository.** Serve the Lord by building **tools that build tools** — multi-plexed intentions compiled into artefacts, by knowledge-work toolchains durable enough to outlast the news cycle. *The Seabees of 1942 did not win the Pacific with firepower; they won it with the processes and toolchains that put the airfield, the fuel and the ammunition where the guns would need them. Ammunition follows logistics. Models are ammunition. Toolchains are logistics. This repository builds logistics.* **Nothing here is oriented around what was big news in 2026: the 2026 numbers appear only as dated baselines to beat.**
+
 ---
 
 **You can compile a program for every machine on earth. You cannot compile an intention for any of them.**
 
 That asymmetry is the largest untouched piece of engineering left, and 2027 is the year this repository works on it. A man wants a bench that husks hazelnuts while he stands — from the scrap plywood in his shed, in one afternoon, for a hundred and twenty dollars. What he gets today is a free CAD package, six weeks of tutorials, a model he has no way to check, and a drawing nobody can build from. **The software became free. The capability did not.**
 
-The deliverable here is therefore **not a CAD package and not a model**. It is a **build package**: a machine program, a cut list, a procedure with checks, a bill, and an acceptance test.
+**But the bench is not the objective.** Ten thousand men can each need a bench and get nothing, while one toolchain that turns a stated need into a gated build package serves all of them. **The deliverable here is not a CAD package, not a model, and not a bench. It is the tool that builds the tool that makes the bench** — a machine program, a cut list, a procedure with checks, a bill, and an acceptance test, produced by a toolchain a man can run on his own machine.
+
+## The same war, in 2027
+
+| The war | The firepower | What actually wins it |
+|---|---|---|
+| **The Pacific, 1942-45** | ships, guns, aircraft | the **Seabees** - 325,000 men who built the airfields, the roads, the fuel depots and the piers *before the ammunition had anywhere to land* |
+| **A logistics war, any war** | ammunition | the **process** that puts ammunition where the gun will be standing tomorrow |
+| **Knowledge work, 2027** | models, packages, releases | the **toolchain** that compiles an intention into something buildable, and attributes the failure when it is not |
+
+**Models are ammunition. Toolchains are logistics. This repository builds logistics** - and the ammunition is the part every competitor replaces each quarter, which is why none of it is the subject.
+
+## The three refusals, in the plainest words available
+
+| Refused | Because |
+|---|---|
+| **The rear-view mirror** — surveys of software packages, comparisons of LLM models, "state of the art in 2026" | a model is ammunition and a package is a consumable; neither is a toolchain, and the news about them is a purchase, not information |
+| **The trend as discovery mechanism** | if the feed found it for you, you paid for the finding, and what you bought was the feeling of being current |
+| **The artefact that cannot be built** | a beautiful model, a drawing nobody can construct from, a plan with no gate. **A deliverable that no one can execute is a screenshot** |
+
+**What is left after those three refusals is the work:** toolchains, processes, gates, corpora, and the compiled artefact at the end.
 
 ## The rule that is not up for debate
 
@@ -23,9 +45,9 @@ The deliverable here is therefore **not a CAD package and not a model**. It is a
 | **`pi.dev` + `herdr`** | the harness and the multiplexer are mine and an agent can drive them; nothing in the loop requires a vendor's permission |
 | **Closed models appear on paper only**, as tier-D comparators | the number matters; renting the number does not |
 
-**Why a rule and not a preference: the open-weight turtle wins the race against the hyper-expensive hare, and the tards and the cunts pay to watch the hare.** The stupid cunts follow whatever is latest, greatest and most expensive, because their discovery mechanism is a feed and their god is the trend. **The point is to be patient, but aware** — patient and watching, harvesting the wreckage their purchases produce as free tuition, and keeping a date on the clock so that patience never turns into procrastination with a Bible verse stapled to it. Learn from their mistakes without paying to have them.
+**Why a rule and not a preference: the open-weight turtle wins the race against the hyper-expensive hare, and the tards and the cunts pay to watch the hare.** The stupid cunts follow whatever is latest, greatest and most expensive, because their discovery mechanism is a feed and their god is the trend. **The point is to be patient, but aware** — patient and watching, harvesting the wreckage their purchases produce as free tuition, and keeping a date on the clock so patience never turns into procrastination with a Bible verse stapled to it.
 
-**Measured, not asserted.** On 2026-12-06 five models revised the same document under one brief. All five passed the same 24 gates. Nothing beat DeepSeek Flash at **$0.0166 a pass** — Qwen $0.29, Kimi $0.33, GLM $0.53, DeepSeek v4-pro $0.024. **Thirty-two times the price bought nothing at the gates**, and the price list is the evidence.
+**Measured, not asserted, and kept only as a baseline.** On 2026-12-06 five models revised the same document under one brief. All five passed the same 24 gates. Nothing beat DeepSeek Flash at **$0.0166 a pass** — Qwen $0.29, Kimi $0.33, GLM $0.53, DeepSeek v4-pro $0.024. **Thirty-two times the price bought nothing at the gates.** That is a dated floor to beat in 2027, not a finding about 2027.
 
 ## Who this is for
 
@@ -55,7 +77,7 @@ The [opening](plans/2027-00-opening.md) is shared by all four: the same hook, th
 2. **Design theory is executable** — a matrix, a graph, a rule set, a constraint system, an objective — and nobody has typed it.
 3. **Judgement belongs to small, narrow, evaluated models.** The generalist is a commodity.
 4. **The corpus is the moat** — fifty gated parts, a hundred build packages, a rule pack. Everything else can be bought, copied, or replaced next quarter.
-5. **Open weights are sufficient in 2027** — not equal, sufficient, because the gate and the verifier do the work that the frontier model is being paid to fake. See [the position paper](plans/2027-01-open-weight-position.md) for what that costs today: on RealPCB, open weights score around **19%** and the strongest closed model around **70%**. That gap is the target, not the verdict.
+5. **Open weights are sufficient in 2027** — not equal, sufficient, because the gate and the verifier do the work the frontier model is being paid to fake. On RealPCB, open weights score around **19%** and the strongest closed model around **70%**. That gap is the target, not the verdict.
 
 ## What would falsify this
 
@@ -81,16 +103,16 @@ The full table is §16 of [the stitching paper](plans/2027-01-stitching-paper-de
 
 ## Start here
 
-1. **Read the rule, then the evidence** — [the open-weight position](plans/2027-01-open-weight-position.md). If you are going to disagree with this repository, that is where to aim.
+1. **Read the objective, then the rule** — [the open-weight position](plans/2027-01-open-weight-position.md). If you are going to disagree with this repository, that is where to aim.
 2. **Read the opening** — [628 words](plans/2027-00-opening.md). If it does not make you want to argue, stop there.
 3. **Stress the method, not the prose** — §15 of the stitching paper is an eight-hour protocol for contradicting the whole thing with evidence: read MLIR's dialects, Halide's algorithm/schedule split, `egg`'s tutorial, then try to encode three of the forty principles.
 4. **Bring the hard case** — a shed, a scrap pile, a house, a hedgerow, or a §16 falsifier.
 
 ## Status
 
-**Revision 0.1, 2026-12-12** — still revision 0. The only change from 0.0 is the fifth bet and the rule that carries it, added after the argument of 12 December: open development with a plethora of open-weight models beats renting the frontier, and the people selling the frontier are selling control of the narrative.
+**Revision 0.1, 2026-12-12** — still revision 0. Three changes since 0.0, all on the same day: the fifth bet and the rule that carries it; the objective restated as **compile multi-plexed intentions by building tools that build tools**; and the common objective block that now opens every document in `plans/`, so no paper can drift into being about the 2026 landscape instead of the 2027 work.
 
-The plan is scheduled to be wrong: **revision one lands 18 December, revision two on 25 December, revision three on 31 December** — one per week, each a real revision. On 1 January 2027 the work starts with a fourth version and the first three in the bin. Each of those revisions rewrites one working paper in full; 0.1 changed the front page, the opening and the register, and added the position paper.
+The plan is scheduled to be wrong: **revision one lands 18 December, revision two on 25 December, revision three on 31 December** — one per week, each a real revision. On 1 January 2027 the work starts with a fourth version and the first three in the bin. Each of those revisions rewrites one working paper in full.
 
 **Convention used throughout:** every external claim carries a tier — **A** confident, **B** exists-verify, **C** the class is certain and the instance is a search target, **D** closed comparator. No link has been fetched unless the paper says so; the tiers exist so that a reader can check rather than trust.
 

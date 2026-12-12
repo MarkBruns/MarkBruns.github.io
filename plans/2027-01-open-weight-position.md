@@ -6,6 +6,8 @@
 
 ---
 
+> **The objective, shared by every document in this repository.** Serve the Lord by building **tools that build tools** — multi-plexed intentions compiled into artefacts, by knowledge-work toolchains durable enough to outlast the news cycle. *The Seabees of 1942 did not win the Pacific with firepower; they won it with the processes and toolchains that put the airfield, the fuel and the ammunition where the guns would need them. Ammunition follows logistics. Models are ammunition. Toolchains are logistics. This repository builds logistics.* **Nothing here is oriented around what was big news in 2026: the 2026 numbers appear only as dated baselines to beat.**
+
 ## What we are doing in 2027
 
 The rest of this series is engineering: an intent compiler, branch-parallel geometry, the stitching between them. This paper is the constraint underneath all three. **The work in this repository is done by open-weight models, served through OpenRouter, driven by `pi.dev` inside `herdr`. No closed-weight model touches it. Not Anthropic. Not OpenAI. Not a reseller of either. Not once, not for the hard task, not for the one that "just needs to work tonight".**
