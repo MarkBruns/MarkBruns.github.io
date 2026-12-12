@@ -362,7 +362,7 @@ bpg gate ../bpg-$V --json | jq '.verdict, .gates[] | select(.ok==false)'
 | **OpenCode + tmux/zellij** | very good | same topology, different multiplexer; `opencode` in a pane per worktree **[B]** |
 | **Neovim + :terminal + `jj`** | good | one buffer per variant, `:w` as the gate trigger; the smallest footprint |
 | **VSCode + multi-root workspace** | good for the shared library | multi-root can hold several worktrees; weaker for "variant as pane" |
-| **Claude Code / other CLIs in panes** | equivalent | the topology does not depend on the model vendor |
+| **A closed-model CLI in a pane** | **refused** | the topology does not care, and this repository does: closed weights do no work here — [the position paper](2027-01-open-weight-position.md) |
 
 **The point is not the brand. The point is the mapping:** *variant = branch = worktree = workspace = pane*. **Any toolchain that gives you that mapping works; any that does not will produce a `final_v3` folder.**
 

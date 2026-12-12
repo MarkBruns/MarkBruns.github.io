@@ -490,7 +490,7 @@ The architecture this paper argues for, in one table and one sentence.
 
 | Layer | State in 2026 | What 2027 requires | Who is closing it | Tier |
 |---|---|---|---|---|
-| **Weights** | open weights from several labs, MoE dominant, sizes from 1B to frontier | *provenance*: which weights, which data, which licence | open-weight labs; licence registries | A/B |
+| **Weights** | open weights from several labs, MoE dominant, sizes from 1B to frontier | *provenance*: which weights, which data, which licence — **and open weights only**, see [the position paper](2027-01-open-weight-position.md) | open-weight labs; licence registries | A/B |
 | **Inference** | `llama.cpp` (edge), `vLLM`/`SGLang` (server), `TensorRT-LLM`, `MLX` | one binary that runs a 20B locally and a router that picks it | the inference projects themselves | A |
 | **Structured emission** | grammar-constrained decoding, JSON-schema tools, `outlines`-style libraries | **IR emission as a first-class mode**, not a workaround | the structured-output ecosystem | A/B |
 | **Tools** | MCP, function calling | standard *capability* servers: geom, mesh, fea, eda, cam | the MCP ecosystem | A/B |
@@ -498,6 +498,8 @@ The architecture this paper argues for, in one table and one sentence.
 | **Verification** | compiler, tests, model checkers | verifiers as *separate models* with gate authority | the Rust verification stack | B |
 | **Cost** | price per million tokens, wildly different | **cost per solved task**, measured on a fixed corpus | his own `cost-per-solved-task.py`; a few others | A |
 | **Context** | long context, compaction, retrieval | context *engineering* as a discipline: what to keep, what to summarise, what to drop | harness authors | B |
+
+**The constraint on this table, stated once:** every row is about **open weights**. A closed model is a tier-D comparator on paper and never a component in the loop — not an orchestrator, not a specialist, not a verifier, not a harness. The evidence that this is workable rather than quixotic is in [the open-weight position](2027-01-open-weight-position.md): an open Qwen fine-tune plus a deterministic compiler and an independent verifier solved **155 of 164** held-out SKY130 blocks on consumer GPUs, while the same class of open model still scores roughly **19%** where the frontier scores **70%** on real production boards. **The gap is the work; renting the frontier is not.**
 
 ### 10.1 Why structured emission is the hinge
 

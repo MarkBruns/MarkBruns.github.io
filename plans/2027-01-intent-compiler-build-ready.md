@@ -364,6 +364,8 @@ Not a CAD application. **A project state machine with several views.**
 | **The state** | a plain directory | `needs.toml`, `decisions.md`, `unknowns.md`, `lib/`, `out/` — **no database** |
 | **The gate** | a CLI | `bpg gate` returns JSON; the pane shows it; the human reads one line |
 
+**And the weights are open.** Every role in that table is played by an open-weight model through OpenRouter — the interviewer, the compiler writer and the verifier alike. A closed model is a tier-D comparator on paper and never a seat in the topology: see [the open-weight position](2027-01-open-weight-position.md).
+
 ### 7.1 Four panes, four conversations
 
 | Pane | Who is talking | What happens there | What must be visible |
