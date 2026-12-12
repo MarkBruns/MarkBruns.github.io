@@ -1,6 +1,8 @@
-# The 2027 Objective: compile the intention, not the model
+# The Objective ... Compile Multi-Plexed Intentions
 
-*A repository for the engineering work of 2027: an intent compiler that turns a stated need into a buildable artifact, a branch-parallel way of exploring the alternatives, a survey of the holes that stand between the two, and one rule about whose weights do the work.*
+BUILD TOOLS using knowledgework toolbuilding toolchains ... stop wasting time looking in the rear view mirror of software packages or LLM models or what WAS big news way back in the old days of 2026. Like the Seabees of WW II ... ingenuity and speed is the greatest wonder of any war ... because processes, toolchains, that deliver the foundations of logistics and engineering win way more wars, because somebody has to THINK about how logistics get built, BEFORE anybody restocks their weapons with ammo to follow along with their shooting ... it's NOT about firepower, it's about the tools and processes to deliver logistics and materiel.
+
+*A repository for my knowledgework of priorities of an imperfect Christian ... first up, an intent compiler that turns a stated need into a buildable artifact, a branch-parallel way of exploring the alternatives, a survey of the holes that stand between the two, and one rule about whose weights do the work.*
 
 ---
 
