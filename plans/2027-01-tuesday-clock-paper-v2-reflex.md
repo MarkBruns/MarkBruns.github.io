@@ -1,5 +1,7 @@
 # The Clock Gives Away the Reflex
 
+> **The objective, shared by every document in this repository.** Serve the Lord by building **tools that build tools** — multi-plexed intentions compiled into artefacts, by knowledge-work toolchains durable enough to outlast the news cycle. *The Seabees of 1942 did not win the Pacific with firepower; they won it with the processes and toolchains that put the airfield, the fuel and the ammunition where the guns would need them. Ammunition follows logistics. Models are ammunition. Toolchains are logistics. This repository builds logistics.* **Nothing here is oriented around what was big news in 2026: the 2026 numbers appear only as dated baselines to beat.**
+
 **Volume II of the Tuesday paper — arousal regulation: what the range exports, why the export is a stop and not a shot, and how to test a reflex that only appears once**
 
 **Mark Bruns · v1 · the fifth of the Volume II papers**

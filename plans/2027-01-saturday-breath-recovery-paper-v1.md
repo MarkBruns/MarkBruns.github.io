@@ -1,5 +1,7 @@
 # Saturday Is Where the Week Is Paid For
 
+> **The objective, shared by every document in this repository.** Serve the Lord by building **tools that build tools** — multi-plexed intentions compiled into artefacts, by knowledge-work toolchains durable enough to outlast the news cycle. *The Seabees of 1942 did not win the Pacific with firepower; they won it with the processes and toolchains that put the airfield, the fuel and the ammunition where the guns would need them. Ammunition follows logistics. Models are ammunition. Toolchains are logistics. This repository builds logistics.* **Nothing here is oriented around what was big news in 2026: the 2026 numbers appear only as dated baselines to beat.**
+
 **Rest, breath, standing and sleep as an instrument — a philosophical and practical paper on the sixth day**
 
 **Mark Bruns · v1 · written to exceed the Monday paper in depth: the same skeleton, the same three refusals, the same six numbers on the card — and an argument underneath it about what rest *is***

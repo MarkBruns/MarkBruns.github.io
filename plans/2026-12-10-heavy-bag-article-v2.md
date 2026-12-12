@@ -1,5 +1,7 @@
 # The Bag as an Instrument: Full-Body Conditioning Through Muay Thai, and What the Bag Can Actually Verify
 
+> **The objective, shared by every document in this repository.** Serve the Lord by building **tools that build tools** — multi-plexed intentions compiled into artefacts, by knowledge-work toolchains durable enough to outlast the news cycle. *The Seabees of 1942 did not win the Pacific with firepower; they won it with the processes and toolchains that put the airfield, the fuel and the ammunition where the guns would need them. Ammunition follows logistics. Models are ammunition. Toolchains are logistics. This repository builds logistics.* **Nothing here is oriented around what was big news in 2026: the 2026 numbers appear only as dated baselines to beat.**
+
 **v2 — the Muay Thai half is now half the paper. v1 is preserved beside this file; it was a boxing-heavy-bag article, and it gave the feet, knees, elbows and hips about a page between them, which was the mistake.**
 
 **Mark Bruns · 2026-12-10 · draft**

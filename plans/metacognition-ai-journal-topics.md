@@ -1,5 +1,7 @@
 # Twenty journal topics — meta-cognition learned from AI performance engineering
 
+> **The objective, shared by every document in this repository.** Serve the Lord by building **tools that build tools** — multi-plexed intentions compiled into artefacts, by knowledge-work toolchains durable enough to outlast the news cycle. *The Seabees of 1942 did not win the Pacific with firepower; they won it with the processes and toolchains that put the airfield, the fuel and the ammunition where the guns would need them. Ammunition follows logistics. Models are ammunition. Toolchains are logistics. This repository builds logistics.* **Nothing here is oriented around what was big news in 2026: the 2026 numbers appear only as dated baselines to beat.**
+
 *Derived from a full read of `MarkBruns/ai-performance-engineering`: 20 chapters of benchmark pairs, the shared harness, the
 95-row threat inventory, the research packages, the audits and reviews, seven agent skills, and the 121-tool MCP server.
 Each topic takes one engineering mechanic and turns it on the mind. Three sentences each, so the list can be read at 04:30

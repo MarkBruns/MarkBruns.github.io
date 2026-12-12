@@ -1,5 +1,7 @@
 # Wednesday Is Where I Buy the Next Twenty Years of Being Able to Get Up
 
+> **The objective, shared by every document in this repository.** Serve the Lord by building **tools that build tools** — multi-plexed intentions compiled into artefacts, by knowledge-work toolchains durable enough to outlast the news cycle. *The Seabees of 1942 did not win the Pacific with firepower; they won it with the processes and toolchains that put the airfield, the fuel and the ammunition where the guns would need them. Ammunition follows logistics. Models are ammunition. Toolchains are logistics. This repository builds logistics.* **Nothing here is oriented around what was big news in 2026: the 2026 numbers appear only as dated baselines to beat.**
+
 **Grappling, BJJ and fall survival as a measurement instrument — a companion paper to *Muay Thai Bag as an Instrument***
 
 **Mark Bruns · v1 · written to the standard of the Thursday bag v4: one day in six, an instrument that reports, numbers written down**

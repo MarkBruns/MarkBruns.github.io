@@ -1,5 +1,7 @@
 # Muay Thai Bag as an Instrument: Full-Body Conditioning Through Muay Thai, and What the Heavy Bag Can Actually Verify About Training Progress
 
+> **The objective, shared by every document in this repository.** Serve the Lord by building **tools that build tools** — multi-plexed intentions compiled into artefacts, by knowledge-work toolchains durable enough to outlast the news cycle. *The Seabees of 1942 did not win the Pacific with firepower; they won it with the processes and toolchains that put the airfield, the fuel and the ammunition where the guns would need them. Ammunition follows logistics. Models are ammunition. Toolchains are logistics. This repository builds logistics.* **Nothing here is oriented around what was big news in 2026: the 2026 numbers appear only as dated baselines to beat.**
+
 **v4 — the reframing. The bag is not where a 67-year-old becomes a bad ass; it is where he finds out whether the rest of his training is working. The doctrine stays (go slow, mechanics before force, empty bar first), the Muay Thai half stays, and the measurement and body-awareness half is now the point of the paper rather than an appendix to it. v1, v2 and v3 are preserved beside this file.**
 
 **Mark Bruns · 2026-12-10 · draft**

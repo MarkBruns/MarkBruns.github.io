@@ -1,5 +1,7 @@
 # V0 — Friday: Money, Power, Status, Politics, Propaganda, Logistics, Strategy
 
+> **The objective, shared by every document in this repository.** Serve the Lord by building **tools that build tools** — multi-plexed intentions compiled into artefacts, by knowledge-work toolchains durable enough to outlast the news cycle. *The Seabees of 1942 did not win the Pacific with firepower; they won it with the processes and toolchains that put the airfield, the fuel and the ammunition where the guns would need them. Ammunition follows logistics. Models are ammunition. Toolchains are logistics. This repository builds logistics.* **Nothing here is oriented around what was big news in 2026: the 2026 numbers appear only as dated baselines to beat.**
+
 **A strategy paper, not a paper.** Meta-abstract for the Friday companion to *Muay Thai Bag as an Instrument* (`plans/2026-12-10-muay-thai-bag-as-instrument-v4.md`). Do not draft prose until §5 exists.
 
 | Day | Domain | Dates | Sessions | Target length |

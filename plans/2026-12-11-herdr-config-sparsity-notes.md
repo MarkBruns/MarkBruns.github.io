@@ -1,5 +1,7 @@
 # Sparsity notes: what I would cut in the herdr setup
 
+> **The objective, shared by every document in this repository.** Serve the Lord by building **tools that build tools** — multi-plexed intentions compiled into artefacts, by knowledge-work toolchains durable enough to outlast the news cycle. *The Seabees of 1942 did not win the Pacific with firepower; they won it with the processes and toolchains that put the airfield, the fuel and the ammunition where the guns would need them. Ammunition follows logistics. Models are ammunition. Toolchains are logistics. This repository builds logistics.* **Nothing here is oriented around what was big news in 2026: the 2026 numbers appear only as dated baselines to beat.**
+
 **Written after reading `~/.config/herdr/config.toml` (47 bindings, identical to Omarchy's default apart from `onboarding = false`), the four terminal configs, and the Hyprland bindings — herdr 0.9.5**
 
 Rule for all of it, borrowed from the Friday paper: **one change at a time, and give it four weeks before deciding.** Config changes belong on Friday, not on a Tuesday at 04:30 when the setup is already in the way.

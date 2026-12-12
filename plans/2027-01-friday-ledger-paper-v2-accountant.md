@@ -1,5 +1,7 @@
 # The Ledger Is the Week's Only Accountant
 
+> **The objective, shared by every document in this repository.** Serve the Lord by building **tools that build tools** — multi-plexed intentions compiled into artefacts, by knowledge-work toolchains durable enough to outlast the news cycle. *The Seabees of 1942 did not win the Pacific with firepower; they won it with the processes and toolchains that put the airfield, the fuel and the ammunition where the guns would need them. Ammunition follows logistics. Models are ammunition. Toolchains are logistics. This repository builds logistics.* **Nothing here is oriented around what was big news in 2026: the 2026 numbers appear only as dated baselines to beat.**
+
 **Volume II of the Friday paper — measurement theory: what a card is for, what it cannot show, and why six cards are not six datasets but one instrument with six dials**
 
 **Mark Bruns · v1 · the sixth and last of the Volume II papers, written last because a theory of measurement is best written when there are five ledgers to theorise about**
