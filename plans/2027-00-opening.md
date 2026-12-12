@@ -22,7 +22,7 @@ So this is a build plan, in four parts, and each part is a paper you can read on
 2. That **design theory is executable** — a matrix, a graph, a rule set, a constraint system, an objective — and that nobody has typed it.
 3. That **judgement belongs to small, narrow, evaluated models**, and the generalist is a commodity.
 4. That **the corpus is the moat** — fifty gated parts, a hundred build packages, a rule pack — and everything else can be bought, copied, or replaced next quarter.
-5. That **open weights are sufficient in 2027** — not equal, sufficient, because a real verifier does the work the frontier model is paid to fake.
+5. That **open weights are sufficient in 2027** — not equal, sufficient, because a real verifier does the work the frontier model is paid to fake. **The open-weight turtle wins the race against the hyper-expensive hare; the tards pay to watch the hare.** Patience is the strategy, awareness is the discipline, and a date on the claim is what separates the two from a mood.
 
 **What will make this fail,** stated now so it can be recognised later: the variant explosion; the gate that is too slow to run; the specialist that was never evaluated on its schema; the beautiful model shipped as the deliverable; the plan that becomes the hobby; and the week the closed model is quietly allowed back in "just to get it finished".
 

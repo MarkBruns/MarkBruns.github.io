@@ -21,7 +21,9 @@ The deliverable here is therefore **not a CAD package and not a model**. It is a
 | **`pi.dev` + `herdr`** | the harness and the multiplexer are mine and an agent can drive them; nothing in the loop requires a vendor's permission |
 | **Closed models appear on paper only**, as tier-D comparators | the number matters; renting the number does not |
 
-**Measured, not asserted.** On 2026-12-06 five models revised the same document under one brief. All five passed the same 24 gates. Nothing beat DeepSeek Flash at **$0.0166 a pass** — Qwen $0.29, Kimi $0.33, GLM $0.53, DeepSeek v4-pro $0.024. **The cheap open model won on the only scoreboard that had gates in it**, and the price list is the evidence.
+**Why a rule and not a preference: the open-weight turtle wins the race against the hyper-expensive hare, and the tards and the cunts pay to watch the hare.** The stupid cunts follow whatever is latest, greatest and most expensive, because their discovery mechanism is a feed and their god is the trend. **The point is to be patient, but aware** — patient and watching, harvesting the wreckage their purchases produce as free tuition, and keeping a date on the clock so that patience never turns into procrastination with a Bible verse stapled to it. Learn from their mistakes without paying to have them.
+
+**Measured, not asserted.** On 2026-12-06 five models revised the same document under one brief. All five passed the same 24 gates. Nothing beat DeepSeek Flash at **$0.0166 a pass** — Qwen $0.29, Kimi $0.33, GLM $0.53, DeepSeek v4-pro $0.024. **Thirty-two times the price bought nothing at the gates**, and the price list is the evidence.
 
 ## Who this is for
 
@@ -32,6 +34,7 @@ The deliverable here is therefore **not a CAD package and not a model**. It is a
 | **A compiler or systems engineer** | a physical IR, dialects, progressive lowering, gates as passes |
 | **An agent-harness engineer** | multi-agent review patterns, small evaluated judges, and the corpus that makes them honest |
 | **A CAD jockey** | the bad news, repeatedly |
+| **A man who follows the trend** | the bill for it, and what the turtle was doing meanwhile |
 
 ## The four working papers
 

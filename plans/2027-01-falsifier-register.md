@@ -36,7 +36,7 @@
 | **R10** | 2027-09-24 | review the nulls: **T3** and any claim that has gone quiet | a quiet claim is a retired claim |
 | **R11** | 2027-10-22 | **S2, I3, I5, B4, W4** | the design-theory claim gets its verdict here |
 | **R12** | 2027-11-19 | drafting the 2028 register; role-up of unresolved rows | unresolved twice → retired |
-| **R13** | 2027-12-17 | **S1, S2 (if moved), S4, B3, O2**, and the annual seal of R1 | year-end: the register is closed and a new one opened |
+| **R13** | 2027-12-17 | **S1, S2 (if moved), S4, B3, O2, W5**, and the annual seal of R1 | year-end: the register is closed and a new one opened |
 
 **Why 28 days and not the calendar quarter:** a quarter is thirteen weeks, which drifts against the weekday; **28 days is four weeks exactly**, so the review is always a Friday, always the same Friday, and there are **thirteen of them in 2027**. There are no holidays here and nothing gets moved: **every fourth Friday, thirteen times, and a review that moves is a review that is skipped.**
 
@@ -106,7 +106,7 @@
 
 ---
 
-## G. The Open-Weight Position — four claims about whose weights do the work
+## G. The Open-Weight Position — five claims about whose weights do the work, and on what timetable
 
 | # | The claim | The falsifier | Threshold | Evidence required | Verdict | Status |
 |---|---|---|---|---|---|---|
@@ -114,6 +114,10 @@
 | **W2** | An **open-weight layout-intent pipeline** (model writes intent, deterministic compiler plus independent verifier emits the artifact) is sufficient for our own parts | no buildable artifact is produced without a closed model in the loop | **one part**, end to end, buildable, gate-clean | the recipe, the intent program, the verifier output, the artifact | 2027-07-02 | open |
 | **W3** | **Cheap open weights beat expensive ones on cost per solved task** on a task harder than a rewrite — build something that must compile and pass a test | the cheap model wins on cost per token and loses on cost per solved task | the cheap open model wins by **any margin**, same gates | the task set, both cost sheets, the gate results | 2027-07-02 | open |
 | **W4** | **Open tooling** (KiCad MCP, Backplane, `tscircuit`, `atopile`) drives a board end to end under `pi` and `herdr` | no open path exists, and routing a board requires a closed tool | one board, **zero** closed-weight or closed-tool calls, DRC clean | the repo, the run log, the DRC report | 2027-10-22 | open |
+
+| **W5** | **Patience pays** — waiting for the open-weight turtle is cheaper than being early with the hare | by 17 December 2027 the gap has not closed **and** the wait has cost a deliverable | the year's spend against the year's built artefacts, in one table | the spend log, the artefact list, the gap series | 2027-12-17 | open |
+
+**W5 is the row that stops section G becoming a religion.** Patience is a strategy with a bill attached; the day the bill arrives and nothing is built, the position was procrastination and the register says so in the same column where every other claim gets its verdict. **Patience without a clock is a mood. Patience with a clock is a bet.**
 
 **The row that can falsify the whole repository is W1.** If open weights are still twenty points behind the frontier on real production boards in April 2027, then the fifth bet was early, and the honest revision says so — it does not quietly stop quoting the number. **A repository that refuses the closed model and hides the gap is doing the same thing as the vendor it refuses: selling a narrative instead of a measurement.**
 
