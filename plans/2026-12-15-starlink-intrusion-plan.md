@@ -1,6 +1,25 @@
 # Catching whoever is on my Starlink — a dated plan and an evidence kit
 
-**2026-12-15 · a personal security plan, not a published paper.** This file lives in a public repository, so every device identifier below is a **placeholder**. The filled-in copy — MAC addresses, hostnames, signal readings, the neighbour's name — goes in `~/security/` on this machine and never in git.
+**2026-12-15 · public on purpose.** There is no secret in this document worth keeping: every step is ordinary, every tool is free, and anybody with a router could run it. Hiding the method would only protect the person on my network. **So it is published, and it is meant to be read by them.**
+
+---
+
+## Notice to whoever is doing this
+
+**I know you are on my connection.** The plan below is how I find out *which* device, *when*, and *how far away*, and I am writing it in public so there is no misunderstanding about the direction this goes.
+
+**You are not clever. You are a dufus with a saved password and a neighbour's Wi-Fi.** One password rotation ends your access, and a log rotation ends your traces.
+
+**The message, in full:**
+
+1. **Every log you generate is already hashed and copied**, dated, with a timeline a deputy can read in one page.
+2. **I am not going to be sneaky about removing you.** I will be methodical. The evidence stays; your access goes; the next person who knocks on that Wi-Fi gets the same treatment in the same order.
+3. **If you make this expensive for me, I will make it permanent for you** — not with a clever trick, with the ordinary machinery: a report number, a county attorney, and a router you no longer hold a key to.
+4. **I will eliminate the problem, and leave nothing of you on this network** — not your lease, not your association, not your MAC in any future log.
+
+**Take the Wi-Fi out of your phone's saved networks and this document stops being about you.** Stay on it and it becomes a file with your device in it.
+
+*This is not a threat of anything but consequences. I am one man with a logger, a hash and a telephone, and that is enough.*
 
 ---
 
@@ -16,7 +35,7 @@ Five different problems look identical from the outside, and only three of them 
 | 4 | A rogue AP or repeater plugged into a LAN port | Yes — trespass on my network | trace the cable, then report |
 | 5 | **Nobody.** Congestion, obstruction, an oversubscribed cell, or a smart TV uploading 100 GB | No | fix the network, not the "hacker" |
 
-**Cases 2 and 5 are more common than 1.** Rule them out before spending a night on attribution.
+**Cases 2 and 5 are more common than 1.** Rule them out before spending a night on attribution — and yes, I know that order is less exciting than accusing a neighbour.
 
 ## 1. What the hardware will and will not give me
 
@@ -25,10 +44,12 @@ Measured on this terminal, and read off Starlink's own documentation.
 | Fact | Consequence for the plan |
 |---|---|
 | The Starlink router's **Network screen** lists devices by IP, MAC, radio (2.4/5 GHz/ethernet) and signal strength | good for triage, no history, not evidence on its own |
-| Starlink support states the router **provides no per-device usage breakdown** and that it does not monitor destinations | **the dish cannot produce my evidence. My own logging has to** |
+| Starlink support states the router **provides no per-device usage breakdown**, and that Starlink does not monitor destinations | **the dish cannot produce my evidence. My own logging has to** |
 | **Debug Data** dumps dish orientation, obstruction, GPS and router configuration | pull it dated; it is the one thing Starlink can be handed directly |
-| On WPA2/3 each client's traffic is encrypted separately | I can lawfully record **metadata** — MAC, hostname, first/last seen, association times, RSSI, byte counters, DNS names — and nothing of their payload |
+| On WPA2/3 each client's traffic is encrypted separately | I can lawfully record **metadata** — MAC, hostname, first/last seen, association times, RSSI, byte counters, DNS names — and none of their payload |
 | Consumer CPE keeps almost no log by default | a second router or a small sensor is required, and it is the whole of the work |
+
+**My own two facts, published because they are not secrets:** the gateway is `192.168.1.1`, MAC `74:24:9f:50:98:4c` (OUI lookup returns *TIBRO Corp.* — the sort of vendor a CPE maker registers; worth confirming, not assuming). Everything on this network hands out from that box.
 
 ## 2. Tonight — 40 minutes, and everything else depends on it
 
@@ -41,7 +62,7 @@ Measured on this terminal, and read off Starlink's own documentation.
 | **1.5** | `timedatectl status` — clock synchronised | "System clock synchronized: yes" — **a log with a wrong clock is worth nothing to a deputy** |
 | **1.6** | Start the baseline: one speed test per hour at `:00`, saved to `speed.csv` (template in §7) | 24 rows by tomorrow, 168 by the week end |
 
-**Signal strength is the cheapest discriminator.** My own devices sit at −40 to −60 dBm indoors. A neighbour at 100 m reads −75 to −85. **A strong unknown is inside the house or on the property.**
+**Signal strength is the cheapest discriminator.** My own devices sit at −40 to −60 dBm indoors. A neighbour at 100 m reads −75 to −85. **A strong unknown is inside the house or on the property** — which is a different conversation than one at the fence.
 
 ## 3. Build the sensor
 
@@ -66,7 +87,7 @@ sha256sum /var/log/dnsmasq.log >> ~/security/hashes.txt
 
 | Test | What it produces | The trap it avoids |
 |---|---|---|
-| **MAC OUI lookup** for every unknown | manufacturer | "unknown" is not an identity |
+| **MAC OUI lookup** for every unknown | manufacturer (Apple, Samsung, Espressif, Tuya) | "unknown" is not an identity |
 | **DHCP hostname** | `iPhone-de-Kevin`, `DESKTOP-4F2J`, default names | default names mark a device someone plugged in |
 | **RSSI history** | distance class: inside / yard / 100 m | a strong signal rules out the road |
 | **Cadence** | when it joins and leaves | matches a shift pattern, or a car in the drive |
@@ -75,6 +96,8 @@ sha256sum /var/log/dnsmasq.log >> ~/security/hashes.txt
 | **My own cameras** | a vehicle or a person at the fence, timestamped | physical evidence I am entitled to, on my own property |
 
 **The strongest package is an exclusion plus a correlation:** every known device accounted for, one unknown left, its signal says it is outside the house, its associations line up with one person's presence, and throughput recovers the moment it is blocked — three times, dated.
+
+**What I will not publish here** is the filled-in version of that table. Not to hide the method — because a half-finished accusation against a named neighbour is not evidence, it is libel with timestamps. The filled table lives in `~/security/` until it has a report number on it.
 
 ## 5. Preserve it like a stranger in a suit will read it
 
@@ -126,7 +149,7 @@ chain-of-custody: files copied from router and this host on 2026-12-16, original
 
 ```csv
 date,time_local,event,evidence_file,hash_prefix
-2026-12-16,18:52,unknown device associated (2.4 GHz, -82 dBm),app-2026-12-16.png,f3a9c1
+2026-12-16,18:52,unknown device associated (2.4 GHz -82 dBm),app-2026-12-16.png,f3a9c1
 2026-12-16,19:00,downlink 182 -> 9.1 Mbit/s,speed.csv,—
 2026-12-16,19:31,device blocked; link recovered to 176 Mbit/s,speed.csv,—
 ```
@@ -137,7 +160,7 @@ date,time_local,event,evidence_file,hash_prefix
 |---|---|---|
 | **County sheriff** | theft of service / unauthorised access; a visit or a warning | the one-page timeline, the device table, the block-test results |
 | **County attorney** | decides whether it is chargeable, and names the statute | the same, plus the signed statement |
-| **Starlink support** | account takeover, terms abuse, and confirming my terminal's totals | the Debug Data dump, the dates, the device list |
+| **Starlink support** | account takeover, terms abuse, confirming my terminal's totals | the Debug Data dump, the dates, the device list |
 | **IC3** | fraud, identity, interstate pattern | the same package; it is a filing, not a case |
 
 Iowa is one-party consent for conversations I am part of. **That does not license recording other people's communications** — which is exactly why this plan captures metadata and headers, not their traffic.
