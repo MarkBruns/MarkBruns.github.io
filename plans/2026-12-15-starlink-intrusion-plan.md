@@ -1,0 +1,183 @@
+# Catching whoever is on my Starlink — a dated plan and an evidence kit
+
+**2026-12-15 · a personal security plan, not a published paper.** This file lives in a public repository, so every device identifier below is a **placeholder**. The filled-in copy — MAC addresses, hostnames, signal readings, the neighbour's name — goes in `~/security/` on this machine and never in git.
+
+---
+
+## 0. What "someone is using my Starlink" can actually be
+
+Five different problems look identical from the outside, and only three of them are crimes.
+
+| # | What it is | A crime? | The response |
+|---|---|---|---|
+| 1 | A neighbour or former guest on the Wi-Fi | Yes — theft of service, unauthorised access | evidence, then rotate the key |
+| 2 | **My own device** compromised and using the link | No — I am the victim, laterally | clean the device, same logging |
+| 3 | Someone with my **Starlink account** credentials, adding or renaming devices | Yes — account takeover | Starlink support, account logs, then the sheriff |
+| 4 | A rogue AP or repeater plugged into a LAN port | Yes — trespass on my network | trace the cable, then report |
+| 5 | **Nobody.** Congestion, obstruction, an oversubscribed cell, or a smart TV uploading 100 GB | No | fix the network, not the "hacker" |
+
+**Cases 2 and 5 are more common than 1.** Rule them out before spending a night on attribution.
+
+## 1. What the hardware will and will not give me
+
+Measured on this terminal, and read off Starlink's own documentation.
+
+| Fact | Consequence for the plan |
+|---|---|
+| The Starlink router's **Network screen** lists devices by IP, MAC, radio (2.4/5 GHz/ethernet) and signal strength | good for triage, no history, not evidence on its own |
+| Starlink support states the router **provides no per-device usage breakdown** and that it does not monitor destinations | **the dish cannot produce my evidence. My own logging has to** |
+| **Debug Data** dumps dish orientation, obstruction, GPS and router configuration | pull it dated; it is the one thing Starlink can be handed directly |
+| On WPA2/3 each client's traffic is encrypted separately | I can lawfully record **metadata** — MAC, hostname, first/last seen, association times, RSSI, byte counters, DNS names — and nothing of their payload |
+| Consumer CPE keeps almost no log by default | a second router or a small sensor is required, and it is the whole of the work |
+
+## 2. Tonight — 40 minutes, and everything else depends on it
+
+| Step | Action | Done when |
+|---|---|---|
+| **1.1** | Inventory every device I own that has ever joined the Wi-Fi | a list of expected MACs and hostnames |
+| **1.2** | Compare it against the app's Network screen | every entry matches, or is marked **UNKNOWN** |
+| **1.3** | App → Settings → Advanced → **Debug Data**, saved as `starlink-debug-2026-12-15.json` | a dated file I can hand to anyone |
+| **1.4** | Turn off Wi-Fi on my own devices one at a time, refreshing the list | each entry disappears when its owner does |
+| **1.5** | `timedatectl status` — clock synchronised | "System clock synchronized: yes" — **a log with a wrong clock is worth nothing to a deputy** |
+| **1.6** | Start the baseline: one speed test per hour at `:00`, saved to `speed.csv` (template in §7) | 24 rows by tomorrow, 168 by the week end |
+
+**Signal strength is the cheapest discriminator.** My own devices sit at −40 to −60 dBm indoors. A neighbour at 100 m reads −75 to −85. **A strong unknown is inside the house or on the property.**
+
+## 3. Build the sensor
+
+| Option | Cost | What it yields |
+|---|---|---|
+| **A. Starlink in bypass + my own router/AP that logs** | a spare router with OpenWrt, or a small AP | DHCP leases, association log, per-MAC counters, RSSI history — the full set |
+| **B. Keep the Starlink router, run my own DNS** | £0 — this machine, `dnsmasq` plus `tcpdump` | every name resolved, by client IP, and nothing else |
+| **C. Laptop as a bridge, `tcpdump` to pcap** | £0 | headers and timestamps, but blind to anything not in my path |
+| **D. The app alone** | £0 | a live list with no history — triage only |
+
+**Do B tonight, A this week.** Set **static DHCP leases** so a MAC keeps one IP; an incident log full of reassigned addresses is an incident log a defence attorney takes apart.
+
+```bash
+# B, in outline — log names, resolve by client, keep the originals
+sudo systemctl stop systemd-resolved
+sudo dnsmasq --log-queries --log-facility=/var/log/dnsmasq.log --address=/#/1.1.1.1
+# then point the router's DHCP DNS at this machine, and hash the log daily
+sha256sum /var/log/dnsmasq.log >> ~/security/hashes.txt
+```
+
+## 4. Attribution — turning a list into a person
+
+| Test | What it produces | The trap it avoids |
+|---|---|---|
+| **MAC OUI lookup** for every unknown | manufacturer | "unknown" is not an identity |
+| **DHCP hostname** | `iPhone-de-Kevin`, `DESKTOP-4F2J`, default names | default names mark a device someone plugged in |
+| **RSSI history** | distance class: inside / yard / 100 m | a strong signal rules out the road |
+| **Cadence** | when it joins and leaves | matches a shift pattern, or a car in the drive |
+| **Correlation with symptoms** | the same minutes latency spikes | causation needs a repeated pairing, not one bad evening |
+| **Controlled block** | 30 min blocked, 30 min allowed, three times | the A/B that a prosecutor, an insurer and I will all believe |
+| **My own cameras** | a vehicle or a person at the fence, timestamped | physical evidence I am entitled to, on my own property |
+
+**The strongest package is an exclusion plus a correlation:** every known device accounted for, one unknown left, its signal says it is outside the house, its associations line up with one person's presence, and throughput recovers the moment it is blocked — three times, dated.
+
+## 5. Preserve it like a stranger in a suit will read it
+
+| Rule | Why |
+|---|---|
+| **Hash every file** and record the hash in a separate log | proves nothing was edited afterwards |
+| **Never edit a log** — copy it, annotate the copy | an edited original is a destroyed original |
+| **Screenshots with a visible clock** in frame | what a jury understands |
+| **One timeline table**: date, time, event, evidence file, hash | the deputy reads one page or nothing |
+| **Keep the originals** on a disk I do not touch again | chain of custody for a one-man case is "I did not modify it" |
+| **A plain-sentence statement**, dated and signed | "At 19:42 on 2026-12-16 the link fell from 180 to 9 Mbit/s…" |
+
+## 6. Stop it — but only after §5
+
+**Evidence first, lock after.** Rotating the key destroys a record I have not finished collecting.
+
+1. Copy and hash every log and screenshot.
+2. New Wi-Fi password; change the **SSID** too so a saved profile stops retrying.
+3. Disable WPS and any unused guest network; WPA3 where the devices support it.
+4. Change the **Starlink account password**, enable 2FA, review account and device history.
+5. Reconnect in order: phone, laptop, mesh/APs, work devices, cameras, TVs, the rest.
+
+## 7. The templates
+
+**`speed.csv` — one row per hour, appended, never rewritten**
+
+```csv
+date,time_local,down_mbps,up_mbps,latency_ms,jitter_ms,unknown_devices,suspect_online,note
+2026-12-15,19:00,182.4,14.2,31,4,1,no,baseline
+2026-12-16,19:00,9.1,2.0,210,88,1,yes,suspect joined 18:52
+```
+
+**`devices.csv` — the inventory and the suspects**
+
+```csv
+mac,oui_vendor,dhcp_hostname,ip_first_seen,ip_last_seen,radio,rssi_dbm,first_seen,last_seen,status,evidence_file
+aa:bb:cc:00:11:22,Espressif,ESP_4F2J,192.168.1.57,192.168.1.57,2.4,-82,2026-12-15T18:52,2026-12-16T20:10,UNKNOWN,app-2026-12-16.png
+```
+
+**`hashes.txt` — one line per artifact, appended, with a witness line**
+
+```text
+2026-12-16T20:15:03-06:00  f3a9c1…  app-2026-12-16.png   19,482,331 bytes
+2026-12-16T20:15:04-06:00  7b22e0…  dnsmasq-2026-12-16.log
+chain-of-custody: files copied from router and this host on 2026-12-16, originals untouched, hashes taken immediately
+```
+
+**`timeline.csv` — the one page a deputy reads**
+
+```csv
+date,time_local,event,evidence_file,hash_prefix
+2026-12-16,18:52,unknown device associated (2.4 GHz, -82 dBm),app-2026-12-16.png,f3a9c1
+2026-12-16,19:00,downlink 182 -> 9.1 Mbit/s,speed.csv,—
+2026-12-16,19:31,device blocked; link recovered to 176 Mbit/s,speed.csv,—
+```
+
+## 8. Who gets it
+
+| Recipient | What they can do | What to send |
+|---|---|---|
+| **County sheriff** | theft of service / unauthorised access; a visit or a warning | the one-page timeline, the device table, the block-test results |
+| **County attorney** | decides whether it is chargeable, and names the statute | the same, plus the signed statement |
+| **Starlink support** | account takeover, terms abuse, and confirming my terminal's totals | the Debug Data dump, the dates, the device list |
+| **IC3** | fraud, identity, interstate pattern | the same package; it is a filing, not a case |
+
+Iowa is one-party consent for conversations I am part of. **That does not license recording other people's communications** — which is exactly why this plan captures metadata and headers, not their traffic.
+
+**Calibrated expectation:** a neighbour stealing Wi-Fi is usually a warning letter, a civil demand, or nothing, unless there is provable loss or fraud. Build the package anyway — the same evidence wins an argument with Starlink, with an insurer, and with myself at 02:00.
+
+## 9. Legal lines not to cross
+
+| Never | Because |
+|---|---|
+| Access their device, account or files | that is the crime I am reporting, wearing my shoes |
+| Capture the payload of their sessions | federal and state wiretap exposure, even on my own network |
+| "Hack back", jam or deauthenticate out of revenge | interference with communications; converts me into the defendant |
+| Bait someone into joining a honeypot to manufacture a crime | a criminalised *invitation* is the first exhibit a defence attorney reaches for |
+| Leave it running for weeks without acting | looks like consent, and consent defeats "unauthorised" |
+
+## 10. What would make this fail
+
+| Failure | The tell | The stop |
+|---|---|---|
+| Chasing a ghost | the "unknown" device disappears when my own TV is switched off | finish the inventory before the accusation |
+| Logs with no clock discipline | timestamps off by minutes, or the wrong timezone | NTP before day one |
+| Evidence collected after the key rotation | nothing left to show | §5 before §6, always |
+| One bad evening called a pattern | a single latency spike, no A/B | three dated block tests or it did not happen |
+| Making it personal | I start watching a neighbour's house | hand it to the sheriff and stop |
+
+---
+
+## The dated sequence
+
+| Date | What happens | Done when |
+|---|---|---|
+| **2026-12-15 Tue** | inventory, Debug Data, clock check, baseline started | §2 complete, `speed.csv` exists |
+| **2026-12-16 Wed** | own DNS logging (option B), static leases | a day of names, by client, hashed |
+| **2026-12-18 Fri** | a logging router or AP (option A), if the list is still unexplained | association history for 24 h |
+| **2026-12-19 Sat** | the controlled block test, three pairs | nine rows, three recoveries |
+| **2026-12-20 Sun** | the package: timeline, devices, hashes, statement | a folder a stranger can follow |
+| **2026-12-21 Mon** | rotate the key and the SSID, change the account password, enable 2FA | the suspect cannot return |
+| **on or before 2026-12-31** | call the county sheriff with the package; file with IC3 if there is fraud | a report number, or a written reason from the deputy |
+
+**The rule the whole plan rests on:** a log with no clock, no hash and no baseline is an opinion. **The baseline is taken before anything is changed, or this plan is worthless.**
+
+*Soli Deo gloria.*
