@@ -19,6 +19,18 @@
 
 **Take the Wi-Fi out of your phone's saved networks and this document stops being about you.** Stay on it and it becomes a file with your device in it.
 
+### What you are
+
+**This is not something a victim does.** Nobody is a victim here except the man paying the bill. What you are doing is **parasitism**: attaching to somebody else's resources, taking the service, paying nothing, and mistaking the absence of consequence for cleverness.
+
+**Parasites get removed.** That is not an insult, it is a description of the outcome, and it is the outcome here. You will be removed from this network completely — and the removal will be ordinary, documented, and finished, which is worse for you than anything clever would have been.
+
+### What it costs me
+
+**I am not asking to be left alone quietly, and I am not trading my peace for yours.** I have priced this: hours, hardware, a formal report, a courtroom if it comes to one. **I will pay whatever it costs**, and I am still going. **The one thing I will not pay is another month of feeding you.**
+
+**Read that as a promise about my own conduct and nothing else.** No threat to your body, your property or your household is in this document, and none is coming. What is coming is a rotation, a report number, and a router you no longer hold a key to — and I will still be here, unhurried, with the clock synchronised.
+
 *This is not a threat of anything but consequences. I am one man with a logger, a hash and a telephone, and that is enough.*
 
 ---
