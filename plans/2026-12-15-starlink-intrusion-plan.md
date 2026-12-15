@@ -177,6 +177,43 @@ date,time_local,event,evidence_file,hash_prefix
 
 Iowa is one-party consent for conversations I am part of. **That does not license recording other people's communications** — which is exactly why this plan captures metadata and headers, not their traffic.
 
+### 8.1 The second target — whoever pays his bill
+
+**A letter to the person who pays for his household ends this faster than any log I can collect.** He has nothing to lose; they have a lease, a reputation, a parental duty, or an employer's policy to lose. That is the lever.
+
+| Who | Why the letter lands | What to enclose |
+|---|---|---|
+| **The landlord**, if the property is rented | a tenant consuming a neighbour's service is a nuisance and often a lease term | the dated timeline and the device list — never a capture, never a threat |
+| **The parent or account holder**, if the device belongs to a minor | they own the device, the liability and the consequence | the device entry (MAC, hostname, first seen) and the block-test result |
+| **The employer**, if it is a company laptop | corporate devices are managed, named, and dated in a way a home device is not | the hostname and OUI, plus the hours it joined — the hours are the accusation |
+| **The school**, if it is a school-issued device | districts have acceptable-use policies and an IT department that will act | the same three facts, dated |
+
+**The rules for the letter, and they are the whole of it:** one page, dated, no adjectives, one ask, one deadline, and a copy of the *evidence list* — never the capture itself, and never a threat. **A letter that reads like an accusation gets ignored; a letter that reads like an invoice gets answered.**
+
+```text
+[DATE]
+
+Re: unauthorised use of my internet service by a device at [ADDRESS / UNIT],
+    observed [FIRST SEEN] to [LAST SEEN]
+
+On the dates listed, a device I do not own joined my private network and used my
+paid service. I have the router list, the signal readings and the connection times,
+and I will provide them on request.
+
+I am asking you to remove my network from that device, and to confirm in writing
+that it has been done, by [DATE + 14 DAYS].
+
+If it continues past that date I will report it to the county sheriff as theft of
+service and pass the same records to them.
+
+I am not asking for money and I am not interested in an argument. I want the
+device off my network.
+
+[SIGNATURE] · [PHONE] · [EMAIL]
+```
+
+**Escalation order, so nothing is done twice:** letter to the bill-payer → fourteen days → county sheriff with report number → civil demand only if there is provable loss. **The letter is not the soft option; it is the cheapest way to win**, and it creates a dated record that the device was reported and ignored.
+
 **Calibrated expectation:** a neighbour stealing Wi-Fi is usually a warning letter, a civil demand, or nothing, unless there is provable loss or fraud. Build the package anyway — the same evidence wins an argument with Starlink, with an insurer, and with myself at 02:00.
 
 ## 9. Legal lines not to cross
