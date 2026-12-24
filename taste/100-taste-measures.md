@@ -1,8 +1,7 @@
 # 100 measures of TASTE: DOWNTIME, doing less, and making the agents do far more
 
-**Mark Bruns · 2026-12-24 · v0.4 — TASTE is the standard, DOWNTIME is the measure**
+**Mark Bruns · 2026-12-24 · v0.4 (pre-1.0.) — TASTE is the standard, DOWNTIME is the measure**
 
-**Status: v0.4, pre-1.0.** The prompt is not right yet. This list is still being shaped; v1 is earned when the prompt is correct and the 100 items have survived a quarter of blocks.
 
 ## What TASTE is
 
@@ -783,11 +782,7 @@ The test for the whole year: is there any part of the day that cannot proceed be
 
 ## Changelog
 
-| Version | Date | What changed |
-|---|---|---|
-| v0.1 | 2026-12-24 | first brainstorm: ten families of ten, four sentences, a "done when" test |
-| v0.2 | 2026-12-24 | DOWNTIME rewrite: do less, agents do far more, no nicer |
-| v0.3 | 2026-12-24 | coach's register, two verified KJV Scriptures per item, SMART-ready done-when |
-| v0.4 | 2026-12-24 | folder renamed /taste, the philosophical "What TASTE is" opener, pre-1.0 status |
-
-**Not v1 yet.** v1 comes when the prompt is correct and a quarter of the ledger has kept what survived.
+- v0.1 — first brainstorm
+- v0.2 — DOWNTIME, do less, agents do more
+- v0.3 — coach register, two KJV Scriptures, SMART-ready
+- v0.4 — /taste, "What TASTE is" opener
