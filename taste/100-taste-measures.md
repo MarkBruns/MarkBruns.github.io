@@ -1,4 +1,6 @@
-# 100 measures of TASTE: DOWNTIME, doing less, and making the agents do far more
+# 100 brainstormed ideas ... to develop workable measures of TASTE ... for DOWNTIME, doing less, and making AI / multi-agentic workflows do far FAR more
+
+*These are not yet SMART objective RESOLUTIONS/plans to improve discipline yet ... they are only ideas that I am thinking about.*
 
 **Mark Bruns · 2026-12-24 · v0.4 (pre-1.0.) — TASTE is the standard, DOWNTIME is the measure**
 
