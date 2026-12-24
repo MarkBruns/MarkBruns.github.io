@@ -4,7 +4,7 @@
 
 **Cross-reference:** the standard these opportunities serve is in [100-taste-measures.md](100-taste-measures.md); the folder entry point is [README.md](README.md).
 
-A standing survey of what now exists in agentic systems that I can be grateful for and exploit: the pi.dev and herdr ecosystem, Omarchy, OpenRouter and open-weight models, Hugging Face releases, and the consequential arXiv pre-prints. Gratitude here is not a feeling; it is an inventory taken with a ledger. Each entry says what exists, what it simplifies, the move to make, and whether the move is now or watch.
+A standing survey [and will be update every week or so] of what now exists in agentic systems that I can be grateful for and exploit: the pi.dev and herdr ecosystem, Omarchy, OpenRouter and open-weight models, Hugging Face releases, and the consequential arXiv pre-prints. Gratitude here is not a feeling; it is an inventory taken with a ledger. Each entry says what exists, what it simplifies, the move to make, and whether the move is now or watch.
 
 **100 areas, in five parts.** Implement now (1–48), watch and harvest this quarter (49–65), watch the research (66–85), and build or contribute in the open (86–100). The verdict line is the only part that is a promise. Verify tool names and versions before relying on them; the register records the direction, not a warranty.
 
