@@ -21,7 +21,7 @@ taxes his existence. He will need to lose friends and anger the idiots. That is 
 
 | File | What it is |
 |---|---|
-| [100-simplification-measures.md](100-simplification-measures.md) | 100 measures sorted by the eight DOWNTIME letters — twelve per letter (13 Movement, 15 Ego), four sentences each, every one with a "done when" test |
+| [100-simplification-measures.md](100-simplification-measures.md) | 100 measures sorted by the eight DOWNTIME letters — twelve per letter (13 Movement, 15 Ego) — each one four sentences in a coach's register, two verified KJV Scriptures with their gist, and a "Done when" test ready to become a SMART objective |
 
 ## Counts by section
 
@@ -35,6 +35,13 @@ taxes his existence. He will need to lose friends and anger the idiots. That is 
 | I · Inventory | 61–72 |
 | M · Movement | 73–85 |
 | E · Ego | 86–100 |
+
+## The standard on every item
+
+Four sentences in a coach's register, then **two different Scriptures** (KJV, every reference checked
+against the text, each with its gist), then a **Done when** pass/fail test. The Done-when line already
+supplies the Measurable and the Time-bound; the four sentences supply Specific, Achievable and
+Relevant. Turning the chosen few into SMART objectives is a fill-in, not a rewrite.
 
 ## Where to start
 
