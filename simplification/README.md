@@ -1,34 +1,55 @@
 # /simplification
 
-One table of contents for the simplification work: making life SMALLER and therefore better —
-fewer moving parts, fewer decisions, nothing carried in the head, nobody's cooperation required.
+**The 2027 resolution is DO LESS, and the agents do far, far, far, far, FAR more.**
+Simplicity is elegance, and LEAN is Learning To See Waste. The waste has eight letters and the
+acronym is the spine of everything in this folder:
+
+| Letter | Waste | What it means here |
+|---|---|---|
+| **D** | Diffs | rework between the output given and the output that should have come from the same input |
+| **O** | Overproduction | the second plan, the fourth project, the page nobody reads |
+| **W** | Waiting | waiting on a person, a queue, a reply, a fetch, a morning decision |
+| **N** | NotListening | the correction made twice, the body ignored, the verse skimmed, the data not read |
+| **T** | Transport | trips, copies, re-fetches, format shifts, anything moved instead of referenced |
+| **I** | Inventory | pantry, tools, repos, subscriptions, commitments, open tabs |
+| **M** | Movement | the body is the platform; 15 blocks is 15 drills |
+| **E** | Ego | the apology reflex, the hedge, the wish to be liked, the tolerance of stupidity — especially his own |
+
+**The stance:** not nicer. NICE is EVIL because it enables EVIL. Simplicity is martial arts,
+information security, and the elimination of anyone who uses his things without permission or
+taxes his existence. He will need to lose friends and anger the idiots. That is the plan working.
 
 | File | What it is |
 |---|---|
-| [100-simplification-measures.md](100-simplification-measures.md) | 100 tactical measures, ten families of ten, four sentences each, every one with a "done when" test |
+| [100-simplification-measures.md](100-simplification-measures.md) | 100 measures sorted by the eight DOWNTIME letters — twelve per letter (13 Movement, 15 Ego), four sentences each, every one with a "done when" test |
 
-## The ten families
+## Counts by section
 
-| # | Family | Simplifies |
-|---|---|---|
-| 1–10 | Time and the Rule | the day's decisions |
-| 11–20 | Prayer and the inner life | the soul's bookkeeping |
-| 21–30 | Body, drills, mobility | the training question |
-| 31–40 | Food, house, money | the running cost of living |
-| 41–50 | Attention and joy | the input stream |
-| 51–60 | Harness and machine | the cost and upkeep of the agent |
-| 61–70 | Knowledge and the book | memory and retrieval |
-| 71–80 | Soil and the two lots | the first observatory |
-| 81–90 | Measurement and review | the feedback loop |
-| 91–100 | Logistics and the body's platform | the friction of the everyday |
+| Section | Items |
+|---|---|
+| D · Diffs | 1–12 |
+| O · Overproduction | 13–24 |
+| W · Waiting | 25–36 |
+| N · NotListening | 37–48 |
+| T · Transport | 49–60 |
+| I · Inventory | 61–72 |
+| M · Movement | 73–85 |
+| E · Ego | 86–100 |
 
-## The first five to try
+## Where to start
 
-1. **#1** one command for the morning dispatch — everything else reads from the card.
-2. **#3** one weekly plan, one file, under 400 words.
-3. **#52** cost per artifact — the number that disciplines the OpenRouter spend.
-4. **#63** one inbox, emptied every Saturday.
-5. **#71** six staked sample points per lot — the soil work starts here.
+**#26** the card before the man arrives · **#38** a correction made twice becomes a rule ·
+**#68** one key and one cap · **#87** the standing refusal · **#93** the hedge stripped ·
+**#91** the machine audited by script.
+
+Six items, one a week for six weeks; the agents run the rest.
+
+## The test of the year
+
+Did the agent's share of the work go UP by a factor of five while the man's block count went DOWN?
+If the agents did more and the man did less, the simplification worked. If the man worked the same
+hours and the agents were merely present, nothing was simplified — the waste just got a new coat of
+paint.
 
 ## Publishing
 
