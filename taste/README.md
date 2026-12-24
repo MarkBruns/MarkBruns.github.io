@@ -28,6 +28,7 @@ his existence. He will need to lose friends and anger the idiots. That is the pl
 
 | File | What it is |
 |---|---|
+| [agentic-opportunities-gratitude-register.md](agentic-opportunities-gratitude-register.md) | 100 agentic opportunities as a standing gratitude register: what exists now, what it simplifies, the move, and a now-or-watch verdict |
 | [100-taste-measures.md](100-taste-measures.md) | 100 measures sorted by the eight DOWNTIME letters — twelve per letter (13 Movement, 15 Ego) — each four sentences in a coach's register, two verified KJV Scriptures with their gist, and a "Done when" test ready to become a SMART objective |
 
 ## The waste has eight letters
