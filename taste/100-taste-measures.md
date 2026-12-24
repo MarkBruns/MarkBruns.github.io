@@ -5,6 +5,8 @@
 **Mark Bruns · 2026-12-24 · v0.4 (pre-1.0.) — TASTE is the standard, DOWNTIME is the measure**
 
 
+**Cross-reference:** the standing survey of what now exists to exploit — agentic dev and multi-agent workflows — is in [agentic-opportunities-gratitude-register.md](agentic-opportunities-gratitude-register.md). Folder entry point: [README.md](README.md).
+
 ## What TASTE is
 
 **TASTE is the recognition of the way the Universe is actually built, and the refusal to live any other way.**
