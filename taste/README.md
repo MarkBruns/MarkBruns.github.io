@@ -1,5 +1,7 @@
 # /taste
 
+**Version: v0.4, pre-1.0.** The prompt is not right yet; the list is still being shaped.
+
 **TASTE is the recognition of the way the Universe is actually built, and the refusal to live any
 other way.** The Universe is designed on extremely simple, austere principles — a handful of laws,
 no decoration, nothing added that does not do work, nothing left that can be removed. Asceticism,
