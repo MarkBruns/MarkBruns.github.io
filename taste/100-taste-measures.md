@@ -1,10 +1,22 @@
-# 100 simplification measures: DOWNTIME, doing less, and making the agents do far more
+# 100 measures of TASTE: DOWNTIME, doing less, and making the agents do far more
 
-**Mark Bruns · 2026-12-24 · v3 — DOWNTIME spine, coach's standard, two verified Scriptures on every item**
+**Mark Bruns · 2026-12-24 · v4 — TASTE is the standard, DOWNTIME is the measure, two verified Scriptures on every item**
+
+## What TASTE is
+
+**TASTE is the recognition of the way the Universe is actually built, and the refusal to live any other way.**
+
+The Universe is not complicated. It is designed on extremely simple, austere principles — a handful of laws, no decoration, nothing added that does not do work, nothing left that can be removed. That is not a metaphor for design; it is the standard. Asceticism, elegance, extreme simplicity: three sides of one thing, and the whole of it is what I call my TASTE.
+
+Most human design is shit. Complicated, redundant, padded, committee-built, made to look like work and to sell the next upgrade. The gadgets, the vehicles, the spaceships, the software, and most of what humans build with AI, are junky in exactly this way — they are complicated because the maker did not have the taste to make them simple, or had an incentive to make them complicated. I detest idiotic human designs for complicated things. I do not want them; I do not want them in my house; I do not need them explained or improved; and I am not obliged to be polite about it.
+
+**My TASTE is extremely expensive.** Humans can afford junky gadgets and vehicles and spaceships and AI — they cannot afford my TASTE. It costs nothing in dollars and everything in refusal: the second draft, the fourth project, the hedged sentence, the meeting, the gadget with a feature it never uses, the assistant that flatters, the institution offering the shortcut, the friend who taxes the week. Almost nobody can pay that price, which is why almost nobody lives this way and why almost nobody's AI is allowed near mine.
+
+**Taste is a test, not a preference.** Ask it of anything: would the Universe do it this way? If a thing has one reason to exist and nothing left to remove, it passes. If it needs a paragraph to explain why it is there, it is junk. That test is what the hundred items below are for. Each one is a refusal of a junky human design and an acceptance of the austere alternative, and the measure is DOWNTIME, because waste is what complicated things are made of.
 
 **The 2027 resolution is to DO LESS.** Not to be comfortable, not to make life easier — to be elegant: fewer moves, fewer artifacts, fewer words, fewer people with a claim on the schedule, and every remaining move executed by an agent instead of by hand. **The point of doing less is that the agents do far, far, far, far, FAR more than they did in 2026.** Doing less by hand is how a man has time left to think; doing less with the agents idle is just laziness with a better vocabulary.
 
-**Where simplicity comes from.** LEAN is Learning To See Waste, and the waste has a name with eight letters:
+**Where the waste is counted.** LEAN is Learning To See Waste, and the waste has a name with eight letters:
 
 | Letter | Waste | What it means in this household |
 |---|---|---|
@@ -19,7 +31,7 @@
 
 **Every item attacks one letter.** The definition is a made-up acronym; the discipline is not. Twelve items per letter (thirteen for Movement, fifteen for Ego), each one written as a coach would write it for an athlete who is expected to hit the number, not to attempt the standard.
 
-**The stance.** **He does not intend to be nicer.** NICE is EVIL because it enables EVIL: it funds the taxer, protects the checkbook charity, and calls the refusal rude. Part of simplification is therefore martial arts, information security, and the elimination of the people who use his things without permission or do things the easy way by taxing his existence. He will need to lose friends and anger the idiots. That is not a side effect of the plan; it is the plan working.
+**The stance.** **He does not intend to be nicer.** NICE is EVIL because it enables EVIL: it funds the taxer, protects the checkbook charity, and calls the refusal rude. Part of TASTE is therefore martial arts, information security, and the elimination of the people who use his things without permission or do things the easy way by taxing his existence. He will need to lose friends and anger the idiots. That is not a side effect of the plan; it is the plan working.
 
 **How each item is written.** Four sentences in a coach's register — the waste it kills and the standard, the agentic mechanism that does the work instead of the man, the number that makes it visible — then two Scriptures, then the pass/fail test. **The Scriptures are KJV, every reference checked against the text, not recalled from memory.** Each verse carries a short gist so the reason it is there is visible at a glance. On this pass the items are written to become SMART objectives, not to be them: the "Done when" line already supplies the Measurable and the Time-bound, and the sentences before it supply the Specific, the Achievable and the Relevant. When the few are chosen, the SMART objective is a fill-in, not a rewrite.
 
@@ -517,7 +529,7 @@ Every repo carries a last-activity date, an owner and the one thing it is for; a
 **Done when:** the monthly inventory shows a decision on every repo.
 
 **68. One key, one cap, one harness.**
-One OpenRouter key, one daily spend cap, pi as the only harness, nothing else spending on his behalf. The agent reads the spend log nightly and puts the day's total on the card. One place to look is the whole simplification. The standard is thirty straight days under the cap with the number shown.
+One OpenRouter key, one daily spend cap, pi as the only harness, nothing else spending on his behalf. The agent reads the spend log nightly and puts the day's total on the card. One place to look is the whole of the taste. The standard is thirty straight days under the cap with the number shown.
 
 **Scripture:** Luke 16:10 — faithful in least, faithful in much · Matthew 12:36 — every idle word is accounted.
 
@@ -686,7 +698,7 @@ Any access with no use in ninety days is revoked, and the agent does the revocat
 **Done when:** a monthly audit shows no grant unused for ninety days.
 
 **91. The machine is hardened and audited by script.**
-Listening ports, ssh keys, authorized keys, plaintext secrets, browser extensions, startup services — one script, one nightly report, one line per item. The agent does the audit; the man does only the exceptions. Security is simplification because a compromised machine is a year of transport. The standard is a clean nightly report.
+Listening ports, ssh keys, authorized keys, plaintext secrets, browser extensions, startup services — one script, one nightly report, one line per item. The agent does the audit; the man does only the exceptions. Security is taste because a compromised machine is a year of transport. The standard is a clean nightly report.
 
 **Scripture:** Nehemiah 4:9 — we made our prayer, and set a watch day and night · Matthew 24:43 — if the goodman had known the watch, he would have watched.
 
@@ -757,8 +769,10 @@ The test for the whole year: is there any part of the day that cannot proceed be
 
 ---
 
-## What the year's resolution says
+## What TASTE asks of the year
 
 **Do less.** The list is a menu, not a year; the point is that the survivors of a quarter's ledger get kept and the rest are deleted without ceremony. Start with the ones that make the other items automatic: **#26** the card before the man arrives, **#38** a correction made twice becomes a rule, **#68** one key and one cap, **#87** the standing refusal, **#93** the hedge stripped, and **#91** the machine audited by script. That is six items, one a week for six weeks, and the agents run the rest.
 
-**The test of the year:** did the agent's share of the work go UP by a factor of five while the man's block count went DOWN? If the agents did more and the man did less, the simplification worked. If the man worked the same hours and the agents were merely present, nothing was simplified — the waste just got a new coat of paint.
+**The taste test of the year:** did the agent's share of the work go UP by a factor of five while the man's block count went DOWN? If the agents did more and the man did less, the TASTE worked. If the man worked the same hours and the agents were merely present, nothing was simplified — the waste just got a new coat of paint.
+
+**What TASTE is not:** it is not a slogan for a cheaper life, not minimalism as a look, not an excuse to do nothing. Junk is complicated; elegance is the harder path, and it is the only one I will pay for. Do less, expect the agents to do far more, and refuse every design that needed a paragraph to justify its existence.
