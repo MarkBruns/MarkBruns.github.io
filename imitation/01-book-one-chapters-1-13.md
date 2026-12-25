@@ -173,5 +173,3 @@ This is why the blocks are 30 minutes and not a mood. A ship without a helm is a
 **Traces to:** Imitation I.13. **Cross-ref:** `taste/100-taste-measures.md` #26 (the card at 03:45), #36.
 
 ---
-
-*End of Part One. Part Two — Book I, chapters 14–25 and Book II — waits for the signal.*
