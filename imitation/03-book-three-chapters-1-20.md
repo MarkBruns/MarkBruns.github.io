@@ -4,7 +4,7 @@
 
 **Mark Bruns · 2026-12-25 · working draft, written with the agent**
 
-**What this is.** Book III is the dialogue: the soul speaks, Christ answers. I have kept the voices and kept the answers as close to the original as I can without pretending they are mine. Where the soul speaks it speaks as me — the cold house, the 04:00 hour, the Rule, the agents, the ledger. Where Christ answers, the answer is à Kempis's and I have no business improving it. Read it as scripture-adjacent, not as scripture: the Word is the Word, and this book is one man's paraphrase of a paraphrase. Every chapter carries its **Traces to** line. Chapters 21–59 continue in the rest of Part Three.
+**What this is.** Book III is the dialogue: the soul speaks, Christ answers. This a 2026 rewrite of Thomas à Kempis's *The Imitation of Christ* (Benham translation, Project Gutenberg #1653), rewritten in the first person, in my own voice, against the life I am actually living: the cold house, the two lots of edible permaculture with an attempt at a serious soil observatory, the jail ministry on Wednesdays, the heavy bag and the mats, the books I am working on and the repos of the content, the Rule of Bruno agent that does the work of reminding me of the things that I resolve to do less of. Each chapter in this version says what the original Imitation of Christ says and then what it means when the man is me. Each chapter carries a **Traces to** line so the original can be checked beside it, and the resolution that goes with it is coming in Part Five — 313 of them, one for every day of the year that is not a Sabbath.
 
 ---
 

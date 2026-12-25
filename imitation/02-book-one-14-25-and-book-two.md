@@ -4,8 +4,7 @@
 
 **Mark Bruns · 2026-12-25 · working draft, written with the agent**
 
-**What this is.** Book I ends with the exercise of the religious life, the love of solitude, the meditation on death, and the amendment of the whole life; Book II turns inward and stays there. Both are rewritten in the first person, against the life actually being lived, with a **Traces to** line on every chapter so the original can be checked beside it. The 313 daily resolutions traced back through these chapters come in Part Five.
-
+**What this is.** A 2026 rewrite of Thomas à Kempis's *The Imitation of Christ* (Benham translation, Project Gutenberg #1653), rewritten in the first person, in my own voice, against the life I am actually living: the cold house, the two lots of edible permaculture with an attempt at a serious soil observatory, the jail ministry on Wednesdays, the heavy bag and the mats, the books I am working on and the repos of the content, the Rule of Bruno agent that does the work of reminding me of the things that I resolve to do less of. Each chapter in this version says what the original Imitation of Christ says and then what it means when the man is me. Each chapter carries a **Traces to** line so the original can be checked beside it, and the resolution that goes with it is coming in Part Five — 313 of them, one for every day of the year that is not a Sabbath.
 ---
 
 ## Book I, chapters 14–25
