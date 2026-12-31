@@ -1160,20 +1160,58 @@ Two rules. Write it even when the injury is trivial, because the pattern is the 
 
 ## Appendix C — The fifty-two verses, on one page
 
-1. Mark 1:17 · 2. John 1:39 · 3. Matthew 11:29–30 · 4. Philippians 2:5–8
-5. Matthew 3:17 · 6. Romans 8:15 · 7. 1 Peter 2:9 · 8. Galatians 2:20
-9. Joshua 1:9 · 10. Psalm 46:10 · 11. 2 Timothy 1:7 · 12. Mark 4:39
-13. Psalm 40:2 · 14. Micah 7:8 · 15. Proverbs 24:16 · 16. John 13:14
-17. John 10:28 · 18. Matthew 11:28 · 19. Philippians 3:13 · 20. Hebrews 12:1
-21. Galatians 6:2 · 22. Matthew 23:4 · 23. Isaiah 40:31 · 24. John 15:5
-25. Genesis 2:7 · 26. Psalm 150:6 · 27. Job 33:4 · 28. John 20:22
-29. Proverbs 4:26 · 30. Psalm 119:105 · 31. Matthew 14:29–30 · 32. Hebrews 12:2
-33. Matthew 5:9 · 34. Romans 12:18 · 35. Proverbs 15:1 · 36. 1 Thessalonians 5:15
-37. Luke 7:8 · 38. Matthew 26:52 · 39. John 18:11 · 40. Micah 6:8
-41. Psalm 18:2 · 42. Proverbs 18:10 · 43. Psalm 34:4 · 44. John 8:36
-45. Hebrews 12:1 · 46. Isaiah 30:15 · 47. Mark 6:31 · 48. Psalm 127:2
-49. John 13:34 · 50. Matthew 28:19 · 51. Acts 1:8 · 52. 1 Corinthians 3:6
-
+- Mark 1:17
+- John 1:39
+- Matthew 11:29–30
+- Philippians 2:5–8
+- Matthew 3:17
+- Romans 8:15
+- 1 Peter 2:9
+- Galatians 2:20
+- Joshua 1:9
+- Psalm 46:10
+- 2 Timothy 1:7
+- Mark 4:39
+- Psalm 40:2
+- Micah 7:8
+- Proverbs 24:16
+- John 13:14
+- John 10:28
+- Matthew 11:28
+- Philippians 3:13
+- Hebrews 12:1
+- Galatians 6:2
+- Matthew 23:4
+- Isaiah 40:31
+- John 15:5
+- Genesis 2:7
+- Psalm 150:6
+- Job 33:4
+- John 20:22
+- Proverbs 4:26
+- Psalm 119:105
+- Matthew 14:29–30
+- Hebrews 12:2
+- Matthew 5:9
+- Romans 12:18
+- Proverbs 15:1
+- 1 Thessalonians 5:15
+- Luke 7:8
+- Matthew 26:52
+- John 18:11
+- Micah 6:8
+- Psalm 18:2
+- Proverbs 18:10
+- Psalm 34:4
+- John 8:36
+- Hebrews 12:1
+- Isaiah 30:15
+- Mark 6:31
+- Psalm 127:2
+- John 13:34
+- Matthew 28:19
+- Acts 1:8
+- 1 Corinthians 3:6
 Note that Hebrews 12:1 appears twice, in weeks 20 and 45, and that is not an error. The first time it is about laying down what you carry; the second time it is about endurance. A single verse carrying two different weeks is a feature of a curriculum that expects people to come back next year.
 
 ---

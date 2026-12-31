@@ -209,15 +209,18 @@ case stronger rather than weaker: the human-machine partnership augments the sam
 
 #### **Sources**
 
-[BASB overview — Forte Labs](https://fortelabs.com/blog/basboverview/) ·
-[What is BASB](https://www.buildingasecondbrain.com/) ·
-[PARA method](https://web-highlights.com/blog/master-your-second-brain-part-1-how-to-use-the-para-method/) ·
-[arXiv](https://arxiv.org/) · [arXiv API](https://info.arxiv.org/help/api/index.html) ·
-[bioRxiv](https://www.biorxiv.org/) · [medRxiv](https://www.medrxiv.org/) ·
-[RSS for literature](https://fraserlab.com/philosophy/rss_how_to/) ·
-[mdBook](https://github.com/rust-lang/mdBook) · [Zola](https://www.getzola.org/) ·
-[Git workflows](https://git-scm.com/docs/gitworkflows) ·
-[GitHub code review](https://github.com/features/code-review) ·
-[Hypothesis](https://www.carleton.edu/its/services/learning/hypothesis/) ·
-[Pre-print credibility survey](https://pmc.ncbi.nlm.nih.gov/articles/PMC7657885/) ·
-[Heuristics for assessing a publication](https://francescolelli.info/thesis/6-heuristics-for-assessing-the-quality-of-a-publication/)
+- [BASB overview — Forte Labs](https://fortelabs.com/blog/basboverview/)
+- [What is BASB](https://www.buildingasecondbrain.com/)
+- [PARA method](https://web-highlights.com/blog/master-your-second-brain-part-1-how-to-use-the-para-method/)
+- [arXiv](https://arxiv.org/)
+- [arXiv API](https://info.arxiv.org/help/api/index.html)
+- [bioRxiv](https://www.biorxiv.org/)
+- [medRxiv](https://www.medrxiv.org/)
+- [RSS for literature](https://fraserlab.com/philosophy/rss_how_to/)
+- [mdBook](https://github.com/rust-lang/mdBook)
+- [Zola](https://www.getzola.org/)
+- [Git workflows](https://git-scm.com/docs/gitworkflows)
+- [GitHub code review](https://github.com/features/code-review)
+- [Hypothesis](https://www.carleton.edu/its/services/learning/hypothesis/)
+- [Pre-print credibility survey](https://pmc.ncbi.nlm.nih.gov/articles/PMC7657885/)
+- [Heuristics for assessing a publication](https://francescolelli.info/thesis/6-heuristics-for-assessing-the-quality-of-a-publication/)

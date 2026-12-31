@@ -90,18 +90,18 @@ vector search, graph visualisation, a Mojo preprocessor. The project ends by ope
 
 #### **Sources**
 
-[Cline](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev) ·
-[Cline Wiki](https://github.com/cline/cline/wiki) ·
-[mdBook](https://github.com/rust-lang/mdBook) ·
-[mdBook preprocessors](https://rust-lang.github.io/mdBook/for_developers/preprocessors.html) ·
-[mdBook CI](https://rust-lang.github.io/mdBook/continuous-integration.html) ·
-[actions-gh-pages](https://github.com/peaceiris/actions-gh-pages) ·
-[Foam](https://foambubble.github.io/foam/) ·
-[Foam backlinks](https://foambubble.github.io/foam/user/features/backlinking.html) ·
-[OpenRouter API](https://openrouter.ai/docs/api-reference/overview) ·
-[Whoosh](https://whoosh.readthedocs.io/en/latest/quickstart.html) ·
-[spaCy](https://spacy.io/) ·
-[MCP server example](https://auth0.com/blog/build-python-mcp-server-for-blog-search/) ·
-[Docker + Rust](https://docs.docker.com/guides/rust/develop/) ·
-[Google Jules](https://blog.google/technology/google-labs/jules/) ·
-[Mojo](https://docs.modular.com/mojo/manual/get-started/)
+- [Cline](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev)
+- [Cline Wiki](https://github.com/cline/cline/wiki)
+- [mdBook](https://github.com/rust-lang/mdBook)
+- [mdBook preprocessors](https://rust-lang.github.io/mdBook/for_developers/preprocessors.html)
+- [mdBook CI](https://rust-lang.github.io/mdBook/continuous-integration.html)
+- [actions-gh-pages](https://github.com/peaceiris/actions-gh-pages)
+- [Foam](https://foambubble.github.io/foam/)
+- [Foam backlinks](https://foambubble.github.io/foam/user/features/backlinking.html)
+- [OpenRouter API](https://openrouter.ai/docs/api-reference/overview)
+- [Whoosh](https://whoosh.readthedocs.io/en/latest/quickstart.html)
+- [spaCy](https://spacy.io/)
+- [MCP server example](https://auth0.com/blog/build-python-mcp-server-for-blog-search/)
+- [Docker + Rust](https://docs.docker.com/guides/rust/develop/)
+- [Google Jules](https://blog.google/technology/google-labs/jules/)
+- [Mojo](https://docs.modular.com/mojo/manual/get-started/)
